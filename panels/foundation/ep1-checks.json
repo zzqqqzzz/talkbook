@@ -63,8 +63,8 @@
   "llm": "claude:haiku"
  },
  "1-53": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep1/1-53.t1.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/1-53.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep1/1-53.t1.png",
@@ -123,9 +123,13 @@
       "why": "画面中没有对话气泡或字幕"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/1-53.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：丹尼尔的衬衫去掉肩章和口袋，和前后格一致"
  },
  "1-18": {
   "status": "pass",
@@ -1178,8 +1182,8 @@
   "llm": "claude:haiku"
  },
  "1-12b": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep1/1-12b.t204.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/1-12b.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep1/1-12b.t1.png",
@@ -2322,9 +2326,13 @@
       "why": "画面中只有一辆牵引车"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/1-12b.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：履带改成轮胎，和 1-11 是同一台"
  },
  "1-05": {
   "status": "pass",
@@ -2628,8 +2636,8 @@
   "llm": "claude:haiku"
  },
  "1-08": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep1/1-08.t2.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/1-08.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep1/1-08.t1.png",
@@ -2739,9 +2747,13 @@
       "why": "画面中没有对话气泡或字幕"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/1-08.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：葛洛莉雅的衣服和上一格一致"
  },
  "1-09": {
   "status": "pass",
@@ -5505,8 +5517,8 @@
   "llm": "claude:haiku"
  },
  "1-17": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep1/1-17.t702.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/1-17.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep1/1-17.t1.png",
@@ -6375,9 +6387,13 @@
       "why": "画面中没有对话气泡或字幕"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/1-17.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：老机器人和 1-18 是同一台"
  },
  "1-21": {
   "status": "pass",
@@ -16793,8 +16809,8 @@
   "llm": "claude:haiku"
  },
  "1-54a": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep1/1-54a.t902.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/1-54a.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep1/1-54a.t1.png",
@@ -17433,9 +17449,13 @@
       "why": "外套没有臂章或肩章，袖口只有普通纽扣，领口处的小细节不像徽章"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/1-54a.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：贝莱穿回他的外套，不再是西装领带"
  },
  "1-55": {
   "status": "pass",
@@ -20196,8 +20216,8 @@
   "llm": "claude:haiku"
  },
  "1-56b": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep1/1-56b.t703.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/1-56b.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep1/1-56b.t1.png",
@@ -20738,9 +20758,13 @@
       "why": "前景是空旷的红褐色土地，没有大的人物、人脸或半身像"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/1-56b.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：老式庄园改成未来住宅"
  },
  "1-57": {
   "status": "pass",

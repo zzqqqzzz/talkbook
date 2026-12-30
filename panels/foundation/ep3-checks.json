@@ -435,8 +435,8 @@
   "llm": "claude:haiku"
  },
  "3-08": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep3/3-08.t3.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/3-08.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep3/3-08.t1.png",
@@ -571,9 +571,13 @@
       "why": "前景没有人物、人脸或半身像。"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/3-08.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：螺旋桨飞机改成未来飞行器"
  },
  "3-11": {
   "status": "pass",
@@ -2550,8 +2554,8 @@
   "manual": "人工复看通过（2026-12-22）：丹莫刺尔站在坐着的皇帝身边，与旁白相符"
  },
  "3-21": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep3/3-21.t101.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/3-21.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep3/3-21.t1.png",
@@ -2633,9 +2637,13 @@
       "why": "男子是成年人的脸和体型，不像少年或小孩"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/3-21.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：砖楼和路灯改成未来校园"
  },
  "3-22": {
   "status": "pass",
@@ -2989,8 +2997,8 @@
   "llm": "claude:haiku"
  },
  "3-15": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep3/3-15.t104.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/3-15.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep3/3-15.t1.png",
@@ -3496,9 +3504,13 @@
       "why": "皇帝胸前和衣领上是金色纹饰，没有星形大徽章"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/3-15.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：皇帝的披领和 3-14 靠近"
  },
  "3-20": {
   "status": "manual",
@@ -5578,7 +5590,7 @@
  },
  "3-26b": {
   "status": "manual",
-  "pick": "studio/panel-candidates/foundation/ep3/3-26b.t1.png",
+  "pick": "studio/panel-candidates/foundation/review/3-26b.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep3/3-26b.t1.png",
@@ -5903,14 +5915,17 @@
       "why": "画面中没有对话气泡或字幕"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/3-26b.pick.png"
    }
   ],
   "llm": "claude:haiku",
-  "manual": "人工复看通过（2026-12-22）：街道破旧、男孩外貌对；检查器卡在不够拥挤"
+  "manual": "审片重画 2026-12-30，用户看过：砖房电线改成川陀的室内街道"
  },
  "3-28": {
   "status": "manual",
-  "pick": "studio/panel-candidates/foundation/ep3/3-28.t6.png",
+  "pick": "studio/panel-candidates/foundation/review/3-28.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep3/3-28.t1.png",
@@ -6279,10 +6294,13 @@
       "why": "画面中没有大片血迹"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/3-28.pick.png"
    }
   ],
   "llm": "claude:haiku",
-  "manual": "人工复看通过（2026-12-22）：铎丝持刀、大块头捂脸后退，与旁白相符；只看得到一把刀在手上"
+  "manual": "审片重画 2026-12-30，用户看过：同一条街道，铎丝两手各一把刀"
  },
  "3-36": {
   "status": "pass",
@@ -7295,8 +7313,8 @@
   "llm": "claude:haiku"
  },
  "3-40": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep3/3-40.t1.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/3-40.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep3/3-40.t1.png",
@@ -7340,13 +7358,17 @@
       "why": "飘落的传单上没有可读文字，仅有纸片形状"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/3-40.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：同一条川陀街道，空中是小男孩的影像"
  },
  "3-35": {
   "status": "manual",
-  "pick": "studio/panel-candidates/foundation/ep3/3-35.t101.png",
+  "pick": "studio/panel-candidates/foundation/review/3-35.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep3/3-35.t1.png",
@@ -8027,10 +8049,13 @@
       "why": "左侧男人脸部轮廓成熟，个子和体型都是成年人，不像少年或小孩"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/3-35.pick.png"
    }
   ],
   "llm": "claude:haiku",
-  "manual": "人工复看通过（2026-12-22）：谢顿前倾、夫铭神情严肃；阴影不明显，可接受"
+  "manual": "审片重画 2026-12-30，用户看过：去掉夫铭头发上的“Z”"
  },
  "3-42": {
   "status": "pass",
@@ -8821,8 +8846,8 @@
   "llm": "claude:haiku"
  },
  "3-45": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep3/3-45.t1.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/3-45.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep3/3-45.t1.png",
@@ -8871,9 +8896,13 @@
       "why": "前景男子下巴和上唇干净，没有八字胡"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/3-45.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：芮奇的衣服和下一格一致，皇宫改成未来样式"
  },
  "3-46": {
   "status": "pass",
@@ -10624,8 +10653,8 @@
   "llm": "claude:haiku"
  },
  "3-53": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep3/3-53.t2.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/3-53.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep3/3-53.t1.png",
@@ -10694,9 +10723,13 @@
       "why": "画面中没有对话气泡或字幕"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/3-53.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：去掉悬空的刀"
  },
  "3-49": {
   "status": "manual",
@@ -11509,8 +11542,8 @@
   "manual": "人工处理（2026-12-22）：用 3-14 的画面转灰，作回忆镜头"
  },
  "3-57": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep3/3-57.t1.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/3-57.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep3/3-57.t1.png",
@@ -11549,9 +11582,13 @@
       "why": "画面前景没有人物、人脸或半身像，主体是建筑"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/3-57.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：石砌国会楼改成未来大学"
  },
  "3-58": {
   "status": "pass",
@@ -12258,7 +12295,7 @@
  },
  "3-56": {
   "status": "manual",
-  "pick": "studio/panel-candidates/foundation/ep3/3-56.t1.png",
+  "pick": "studio/panel-candidates/foundation/review/3-56.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep3/3-56.t1.png",
@@ -12579,10 +12616,13 @@
       "why": "画面中没有对话气泡或字幕"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/3-56.pick.png"
    }
   ],
   "llm": "claude:haiku",
-  "manual": "人工复看通过（2026-12-22）：眼睛睁着、空洞，与旁白相符"
+  "manual": "审片重画 2026-12-30，用户看过：同一个枕头、同一身衣服，不再翻白眼"
  },
  "3-61": {
   "status": "manual",
@@ -15129,8 +15169,8 @@
   "llm": "claude:haiku"
  },
  "3-32b": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep3/3-32b.t101.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/3-32b.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep3/3-32b.t1.png",
@@ -15518,8 +15558,12 @@
       "why": "男孩张嘴惊呼，表情是害怕，不是笑"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/3-32b.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：瑞喜尔的长袍和前一格一致"
  }
 }

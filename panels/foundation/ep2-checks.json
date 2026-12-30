@@ -50,8 +50,8 @@
   "llm": "claude:haiku"
  },
  "2-06b": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep2/2-06b.t1.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/2-06b.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep2/2-06b.t1.png",
@@ -100,9 +100,13 @@
       "why": "只有一副眼镜，且是掉在半空中的，前景男人脸上没有戴眼镜"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/2-06b.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：恩德比和下一格是同一个人，门里站着的像丹尼尔"
  },
  "2-48": {
   "status": "pass",
@@ -1415,7 +1419,7 @@
  },
  "2-06c": {
   "status": "manual",
-  "pick": "studio/panel-candidates/foundation/ep2/2-06c.t102.png",
+  "pick": "studio/panel-candidates/foundation/review/2-06c.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep2/2-06c.t1.png",
@@ -2226,10 +2230,13 @@
       "why": "画面中没有对话气泡或字幕"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/2-06c.pick.png"
    }
   ],
   "llm": "claude:haiku",
-  "manual": "人工复看通过（2026-12-21）：画面与旁白相符；检查器卡在挽臂、白袍老人的远近这类细节上"
+  "manual": "审片重画 2026-12-30，用户看过：恩德比的长相衣服、丹尼尔的衬衫都对上"
  },
  "2-10": {
   "status": "pass",
@@ -2282,8 +2289,8 @@
   "llm": "claude:haiku"
  },
  "2-07": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep2/2-07.t1.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/2-07.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep2/2-07.t1.png",
@@ -2688,9 +2695,13 @@
       "why": "画面中只有机器人，没有人类"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/2-07.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：旧砖巷改成真正堵死的死胡同"
  },
  "2-08": {
   "status": "pass",
@@ -12272,8 +12283,8 @@
   "llm": "claude:haiku"
  },
  "2-40": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep2/2-40.t3.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/2-40.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep2/2-40.t1.png",
@@ -12408,9 +12419,13 @@
       "why": "前景只有机器人，没有大的人物、人脸或半身像"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/2-40.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：老庄园改成索拉利的白色圆顶屋，和第六集一致"
  },
  "2-45": {
   "status": "pass",

@@ -11774,8 +11774,8 @@
   "llm": "claude:haiku"
  },
  "5-34": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep5/5-34.t101.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/5-34.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep5/5-34.t1.png",
@@ -12488,9 +12488,13 @@
       "why": "鼻子偏长且鼻尖略尖，但形态接近正常的大鼻子，不是细如木棍的匹诺曹式夸张"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/5-34.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：灰底换成废墟校园"
  },
  "5-29": {
   "status": "manual",
@@ -14283,8 +14287,8 @@
   "manual": "人工看过：米斯躺在床上睁大眼睛开口，杜伦俯身听，图书馆同定型图；胡子比定型图略长。"
  },
  "5-38": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep5/5-38.t1.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/5-38.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep5/5-38.t1.png",
@@ -14333,9 +14337,13 @@
       "why": "画面中没有具名人物，也没有同一人物重复出现"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/5-38.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：六个手下是六个不同的人"
  },
  "5-39": {
   "status": "pass",
@@ -19612,7 +19620,7 @@
  },
  "5-54": {
   "status": "manual",
-  "pick": "studio/panel-candidates/foundation/ep5/5-54.t1001.png",
+  "pick": "studio/panel-candidates/foundation/review/5-54.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep5/5-54.t1.png",
@@ -19972,10 +19980,13 @@
       "why": "老人的鼻子是正常肤色，没有红色圆球状鼻头"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/5-54.pick.png"
    }
   ],
   "llm": "claude:haiku",
-  "manual": "人工看过（2026-12-28）：艾卡蒂、帕佛同原图；背景换成金属圆屋、小飞船和川陀废墟，没有烟囱。"
+  "manual": "审片重画 2026-12-30，用户看过：艾卡蒂的长裤补回来"
  },
  "5-47": {
   "status": "manual",

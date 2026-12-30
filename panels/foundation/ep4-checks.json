@@ -2869,8 +2869,8 @@
   "manual": "人工看过：和 4-01、4-02 同样的六个人、同样的座位，谢顿在玻璃室里抬手讲话。"
  },
  "4-12": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep4/4-12.t1.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/4-12.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep4/4-12.t1.png",
@@ -2919,9 +2919,13 @@
       "why": "人物穿的是便装、衬衫和西装，没有头盔；绿色和卡其色上衣不构成明确军装"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/4-12.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：砖楼街灯改成未来市政厅"
  },
  "4-08": {
   "status": "pass",
@@ -7048,8 +7052,8 @@
   "llm": "claude:haiku"
  },
  "4-17": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep4/4-17.t21.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/4-17.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep4/4-17.t1.png",
@@ -7520,13 +7524,17 @@
       "why": "画面中没有机器人或金属人"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/4-17.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：窗外全城漆黑，只剩神殿亮着"
  },
  "4-21": {
   "status": "manual",
-  "pick": "studio/panel-candidates/foundation/ep4/4-21.t101.png",
+  "pick": "studio/panel-candidates/foundation/review/4-21.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep4/4-21.t1.png",
@@ -7736,10 +7744,13 @@
       "why": "人物体型不胖，没有圆脸大肚子的特征。"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/4-21.pick.png"
    }
   ],
   "llm": "claude:haiku",
-  "manual": "人工看过：老年哈定独坐、空玻璃室、石厅都和定型图一致；背后椅子颜色不同，不影响。"
+  "manual": "审片重画 2026-12-30，用户看过：哈定的衣服和定型图一致，端正坐在普通椅子上，面朝玻璃室"
  },
  "4-18a": {
   "status": "pass",
@@ -8327,8 +8338,8 @@
   "llm": "claude:haiku"
  },
  "4-19": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep4/4-19.t303.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/4-19.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep4/4-19.t1.png",
@@ -8995,9 +9006,13 @@
       "why": "坐着的男人身材精干，不是圆脸大肚子"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/4-19.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：温尼斯恢复人样，光束打在力场上"
  },
  "4-20": {
   "status": "pass",
@@ -12934,8 +12949,8 @@
   "llm": "claude:haiku"
  },
  "4-26": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep4/4-26.t23.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/4-26.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep4/4-26.t1.png",
@@ -13526,9 +13541,13 @@
       "why": "衣服上没有十字架图案"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/4-26.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：传教士是灰发，和 4-24 同一个人"
  },
  "4-30": {
   "status": "pass",
@@ -13781,8 +13800,8 @@
   "llm": "claude:haiku"
  },
  "4-29": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep4/4-29.t43.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/4-29.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep4/4-29.t1.png",
@@ -14819,9 +14838,13 @@
       "why": "画面中没有完整的人脸；炉子顶部有一个模糊的暗色轮廓，无法辨认为人脸。"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/4-29.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：国徽改成太阳叠着星舰"
  },
  "4-34b": {
   "status": "pass",
@@ -15288,8 +15311,8 @@
   "llm": "claude:haiku"
  },
  "4-33": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep4/4-33.t21.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/4-33.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep4/4-33.t1.png",
@@ -15699,9 +15722,13 @@
       "why": "衣服上没有十字架图案，只有金色扣子和带扣装饰"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/4-33.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：录像里放的就是 4-26 那一幕"
  },
  "4-36": {
   "status": "pass",
@@ -16148,7 +16175,7 @@
  },
  "4-34a": {
   "status": "manual",
-  "pick": "studio/panel-candidates/foundation/ep4/4-34a.t3.png",
+  "pick": "studio/panel-candidates/foundation/review/4-34a.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep4/4-34a.t1.png",
@@ -16509,14 +16536,17 @@
       "why": "手上的亮点里看不出任何字母"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/4-34a.pick.png"
    }
   ],
   "llm": "claude:haiku",
-  "manual": "人工看过：原选用的 t7 有六根手指，检查器没发现；换成五指正确的 t3，裁掉白边。"
+  "manual": "审片重画 2026-12-30，用户看过：改成手背，有 K S P 刺青"
  },
  "4-37": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep4/4-37.t2.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/4-37.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep4/4-37.t1.png",
@@ -16605,9 +16635,13 @@
       "why": "画面中没有机器人或金属人，只有一个人类女子"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/4-37.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：炉灶和厨房改成未来样式"
  },
  "4-35": {
   "status": "pass",
@@ -17417,8 +17451,8 @@
   "llm": "claude:haiku"
  },
  "4-39": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep4/4-39.t7.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/4-39.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep4/4-39.t1.png",
@@ -17768,13 +17802,17 @@
       "why": "广场两侧的米色旗帜上没有任何文字"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/4-39.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：广场周围改成端点星的城市"
  },
  "4-40": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep4/4-40.t21.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/4-40.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep4/4-40.t1.png",
@@ -18186,13 +18224,17 @@
       "why": "画面中没有机器人或金属人，只有一名穿军装的人类"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/4-40.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：老式轿车和庄园改成飞行器和未来宅邸"
  },
  "4-38": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep4/4-38.t87.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/4-38.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep4/4-38.t1.png",
@@ -19471,9 +19513,13 @@
       "why": "画面中没有机器人或金属人"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/4-38.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：瑟特没有胡子、穿制服，和定型图一致"
  },
  "4-43": {
   "status": "pass",
@@ -19891,8 +19937,8 @@
   "llm": "claude:haiku"
  },
  "4-42": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep4/4-42.t21.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/4-42.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep4/4-42.t1.png",
@@ -20315,13 +20361,17 @@
       "why": "画面中没有具名人物重复出现，只有两个不同的角色"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/4-42.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：回到 4-41 的书房"
  },
  "4-44": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep4/4-44.t121.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/4-44.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep4/4-44.t1.png",
@@ -20833,9 +20883,13 @@
       "why": "飞船是流线型雪茄形，没有平甲板、烟囱、桅杆、水线、机翼或尾翼"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/4-44.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：教堂和老屋改成圆顶小屋"
  },
  "4-46": {
   "status": "pass",
@@ -20898,8 +20952,8 @@
   "llm": "claude:haiku"
  },
  "4-45": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep4/4-45.t7.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/4-45.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep4/4-45.t1.png",
@@ -21251,13 +21305,17 @@
       "why": "画面里没有机器人或金属人，右侧和左侧只有仪器面板"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/4-45.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：布洛缀克换回本人，巴尔穿回蓝外套"
  },
  "4-47": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep4/4-47.t4.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/4-47.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep4/4-47.t1.png",
@@ -21458,9 +21516,13 @@
       "why": "钞票上只有模糊的图案，没有可读的文字"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/4-47.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：美元改成没有印字的信用点"
  },
  "4-49": {
   "status": "pass",
@@ -21824,8 +21886,8 @@
   "llm": "claude:haiku"
  },
  "4-48": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep4/4-48.t23.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/4-48.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep4/4-48.t1.png",
@@ -22405,9 +22467,13 @@
       "why": "没有具名人物重复出现"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/4-48.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：水晶里是皇帝的半身像"
  },
  "4-50": {
   "status": "pass",
@@ -24304,7 +24370,7 @@
  },
  "4-53": {
   "status": "manual",
-  "pick": "studio/panel-candidates/foundation/ep4/4-53.t121.png",
+  "pick": "studio/panel-candidates/foundation/review/4-53.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep4/4-53.t1.png",
@@ -25348,10 +25414,13 @@
       "why": "飞船是锥形机身、尾部引擎的样子，没有平甲板、烟囱、桅杆、水线、机翼或尾翼"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/4-53.pick.png"
    }
   ],
   "llm": "claude:haiku",
-  "manual": "人工看过：五艘同型帝国星舰飞过城市上空、人群欢呼都对；检查器只因下角人群的后脑勺算\"前景大人物\"判失败，这是街头仰拍人群的正常构图。"
+  "manual": "审片重画 2026-12-30，用户看过：砖楼改成端点星的城市"
  },
  "4-57": {
   "status": "pass",
@@ -25554,8 +25623,8 @@
   "llm": "claude:haiku"
  },
  "4-58": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep4/4-58.t4.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/4-58.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep4/4-58.t1.png",
@@ -25714,9 +25783,13 @@
       "why": "画面里没有机器人或金属人"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/4-58.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：街灯彩灯改成未来城市夜景"
  },
  "4-54": {
   "status": "pass",
@@ -26683,8 +26756,8 @@
   "llm": "claude:haiku"
  },
  "4-62": {
-  "status": "pass",
-  "pick": "studio/panel-candidates/foundation/ep4/4-62.t101.png",
+  "status": "manual",
+  "pick": "studio/panel-candidates/foundation/review/4-62.pick.png",
   "tries": [
    {
     "file": "studio/panel-candidates/foundation/ep4/4-62.t1.png",
@@ -26861,9 +26934,13 @@
       "why": "画面中没有机器人或金属人"
      }
     ]
+   },
+   {
+    "file": "studio/panel-candidates/foundation/review/4-62.pick.png"
    }
   ],
-  "llm": "claude:haiku"
+  "llm": "claude:haiku",
+  "manual": "审片重画 2026-12-30，用户看过：观众和谢顿的影像同 4-61 接上"
  },
  "4-55": {
   "status": "pass",
