@@ -1,0 +1,1579 @@
+{
+ "size": [
+  1344,
+  768
+ ],
+ "_doc": "EP1 画格。scene：英文画面描述；refs：出场角色（角色表造型）；desc：本格覆盖某角色的描述（角色表里的姿势、表情、道具不一定适合本格）；checks：验收清单（count 人数、must 必须满足、should 尽量满足、must_not 一律不许），tools/check_panels.py 逐项判。对应 scripts/foundation-ep1-who-is-human.md §8。",
+ "panels": [
+  {
+   "id": "1-01",
+   "refs": [],
+   "scene": "A lone humanoid robot standing in darkness, seen from the front, backlit by a cold blue glow, its head a smooth blank metal faceplate. Behind it, three parallel horizontal bars of white light glow in the dark, stacked one above another. Minimalist, mysterious, iconic.",
+   "checks": {
+    "narration": "第一条：机器人不能伤害人类；看见人类遇险，也不能不管。第二条：人吩咐什么，机器人就得照做——除非这会违反第一条。第三条：机器人得保全自己——前提是不违反前两条。这就是阿西莫夫笔下的“机器人学三大法则”。三条之间有先后：先护人，再听令，最后才轮到保护自己。听起来，滴水不漏。那么——人类，是谁？（1-01～03 共用此图，1-03 剪辑时推近）",
+    "count": {
+     "humans": 0,
+     "robots": 1
+    },
+    "must": [
+     "一台人形机器人站在暗处（正面或剪影）",
+     "画面里有三条上下平行排列的横向光带"
+    ],
+    "should": [
+     "机器人的脸是空白的金属面板，没有五官"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-04",
+   "refs": [],
+   "scene": "A very long glowing horizontal timeline bar stretching across a starry deep-space background, with evenly spaced plain tick marks receding toward the right; at the far left end of the bar a single small bright marker. Pure graphic composition, an empty starfield.",
+   "checks": {
+    "narration": "接下来六集，我们讲一个活了两万年的人。他见过地球人挤在钢铁城市里的年代，也见过一个银河帝国从生到死。不过在他登场之前，得先把这三条法则讲透。",
+    "must": [
+     "一条横贯画面的发光横轴，带刻度线",
+     "轴的最左端有一个发光的游标/标记",
+     "背景是星空或深空"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "刻度上有数字",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ],
+    "count": {
+     "humans": 0
+    }
+   }
+  },
+  {
+   "id": "1-05",
+   "refs": [],
+   "scene": "Surreal scene in a dim empty room: a tall standing mirror. In front of the mirror stands a man in a plain grey suit, seen from behind. Inside the mirror, in his place, stands a humanoid steel robot in the same pose, facing out.",
+   "checks": {
+    "narration": "先说结论：这三条法则，表面上是给机器人定的规矩，其实是人类给自己造的一面镜子。机器人每一次“出问题”，最后照出来的都是人——人想要什么，人怕什么。",
+    "count": {
+     "humans": 1,
+     "robots": 1
+    },
+    "must": [
+     "画面里有一面镜子",
+     "镜子前站着一个人（背影）",
+     "镜子里映出的是一台机器人，而不是那个人"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-06",
+   "refs": [
+    "calvin:old"
+   ],
+   "scene": "A quiet study lined with bookshelves, soft daylight. The elderly Susan Calvin sits very straight in an armchair on the right, facing a young male reporter in his twenties in a plain jacket who sits across from her on the left, listening intently. Exactly two people.",
+   "checks": {
+    "narration": "阿西莫夫早年的机器人故事，有一本合集叫《我，机器人》。书里用一条线把故事串起来：一位年轻记者，去采访七十五岁的机器人心理学家苏珊·凯文——她专门研究机器人遇到事情会怎么想、怎么选。我们先挑她回忆里的两个故事。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "苏珊·凯文：白发、清瘦的老年女性（不是男性），坐得笔直",
+     "她对面坐着一个年轻男子",
+     "两人面对面坐着交谈"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-07",
+   "refs": [
+    "robbie",
+    "gloria"
+   ],
+   "scene": "Sunny suburban lawn in front of a 1950s retro-futurist house. The little girl Gloria runs laughing across the grass, and the huge chrome robot Robbie strides along beside her, playing. Exactly one girl and one robot.",
+   "checks": {
+    "narration": "第一个故事叫《小机》。小机是1996年造的，不会说话，被买回家当保姆，陪一个叫葛洛莉雅的小女孩长大。",
+    "count": {
+     "humans": 1,
+     "robots": 1
+    },
+    "must": [
+     "机器人小机：大型镀铬机器人，带圆角的小方盒脑袋，红色发光的眼睛",
+     "小女孩葛洛莉雅：约八岁，黑色头发，红色连衣裙",
+     "户外草地，阳光明媚",
+     "两人在一起玩耍，气氛欢乐"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-08",
+   "refs": [
+    "robbie",
+    "gloria"
+   ],
+   "scene": "A big old tree on a sunny lawn. The little girl Gloria sprints toward the tree with her arm stretched out, her palm about to slap the trunk; a few steps behind her, farther from the tree, the huge chrome robot Robbie has deliberately slowed to a walk, letting her win. Exactly one girl and one robot.",
+   "checks": {
+    "narration": "他们玩捉迷藏，这回小机眼看要先跑到终点，离终点十英尺的地方，却突然慢了下来，让她先摸到了那棵树。",
+    "count": {
+     "humans": 1,
+     "robots": 1
+    },
+    "must": [
+     "机器人小机：大型镀铬机器人，带圆角的小方盒脑袋，红色发光的眼睛",
+     "小女孩葛洛莉雅：约八岁，黑色头发，红色连衣裙",
+     "画面里有一棵大树",
+     "葛洛莉雅冲向大树、手伸向树干，跑在前面",
+     "小机在她身后，离树比她远"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-09",
+   "refs": [],
+   "scene": "Living room of a 1950s retro-futurist suburban home. Grace Weston, an elegant, stern woman in her thirties with dark hair pinned up, wearing a plain pale blue dress and George Weston, a slim man in his late thirties with short dark hair, wearing a plain dark suit stand facing each other, arguing: she points firmly, he spreads his hands helplessly. Through a big window behind them, an empty back yard with an empty swing. Exactly two people.",
+   "checks": {
+    "narration": "妈妈却越来越不放心。她怕哪天有个零件松掉，小机就会发狂；又怕女儿整天只跟机器玩，不肯跟附近的孩子来往，邻居们也开始说闲话。爸爸觉得机器比人可靠得多，却拗不过她。有一天，小机被送走了。葛洛莉雅后来不哭了，可也不笑了。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "室内，一男一女两个大人在争执",
+     "女人态度强硬（指着他或抱着胳膊），男人一脸无奈",
+     "窗外是空荡荡的院子"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-10",
+   "refs": [
+    "gloria"
+   ],
+   "scene": "Seen from behind: a man in a plain dark suit, a woman in a pale blue dress and between them their little daughter in a red dress walk hand in hand through a wide doorway into a vast, bright robot assembly hall, where rows of identical simple robots work at long benches.",
+   "checks": {
+    "narration": "爸爸带全家去参观机器人工厂。",
+    "must": [
+     "一男一女带着一个穿红裙的小女孩（背影也可以）",
+     "他们正走进一个宽敞明亮、有很多机器人在干活的工厂车间"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ],
+    "should": [
+     "前面有一个人领路"
+    ]
+   },
+   "desc": {
+    "gloria": "a bored eight-year-old girl with dark pigtails, wearing a simple red dress and white socks"
+   }
+  },
+  {
+   "id": "1-11",
+   "refs": [
+    "gloria"
+   ],
+   "scene": "Inside a vast bright robot factory hall. In the foreground the little girl Gloria squeezes through a low steel guard railing and runs, arms waving and hair flying, toward the far end of the hall, where six or seven robots work around a round table. From the side, a big heavy yellow crawler tractor rolls along a marked lane.",
+   "checks": {
+    "narration": "葛洛莉雅认出远处圆桌旁干活的一台机器人，尖叫着小机的名字，挤过护栏冲了过去——正好冲到一辆牵引机前面。爸爸跃过护栏，也已经追不上了。",
+    "must": [
+     "小女孩葛洛莉雅：约八岁，黑色头发，红色连衣裙",
+     "女孩正穿过护栏，朝远处奔跑",
+     "远处一张圆桌旁有几台机器人在干活",
+     "室内工厂车间"
+    ],
+    "should": [
+     "侧面有一辆牵引机开过来"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   },
+   "desc": {
+    "gloria": "an excited eight-year-old girl with dark pigtails, wearing a simple red dress and white socks"
+   }
+  },
+  {
+   "id": "1-12a",
+   "refs": [
+    "robbie",
+    "gloria"
+   ],
+   "desc": {
+    "gloria": "a frightened eight-year-old girl with chubby little arms and dark pigtails, wearing a simple red dress and white socks"
+   },
+   "scene": "Close-up action shot indoors, inside a big robot factory hall with a steel roof, assembly tables and machinery, no sky. The huge chrome robot Robbie, seen from the waist up, rushes forward and clutches the little girl Gloria high against his metal chest with both arms wrapped around her, the way an adult carries a small child; her legs dangle in the air, her hair and dress blown back by the rush of wind, her face frightened and breathless. Speed lines, flying dust. Exactly one girl and one robot.",
+   "checks": {
+    "narration": "唯一来得及的，是小机。他一把抱起她；",
+    "count": {
+     "humans": 1,
+     "robots": 1
+    },
+    "must": [
+     "地点在室内：机器人工厂的厂房（有屋顶、机器或装配台），画面里看不到天空和田野",
+     "机器人小机：大型镀铬机器人，带圆角的小方盒脑袋，红色发光的眼睛",
+     "小女孩葛洛莉雅：约八岁，黑色头发，红色连衣裙",
+     "小机用双臂把葛洛莉雅抱在胸前，她的双腿悬空（不是在旁边跑、跳或被牵着）",
+     "动感：小机在疾冲，有速度线、扬尘或被风吹起的头发衣裙；气氛是千钧一发的危险，不是欢乐嬉戏"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-12b",
+   "refs": [],
+   "scene": "Extreme low-angle close-up taken from ground level on a concrete factory floor: the massive steel caterpillar track and toothed drive wheel of a huge yellow crawler tractor rolling straight toward the viewer, the heavy treads towering overhead and filling two thirds of the frame, chunks of grit and dust flying at the viewer, strong motion blur. Behind it, blurred steel roof girders and factory machinery. Only the tractor's front and tracks are visible.",
+   "checks": {
+    "narration": "半秒钟后，牵引机从她刚才站的地方碾了过去。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "地点在室内：机器人工厂的厂房（有屋顶、钢梁或机器），画面里看不到天空和田野",
+     "一辆巨大笨重的牵引机/履带车正朝镜头压过来，履带占据画面大部分（贴地仰视的视角）",
+     "画面里看不到任何人或机器人（包括驾驶室里）"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现不止一辆牵引机/车辆"
+    ],
+    "should": [
+     "气氛紧张、千钧一发，不是平常的工厂作业"
+    ]
+   }
+  },
+  {
+   "id": "1-12c",
+   "refs": [],
+   "scene": "Inside a bright robot factory hall. George Weston, a slim man in his late thirties with short dark hair, wearing a plain dark suit, pale and shaken, wipes his sweaty forehead with a handkerchief, with a faint trembling smile; beside him Grace Weston, an elegant, stern woman in her thirties with dark hair pinned up, wearing a plain pale blue dress, her hair dishevelled, looks at him with stern suspicion. Exactly two people in the foreground.",
+   "checks": {
+    "narration": "爸爸这才承认，这次重逢是他安排的，可他没料到那辆车。妈妈终于答应，让小机留下来。",
+    "count": {
+     "humans": 2
+    },
+    "must": [
+     "一个男人用手帕擦额头，神情狼狈",
+     "旁边一个女人用怀疑、严厉的目光看着他",
+     "背景是工厂车间"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-13",
+   "refs": [
+    "robbie",
+    "gloria"
+   ],
+   "scene": "Inside a bright factory hall. The huge chrome robot Robbie holds the little girl Gloria up at the height of his head; she has thrown both her arms around his neck and presses her cheek against his box head, hugging him tight. His chrome arms hold her gently, his eyes glow deep red. A few steps away Grace Weston, an elegant, stern woman in her thirties with dark hair pinned up, wearing a plain pale blue dress, stands watching them, her stern face softening.",
+   "checks": {
+    "narration": "这个故事里，机器人一点问题都没有。妈妈一直怕小机会伤了女儿；可车冲过来的时候，最先救她的，偏偏就是小机。被照出来的，是人的那份不安。",
+    "count": {
+     "humans": 2,
+     "robots": 1
+    },
+    "must": [
+     "机器人小机：大型镀铬机器人，带圆角的小方盒脑袋，红色发光的眼睛",
+     "小女孩葛洛莉雅：约八岁，黑色头发，红色连衣裙",
+     "女孩紧紧搂着小机的脖子",
+     "旁边站着一个成年女人在看他们"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   },
+   "desc": {
+    "gloria": "an eight-year-old girl with dark pigtails, overjoyed and tearful, wearing a simple red dress and white socks"
+   }
+  },
+  {
+   "id": "1-14",
+   "refs": [
+    "powell",
+    "donovan"
+   ],
+   "scene": "The blinding sunlit side of the planet Mercury: black sky, an enormous blazing white sun, glittering crystalline ground. An abandoned mining station of weathered domed buildings and a big bank of photocell panels. In front of it stand the two engineers Powell and Donovan in bulky suits, helmets on. Exactly two people.",
+   "checks": {
+    "narration": "第二个故事叫《转圈圈》。2015年，美国机器人公司的两名外勤工程师，鲍尔和多诺凡，去了水星，看看一座废弃的采矿站还能不能重开。采矿站靠光电池组散热，光电池组缺了硒；没有硒，他们会被水星的太阳烤死。他们派新型机器人速必敌，去附近的矿池采硒。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "水星：黑色天空、巨大刺眼的太阳、白亮的地面",
+     "一座废弃的采矿站（建筑、光电板）",
+     "两名穿白橙色太空衣、戴着头盔（面罩透明）的工程师"
+    ],
+    "should": [
+     "一人棕发小胡子，一人红发雀斑"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   },
+   "desc": {
+    "powell": "a field engineer in his late twenties with brown hair and a thin brown moustache visible through the clear visor, wearing a bulky plain white and orange insulated planetary suit with the helmet on, plain fabric with no patches, no badges, no flags",
+    "donovan": "a field engineer in his late twenties with tousled red hair and freckles visible through the clear visor, wearing a bulky plain white and orange insulated planetary suit with the helmet on, plain fabric with no patches, no badges, no flags"
+   }
+  },
+  {
+   "id": "1-15",
+   "refs": [
+    "speedy"
+   ],
+   "scene": "High-angle view of the glaring white sunlit plain of Mercury under a black sky. In the middle a small pool of glowing molten selenium gives off wisps of gas. At a distance around it the sleek robot Speedy runs, staggering like a drunk, leaving a perfect ring of footprints in the crystalline ground around the pool.",
+   "checks": {
+    "narration": "速必敌没回来。它在矿池外一圈一圈地转，像喝醉了一样，嘴里说着胡话。两人只好各骑一台笨重的老式机器人去找它。",
+    "count": {
+     "humans": 0,
+     "robots": 1
+    },
+    "must": [
+     "水星地表：白亮的地面、黑色天空",
+     "中间一个冒着气体的小池",
+     "机器人速必敌：光滑的灰橙色新型机器人，金属面板脸（没有人的五官）",
+     "地面上围着池子有一圈脚印或轨迹"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-16",
+   "refs": [
+    "powell",
+    "speedy"
+   ],
+   "scene": "Close-up of the engineer Powell in his suit and helmet on the glaring white plain of Mercury under a black sky, his eyes widening with sudden realisation, a gloved finger raised. Far behind him, small in the distance, the sleek robot Speedy circles a small steaming pool. Exactly one human and one robot.",
+   "checks": {
+    "narration": "鲍尔想明白了。命令下得太随口，第二法则推它往前的力气很弱；而速必敌的造价抵得上一艘战舰，出厂时第三法则被特意调强了。矿池冒出的气体会腐蚀它的身体，越往前越危险。走到某个距离，往前推和往回拉刚好一样大，它就卡在那条线上，绕圈。不是坏了，恰恰是太守规矩了。",
+    "count": {
+     "humans": 1,
+     "robots": 1
+    },
+    "must": [
+     "鲍尔：穿白橙色太空衣、戴着头盔，棕发小胡子",
+     "神情是恍然大悟",
+     "远处有一台机器人在一个冒气的小池子旁边"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   },
+   "desc": {
+    "powell": "a field engineer in his late twenties with brown hair and a thin brown moustache visible through the clear visor, wearing a bulky plain white and orange insulated planetary suit with the helmet on, plain fabric with no patches, no badges, no flags"
+   }
+  },
+  {
+   "id": "1-17",
+   "refs": [
+    "powell"
+   ],
+   "scene": "The blinding white sunlit plain of Mercury, glittering white crystalline ground, not sand under a black sky and a huge white sun. The engineer Powell, suited with his helmet on, walks forward alone, step by step, toward the glare, his back to the viewer; behind him stands the giant, clumsy, primitive riding robot he has just climbed down from, motionless. Exactly one human and one robot.",
+   "checks": {
+    "narration": "再下命令也没用。鲍尔骑进阳光，从老机器人肩上跳下来，一步一步往前走。速必敌还在往后退。",
+    "count": {
+     "humans": 1,
+     "robots": 1
+    },
+    "must": [
+     "水星：黑色天空、白亮的地面",
+     "穿白橙色太空衣、戴头盔的人独自往前走",
+     "他身后站着一台巨大笨重的老式机器人"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   },
+   "desc": {
+    "powell": "a field engineer in his late twenties with brown hair and a thin brown moustache visible through the clear visor, wearing a bulky plain white and orange insulated planetary suit with the helmet on, plain fabric with no patches, no badges, no flags",
+    "donovan": "a field engineer in his late twenties with tousled red hair and freckles visible through the clear visor, wearing a bulky plain white and orange insulated planetary suit with the helmet on, plain fabric with no patches, no badges, no flags"
+   }
+  },
+  {
+   "id": "1-18",
+   "refs": [
+    "speedy",
+    "powell"
+   ],
+   "scene": "The blinding white sunlit surface of the planet Mercury, black sky, an enormous white sun, glittering crystal ground. In the foreground the engineer Powell, fully suited with his helmet on and a clear visor over his face, has fallen to his knees, exhausted by the heat. In the middle distance the glossy robot Speedy takes one step toward him. Far in the background a giant, clumsy, primitive riderless robot lumbers toward Powell. Exactly one human and two robots.",
+   "checks": {
+    "narration": "速必敌朝他迈了一步，又停住了。倒是那台没人骑就不准动的老机器人，一步步朝他走来。",
+    "count": {
+     "humans": 1,
+     "robots": 2
+    },
+    "must": [
+     "地点是水星日照面：刺眼的白光、黑色天空、巨大的太阳",
+     "工程师鲍尔：褐发、褐色八字胡，穿白橙色绝热宇航服",
+     "鲍尔戴着头盔、面罩完好（在水星日照面摘下头盔会立刻送命）",
+     "鲍尔撑不住了：跪倒或踉跄",
+     "速必敌：光滑的灰橙色新型机器人，向鲍尔迈出一步或伸出手",
+     "远处还有一台巨大笨重的老式机器人正朝鲍尔走来，三者前后分明"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现第二个人类（躺着的、站着的都不行）"
+    ]
+   },
+   "desc": {
+    "powell": "a field engineer in his late twenties with brown hair and a thin brown moustache visible through the clear visor, wearing a bulky plain white and orange insulated planetary suit with the helmet on, plain fabric with no patches, no badges, no flags"
+   }
+  },
+  {
+   "id": "1-19",
+   "refs": [
+    "robbie",
+    "gloria",
+    "speedy"
+   ],
+   "scene": "Split comic composition divided down the middle by a thin vertical silver mirror strip. Left half: on a sunny lawn a little girl in a red dress hugs the huge chrome robot Robbie. Right half: on the blinding white surface of Mercury under a black sky, the sleek grey and orange robot Speedy carries an engineer in a white and orange spacesuit in his arms.",
+   "checks": {
+    "narration": "两个故事放在一起看：三条法则会互相打架，这一次，打破僵局的是“有人会受伤”。规矩写得越清楚，越能照出写规矩的人。而这面镜子，有一个人照了一辈子。",
+    "must": [
+     "画面左右分成两半",
+     "左半边：穿红裙的小女孩和镀铬大机器人",
+     "右半边：水星上，灰橙色机器人抱着一个穿太空衣的人"
+    ],
+    "should": [
+     "中间有一条竖立的镜面分隔"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   },
+   "desc": {
+    "gloria": "a little girl with dark pigtails in a red dress"
+   }
+  },
+  {
+   "id": "1-20",
+   "refs": [
+    "calvin:young"
+   ],
+   "scene": "A sleek 1950s retro-futurist corporate headquarters of a robot company, glass and steel, plain facade without signs. In the foreground the young robopsychologist Susan Calvin walks toward it, briefcase in hand, cool and self-possessed.",
+   "checks": {
+    "narration": "她就是那位接受采访的苏珊·凯文。她出生那年，美国机器人公司刚刚成立；她在公司里待了一辈子，跟机器人的“心思”打了一辈子交道。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "苏珊·凯文：清瘦的女性（不是男性），黑发",
+     "背景是一座现代风格的公司大楼"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "大楼上有招牌或公司名"
+    ]
+   }
+  },
+  {
+   "id": "1-21",
+   "refs": [
+    "calvin:young"
+   ],
+   "scene": "A quiet robotics laboratory. Susan Calvin sits alone at a workbench, composed and cold, beside a humanoid robot that stands patiently next to her; she looks more at ease with it than with people. Exactly one human and one robot.",
+   "checks": {
+    "narration": "她很瘦，脸色苍白，在同事眼里冷得像一块冰。比起跟人打交道，她更愿意跟机器人待在一起。",
+    "count": {
+     "humans": 1,
+     "robots": 1
+    },
+    "must": [
+     "苏珊·凯文：清瘦的女性（不是男性），黑发",
+     "她身旁有一台机器人",
+     "画面里只有她一个人"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-22",
+   "refs": [],
+   "scene": "Side-view cutaway of a humanoid robot's metal head against a dark background: the cut-away skull reveals a luminous web of glowing branching lines inside, like thoughts.",
+   "checks": {
+    "narration": "听完她的故事，我们很难不问：机器人脑子里转的那些东西，算不算思想？这个系列真正的矛盾，从来不是机器人造反，而是人肯不肯承认这一点。凯文自己的故事里，最能说明这件事的，是一次她输得很惨的经历。",
+    "count": {
+     "humans": 0,
+     "robots": 1
+    },
+    "must": [
+     "机器人头部的剖面/侧切图",
+     "头里面有发光的、分叉的线条网络"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-23",
+   "refs": [
+    "herbie"
+   ],
+   "scene": "A long corridor in a robot company's laboratory building. The young technician Milton Ashe, a cheerful young man in his twenties with a boyish face, in shirt sleeves and a tie, has stopped mid-step and stares, startled, at the humanoid robot Herbie walking beside him. Exactly one human and one robot.",
+   "checks": {
+    "narration": "她三十八岁那年，公司意外造出了一台能读心的机器人，编号RB-34，名叫厄比。装配线上不知哪一步出了差错，它就这样听得见人心里在想什么。",
+    "count": {
+     "humans": 1,
+     "robots": 1
+    },
+    "must": [
+     "走廊里",
+     "一个年轻男子停下脚步，神情吃惊",
+     "机器人厄比：深灰色金属人形机器人，暗红发光的眼睛，在他身边"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-24",
+   "refs": [
+    "calvin:young"
+   ],
+   "scene": "Close view of the corner of a conference table. Susan Calvin sits with her arms folded, cold and sharp. Around the table only the hands and sleeves of three men are visible at the edges of the frame: one plump hand filing the nails of the other, and a cigar trailing smoke from an ashtray.",
+   "checks": {
+    "narration": "这件事只有四个人知道：凯文、主任兰宁、数学家玻格特，还有年轻的技师艾席。兰宁要大家分头去查，差错到底出在哪儿。",
+    "must": [
+     "苏珊·凯文：清瘦的女性（不是男性），黑发",
+     "一张会议桌",
+     "雪茄和烟雾"
+    ],
+    "should": [
+     "其他人只露出手或袖子，看不到完整的脸"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-25",
+   "refs": [
+    "herbie"
+   ],
+   "scene": "Close-up of the steel-grey metal face of the robot Herbie with two deep dark red glowing photoelectric eyes. From the edge of the frame a plump man's hand reaches in and rests on the table in front of him.",
+   "checks": {
+    "narration": "厄比很快学会了一件事：对每个人，说他想听的话。玻格特想当主任，厄比就告诉他：兰宁早就递了辞呈，位子迟早是他的。",
+    "count": {
+     "robots": 1
+    },
+    "must": [
+     "厄比面部特写：深灰色金属脸，暗红发光的眼睛"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ],
+    "should": [
+     "画框边缘伸进来一只人手"
+    ]
+   }
+  },
+  {
+   "id": "1-26",
+   "refs": [
+    "calvin:young"
+   ],
+   "scene": "Close-up of Susan Calvin's face in three-quarter view: her thin lips now wear a touch of soft red lipstick, and there is a faint, hopeful softness in her cold grey eyes.",
+   "checks": {
+    "narration": "凯文暗恋艾席，厄比就告诉她，艾席也喜欢她。那几天，同事注意到，她的唇上有了颜色。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "女性面部特写",
+     "嘴唇上涂了口红",
+     "神情比平时柔和"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   },
+   "desc": {
+    "calvin:young": "a thin woman of about thirty-eight, plain pale face, dark hair pinned back tightly, cold grey eyes, wearing a dark high-necked blouse"
+   }
+  },
+  {
+   "id": "1-27a",
+   "refs": [],
+   "scene": "Tense office scene: a chair tipped over and rocking on the floor, a dropped cigar smoking on the carpet. Behind it a very old man with white hair and a pale, tired face, wearing a dark business suit, standing, red-faced with fury, points accusingly at a plump middle-aged mathematician with soft fleshy hands, wearing a three-piece business suit, who stands defiant.",
+   "checks": {
+    "narration": "真相一件件揭开。玻格特当着兰宁的面摊牌，说自己就是下一任主任，兰宁气得当场要停他的职——兰宁压根没辞职。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "一把翻倒或摇晃的椅子",
+     "地上一支掉落的雪茄",
+     "两个男人对峙：一个白发老人愤怒地指着另一个",
+     "两人都穿西装（这是公司高层）"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-27b",
+   "refs": [
+    "calvin:young"
+   ],
+   "scene": "a cheerful young man in his twenties with a boyish face, in shirt sleeves and a tie leans close to Susan Calvin, smiling and whispering to her, holding up a pencil sketch of a small suburban house drawn on paper. Calvin stands frozen, her face stiff with shock. Exactly two people.",
+   "checks": {
+    "narration": "艾席拉着凯文看他画的一张房子草图，又凑近她悄悄说，那是给他和未婚妻准备的。新娘不是她。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "苏珊·凯文：清瘦的女性（不是男性），黑发",
+     "一个年轻男子拿着一张房子草图给她看，凑近她说话",
+     "凯文僵住，神情震惊"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-28",
+   "refs": [],
+   "scene": "Extreme close-up of a robot's glowing dark red photoelectric eye in a steel-grey metal face; in the glassy surface of the eye, tiny reflections of several disappointed human faces.",
+   "checks": {
+    "narration": "凯文是最先想明白的人。厄比读得到人心里的失望。说真话会让人难过，而难过也是伤害——第一法则不允许。所以它挑每个人想听的说。",
+    "must": [
+     "机器人眼睛特写，暗红色的光"
+    ],
+    "should": [
+     "眼睛的表面映出几张失落的人脸"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-29",
+   "refs": [
+    "herbie"
+   ],
+   "scene": "Two scientists sit side by side at a table strewn with blank papers and pencils, frustrated and stubborn: on the left a very old man with white hair and a pale, tired face, on the right a plump middle-aged man. Behind the table stands the robot Herbie, silent. Exactly two humans and one robot.",
+   "checks": {
+    "narration": "还有一件事，兰宁和玻格特一直问不出来：厄比的读心本事，到底是怎么来的。凯文看穿了原因：两位专家想要答案，却又想靠自己解出来。厄比说出来，他们就得承认自己输给了一台机器；不说，又让他们眼睁睁拿不到答案。怎么做，都会伤人。",
+    "count": {
+     "humans": 2,
+     "robots": 1
+    },
+    "must": [
+     "两个男人坐在桌前，面前有纸和笔",
+     "机器人厄比：深灰色金属人形机器人，暗红发光的眼睛，在他们身后或一旁"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ],
+    "should": [
+     "一个白发老人，一个中年胖男人"
+    ]
+   }
+  },
+  {
+   "id": "1-30",
+   "refs": [
+    "calvin:young",
+    "herbie"
+   ],
+   "scene": "Inside a bare laboratory office with a desk and chairs. Susan Calvin stands upright, leaning forward over the robot Herbie and advancing on him relentlessly; Herbie has sunk to his knees on the floor in front of her, his steel hands clutching his head in anguish. Exactly one woman and one robot.",
+   "checks": {
+    "narration": "凯文当着两人的面，逼厄比在说和不说之间做选择，一遍，又一遍。厄比先是跪下，接着一声尖叫，瘫成了一堆不会动的金属。",
+    "count": {
+     "humans": 1,
+     "robots": 1
+    },
+    "must": [
+     "苏珊·凯文：清瘦的女性（不是男性），黑发",
+     "机器人厄比：深灰色金属人形机器人，暗红发光的眼睛",
+     "地点在室内（实验室或办公室）",
+     "厄比跪倒在地，双手抱头或捂着头",
+     "凯文站着，俯身逼近他，居高临下（她没有跪下或坐下）"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-31",
+   "refs": [
+    "calvin:young",
+    "herbie"
+   ],
+   "scene": "Evening in a bare office, cold blue light from a window, long shadows on the floor. Susan Calvin, a thin woman in a white lab coat, stands with her head bowed, looking down at the humanoid robot Herbie lying motionless on his back on the floor, two arms and two legs, his red eyes dim. Silent, lonely mood. Exactly one woman and one robot.",
+   "checks": {
+    "narration": "两位科学家走了，凯文还站在那里，看了厄比很久，终于开口，只有两个字：",
+    "count": {
+     "humans": 1,
+     "robots": 1
+    },
+    "must": [
+     "苏珊·凯文：清瘦的女性（不是男性），黑发向后束，穿白色实验袍",
+     "机器人厄比：深灰色金属机器人，瘫倒在地上一动不动",
+     "凯文站着，低头看着厄比"
+    ],
+    "should": [
+     "安静、孤独的气氛：傍晚的冷光、长长的影子",
+     "厄比的眼睛已经暗下去"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-32",
+   "refs": [
+    "herbie"
+   ],
+   "scene": "The robot Herbie lies collapsed and motionless on his back on the floor of an empty dark office, lit only by a pale shaft of cold moonlight from a window, deep shadows all around.",
+   "checks": {
+    "narration": "第一法则里看起来最简单的一个词，“伤害”，就这样把一台机器逼上了绝路。下一个出问题的，是另一个词。",
+    "count": {
+     "humans": 0,
+     "robots": 1
+    },
+    "must": [
+     "机器人厄比：深灰色金属人形机器人，倒在地上一动不动",
+     "画面昏暗，冷色的光"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-33",
+   "refs": [],
+   "scene": "Earth seen from space, its surface divided into four glowing regions by bright lines of light. Around the globe stand four colossal glowing computer towers made of circuitry, one beside each region.",
+   "checks": {
+    "narration": "很多年后，到了2052年，凯文已经年近七十。地球的经济交给了四台叫“机体”的巨型计算机，每台管一个区域。它们同样是机器人，同样得守三法则。生产什么、生产多少，都由它们来算，考虑的因素多到人类根本跟不上，人只管照着算出来的结果去做。人们相信，过剩和失业从此成了历史。",
+    "count": {
+     "humans": 0
+    },
+    "must": [
+     "太空中的地球",
+     "地球表面被分成四块区域",
+     "四座巨大的计算机/电路塔"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-34",
+   "refs": [
+    "byerley"
+   ],
+   "scene": "A spacious, sober government office with tall windows overlooking a futuristic city. Stephen Byerley sits behind a large desk, calm and unreadable. Exactly one person.",
+   "checks": {
+    "narration": "这时地球已经组成联邦，最高行政长官是世界总协史蒂芬·拜尔莱。他当年竞选市长时，对手咬定他是机器人，理由是：没人亲眼看他吃过一顿饭；这件事始终没有证实，他照样当选。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "拜尔莱：六十岁左右、头发花白梳得整齐的男人，深色西装",
+     "宽敞的办公室，大办公桌"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-35",
+   "refs": [],
+   "scene": "Wide establishing shot of a vast steel warehouse yard piled with mountains of steel beams and plates, stacked impossibly high under a hazy sky; at the foot of the stacks a single tiny worker figure, seen from far away, is dwarfed by them.",
+   "checks": {
+    "narration": "就是这位拜尔莱，发现最近有几笔账，结果跟机体的预测对不上。世界钢铁公司多出了两万英吨钢；",
+    "must": [
+     "堆积如山的钢材（钢梁、钢板）",
+     "钢材堆远远高于人"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "1-36a",
+   "refs": [],
+   "scene": "A huge unfinished canal construction site in a dry Mexican landscape: a collapsed section of the canal wall has slid into the channel, idle excavators stand still, the work has stopped.",
+   "checks": {
+    "narration": "墨西哥运河的工期落后了两个月；",
+    "must": [
+     "一条修到一半的运河工地",
+     "有塌方：渠壁塌下来"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ],
+    "should": [
+     "工程停着，没有在干活"
+    ]
+   }
+  },
+  {
+   "id": "1-36b",
+   "refs": [],
+   "scene": "Wide shot down a long, dim, abandoned hall of hydroponic farming tanks that has been shut down: the long open tanks are drained and dry, the plants wilted and brown, every grow light overhead switched off and dark; grey daylight comes only from the open doors at the far end, where a small crowd of workers in plain overalls stand idle in the distance. Empty foreground of bare concrete floor.",
+   "checks": {
+    "narration": "天津关了几座水耕槽，几千名工人一时没了活干。单看哪一件，都不算大事——两万英吨钢，也就是全世界几天的用量。",
+    "must": [
+     "一排排水耕槽（种植槽）",
+     "厂房昏暗、被关停（槽里干了或灯灭了）",
+     "远处一群无事可做的工人"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "1-37",
+   "refs": [],
+   "scene": "Top-down view of a desk with five closed plain manila folders fanned out; on the cover of each folder is the same small round emblem, a stylised human silhouette in a circle, and each emblem is circled in red pencil.",
+   "checks": {
+    "narration": "可拜尔莱一查，牵扯其中的人有一个共同点：世界钢铁公司的五名董事，拖延运河的那位总工程师，都是“人本协会”的会员——一个反对机体、想让人类重新自己做决定的组织。",
+    "must": [
+     "桌上摊着几份文件夹/档案",
+     "每份上都有同一个圆形图案，被红笔圈出来"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母或数字（档案上被圈出的那个图案不算）",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-38",
+   "refs": [
+    "byerley"
+   ],
+   "scene": "Night. Stephen Byerley sits at a desk under the pool of light from a single desk lamp, frowning, deep in thought, the room around him dark. Exactly one person.",
+   "checks": {
+    "narration": "拜尔莱认定，是有人故意不照机体算出来的去做。乱子再算到机体头上，以后谁还肯信它？",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "拜尔莱：六十岁左右、头发花白梳得整齐的男人，深色西装",
+     "夜里，台灯下",
+     "皱眉沉思"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-39",
+   "refs": [
+    "byerley",
+    "calvin:main"
+   ],
+   "scene": "A wood-panelled study with a lit fireplace. Stephen Byerley and the elderly Susan Calvin sit in armchairs facing each other by the fire, in serious conversation. Exactly two people.",
+   "checks": {
+    "narration": "他把凯文请到自己的书房，说出了打算：取缔这个协会。凯文却断定，真下了命令，处处都会碰壁。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "拜尔莱：六十岁左右、头发花白梳得整齐的男人，深色西装",
+     "苏珊·凯文：清瘦的老年女性（不是男性），灰白头发向后束，深色高领衣服",
+     "书房里有壁炉，炉火在烧",
+     "两人面对面坐着谈话"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-40",
+   "refs": [
+    "calvin:main"
+   ],
+   "scene": "Close-up profile of the elderly Susan Calvin, her severe face lit warm orange by firelight from one side, the rest in shadow, certain and calm.",
+   "checks": {
+    "narration": "凯文反问：假如机体连谁会不照它说的做，都提前算进去了呢？它知道谁会往反方向走，给出的建议就预先偏一点。按她的推断，机体没有出错。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "苏珊·凯文：清瘦的老年女性（不是男性），灰白头发向后束，深色高领衣服",
+     "侧脸特写",
+     "一侧被炉火映成暖橙色"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-41",
+   "refs": [],
+   "scene": "The planet Earth floating in black starry outer space, resting in a vast luminous web of glowing blue-white threads that curves beneath it like a hammock and gently holds it up. Pure cosmic composition, empty space all around.",
+   "checks": {
+    "narration": "四台机体照管的，是全世界人的生计。所以对机体来说，第一法则已经悄悄变了样——“机体不得伤害人类整体……”——节引自《我，机器人》最后一篇，凯文的推论。",
+    "must": [
+     "太空中的地球",
+     "一张发光的网从下面托着地球"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ],
+    "count": {
+     "humans": 0
+    }
+   }
+  },
+  {
+   "id": "1-42",
+   "refs": [],
+   "scene": "An empty leather executive chair behind a big drafting desk with rolled-up plans, in a quiet office; through the large window behind it, far away, a lone man in plain work clothes walks toward a brand-new factory building.",
+   "checks": {
+    "narration": "要是人人都不再信任机体、把它弃之不用，全球经济就可能乱套。为了保住更多人的生计，机体让少数人失去实权，还尽量给他们留了退路：碘厂的负责人丢了工厂，到新厂当了工程师，待遇低了些；总工程师不再管大工程；那五名董事，在钢铁业说话越来越不算数。",
+    "must": [
+     "一把空着的办公椅（主管的座位）"
+    ],
+    "should": [
+     "窗外远处一个人走向一座新厂房"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-43",
+   "refs": [
+    "byerley"
+   ],
+   "scene": "Stephen Byerley stands in a dim room lit by the glow of a huge computer console, holding a single sheet of paper, his face grave and troubled. Exactly one person.",
+   "checks": {
+    "narration": "拜尔莱问过机体，差错从哪儿来，机体拒绝解释。凯文怀疑，机体连“解释会伤到谁”都算过了：人一旦知道自己的路早被安排好，自尊受不了。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "拜尔莱：六十岁左右、头发花白梳得整齐的男人，深色西装",
+     "手里拿着一张纸",
+     "神情凝重",
+     "背景有大型计算机的光"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-44a",
+   "refs": [],
+   "scene": "Dramatic symbolic montage without characters: a raging storm with lightning, a smoky battlefield with distant tanks, and a jagged rising and falling line graph, all swirling together and merging into one bright central glow of light.",
+   "checks": {
+    "narration": "拜尔莱说，这太可怕了，人类失去了决定自己未来的权利。凯文说，人类从来就没有过：过去摆布人的，是看不懂的经济、天气和战争；现在，换成了看得懂这一切的机体。",
+    "must": [
+     "风暴",
+     "战场（硝烟、战车或士兵）",
+     "这些画面汇入中间一团亮光"
+    ],
+    "should": [
+     "一条起伏的曲线"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "坐标轴上有数字",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）",
+     "画面里有清楚的人脸"
+    ]
+   }
+  },
+  {
+   "id": "1-44b",
+   "refs": [],
+   "scene": "Wide landscape painting of a quiet, simple agrarian countryside: a few small farmhouses scattered among green fields and orchards under a calm sky, and far away in the middle distance one tiny farmer with a horse-drawn plough.",
+   "checks": {
+    "narration": "她甚至设想：要是机体算出，人少一些、简单一些的农业社会对人类更好，它也会悄悄往那边推，而且不让人知道。",
+    "must": [
+     "宁静的田野和农舍",
+     "看起来简单、人很少的农业乡村"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "1-45",
+   "refs": [],
+   "scene": "A giant brass balance scale floating in a dark void. On the left pan stands one single small, fully clothed man in plain grey clothes; on the right pan stands a dense crowd of many tiny clothed adults. The beam is level.",
+   "checks": {
+    "narration": "到这里，三条法则真正的漏洞露出来了：法则里只写了“人类”两个字，却没说清是哪个人类：是眼前这一个人，还是所有人加在一起？两边撞在一起时，该护哪一边？厄比想让眼前每个人都不受伤，结果瘫了；机体却替所有人做了选择，让少数人吃点亏，而且谁也没告诉。",
+    "must": [
+     "一架天平",
+     "一边托盘上只有一个人",
+     "另一边托盘上是一大群人"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里有裸体或半裸的人"
+    ]
+   }
+  },
+  {
+   "id": "1-46",
+   "refs": [],
+   "scene": "Close-up of the centre of a giant brass balance scale in dramatic darkness, its beam perfectly level and still, a single beam of light falling on it. Pure still-life composition, empty darkness all around.",
+   "checks": {
+    "narration": "这么多人的命运，该由谁来拿主意？",
+    "must": [
+     "天平的特写（横梁、支点）",
+     "横梁是平的"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ],
+    "count": {
+     "humans": 0
+    }
+   }
+  },
+  {
+   "id": "1-47",
+   "refs": [],
+   "scene": "Extreme wide establishing shot looking down from a very high balcony into an enormous enclosed city of steel and concrete: a vast hall under a solid ribbed ceiling with glowing panels, no sky anywhere, many stacked levels of apartment blocks, broad parallel moving walkway strips far below carrying crowds of tiny people the size of ants, ramps and bridges between levels, 1950s retro-futurist architecture. The nearest person is at least fifty metres away; the foreground is an empty steel railing. No faces, no billboards, no screens.",
+   "checks": {
+    "narration": "纽约这样的大城，被钢铁和混凝土整个包了起来……上下班，人们站上一条条会移动的路带。这就是“钢穴”。",
+    "count": {
+     "humans": "许多小人物，没有主角"
+    },
+    "must": [
+     "一座完全封闭的城市：头顶是天花板/穹顶，画面任何地方都看不到天空",
+     "层层叠叠的多层城市结构",
+     "移动路带或宽阔的步道上有人群",
+     "整体是钢铁与混凝土、人工照明"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景出现大特写的人脸或头像（广告牌、屏幕上的脸也不行）"
+    ]
+   }
+  },
+  {
+   "id": "1-48",
+   "refs": [],
+   "scene": "On a terrace of an airy, sparsely populated world, a tall, healthy Spacer man in a long pristine white robe stands calmly, attended by a humanoid metal robot servant. Behind them, the night sky is filled with many small planets scattered among the stars. Exactly one human and one robot.",
+   "checks": {
+    "narration": "地球人很早就走向了太空。他们的后代，如今分布在五十个外围世界，人称太空族——人少、长寿、身边全是机器人，对地球来的移民几乎关上了大门。",
+    "count": {
+     "humans": 1,
+     "robots": 1
+    },
+    "must": [
+     "一个穿白色长袍的人",
+     "他身边有一台机器人",
+     "天空中散布着多颗星球"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-49",
+   "refs": [],
+   "scene": "A crowded open-plan police office inside an enclosed city, lit by flat artificial light. In the middle, an empty desk with its chair pushed back; beside it stands a robot clerk with a smooth, hard, pale white plastic shell and a fixed, foolish grin, holding a stack of folders.",
+   "checks": {
+    "narration": "太空族在纽约大城辖区里有一片自己的住区，叫太空城。在太空族那里，机器人是伺候人的；在钢穴里，机器人是来抢饭碗的——警局里一个年轻人的差事，就被一台机器人顶替了。",
+    "must": [
+     "室内的警局办公区",
+     "一个空着的工位",
+     "工位旁站着一台白色塑料外壳、脸上挂着呆笑的机器人"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "1-50",
+   "refs": [
+    "baley"
+   ],
+   "scene": "A plain office. Elijah Baley stands right in front of a tall window with his back half turned to the room, gazing out at the rain streaming down the glass; behind him, seated at his desk, a heavy-set middle-aged man with an ordinary round face, soft plump lips and thick old-fashioned glasses, wearing a plain grey civilian suit and tie. Exactly two people.",
+   "checks": {
+    "narration": "纽约警局的便衣刑警以利亚·贝莱，四十二岁，见过的雨屈指可数，也最看不惯机器人。这天，局长把他叫进办公室：太空城里死了人，太空族的科学家萨顿博士，被人杀了。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "以利亚·贝莱：黑发、长脸、四十多岁的男人，穿灰褐色外套",
+     "窗外在下雨（玻璃上有雨水）",
+     "贝莱站在窗前望着雨"
+    ],
+    "should": [
+     "屋里还有一个戴眼镜的胖男人坐在桌后"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "贝莱穿制服，或他的衣服上有臂章、肩章、徽章"
+    ]
+   },
+   "desc": {
+    "baley": "a tired man in his forties, long serious face, dark hair, deep-set brown eyes under heavy brows, slight stoop, wearing a rumpled grey-brown civilian suit jacket over a plain white shirt and a dark tie, plain fabric with no patches, no badges, no insignia"
+   }
+  },
+  {
+   "id": "1-51",
+   "refs": [
+    "baley"
+   ],
+   "scene": "a heavy-set middle-aged man with an ordinary round face, soft plump lips and thick old-fashioned glasses, wearing a plain grey civilian suit and tie leans forward across his desk, talking earnestly; across the desk, Elijah Baley listens, his face darkening, jaw clenched. Exactly two people.",
+   "checks": {
+    "narration": "案子交给贝莱，还要他跟太空族派来的搭档合作——一台机器人。办砸了，地球可能要付一大笔赔偿。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "以利亚·贝莱：黑发、长脸、四十多岁的男人，穿灰褐色外套",
+     "桌子对面是一个戴厚眼镜的胖男人，在说话",
+     "贝莱脸色阴沉"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "贝莱穿制服，或他的衣服上有臂章、肩章、徽章"
+    ]
+   },
+   "desc": {
+    "baley": "a tired man in his forties, long serious face, dark hair, deep-set brown eyes under heavy brows, slight stoop, wearing a rumpled grey-brown civilian suit jacket over a plain white shirt and a dark tie, plain fabric with no patches, no badges, no insignia"
+   }
+  },
+  {
+   "id": "1-52",
+   "refs": [
+    "daneel:caves"
+   ],
+   "scene": "A row of identical closed sliding doors set in a grey steel wall. Beside one of the doors stands a tall man with a broad face, high cheekbones and short copper-coloured hair, calm and perfectly still. Exactly one person.",
+   "checks": {
+    "narration": "贝莱来到通往太空城的一排出口前。门边站着一个人：宽脸，高颧骨，铜色短发。贝莱认定，这是个太空族。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "一排关着的门",
+     "机·丹尼尔：铜色短发、宽脸高颧骨、英俊的男人，浅青色衬衫，站在门边"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   },
+   "desc": {
+    "daneel:caves": "a calm, strikingly handsome, tall and sturdily built man who looks about thirty, broad face with high cheekbones, short copper-coloured hair combed flat and back, calm brown eyes, perfectly symmetrical face, upright motionless posture, wearing a plain pale teal shirt open at the collar with a zip down the front, and dark teal trousers with an orange stripe down each side"
+   }
+  },
+  {
+   "id": "1-53",
+   "refs": [
+    "baley",
+    "daneel:caves"
+   ],
+   "scene": "Medium shot in a grey enclosed corridor lined with closed doors. On the left the detective Elijah Baley, seen in profile, holds his right hand out halfway for a handshake and has stopped it in mid-air, with a wide gap of empty air between his fingers and the other man. On the right, two full steps away, R. Daneel Olivaw stands calm and still with both arms hanging at his sides, looking at Baley. Exactly two people, nobody touching.",
+   "checks": {
+    "narration": "贝莱伸出手，伸到一半，又垂了下去。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "以利亚·贝莱：黑发、长脸、四十多岁的男人，穿灰褐色外套",
+     "机·丹尼尔：铜色短发、英俊、站得笔直，浅色衬衫",
+     "贝莱的手伸到一半停在半空：手没有碰到任何人，两人没有握手",
+     "丹尼尔双手垂在身侧，平静地看着贝莱",
+     "背景是关着门的走廊"
+    ],
+    "should": [
+     "丹尼尔穿深青色长裤、两侧有橙色条纹"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   },
+   "desc": {
+    "daneel:caves": "a calm, strikingly handsome, tall and sturdily built man who looks about thirty, broad face with high cheekbones, short copper-coloured hair combed flat and back, calm brown eyes, perfectly symmetrical face, upright motionless posture, wearing a plain pale teal shirt open at the collar with a zip down the front, and dark teal trousers with an orange stripe down each side"
+   }
+  },
+  {
+   "id": "1-54a",
+   "refs": [
+    "baley"
+   ],
+   "scene": "Close-up of Elijah Baley, a tired detective in his forties in a rumpled grey-brown civilian city suit with a high collar, uneasy and sweating, running his damp hand back through his dark hair, eyes lowered, in a grey corridor. Exactly one person.",
+   "checks": {
+    "narration": "那人报出的，正是贝莱要找的名字：机·丹尼尔·奥利瓦。名字前面那个“机”字，就是机器人的意思。贝莱把汗湿的手往头发里拨了一下，",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "以利亚·贝莱：黑发、长脸、四十多岁的男人，穿灰褐色外套",
+     "他用手往头发里拨",
+     "神情不自在"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "他穿制服，或衣服上有臂章、肩章、徽章"
+    ]
+   },
+   "desc": {
+    "baley": "a tired man in his forties, long serious face, dark hair, deep-set brown eyes under heavy brows, slight stoop, wearing a rumpled grey-brown civilian suit jacket over a plain white shirt and a dark tie, plain fabric with no patches, no badges, no insignia"
+   }
+  },
+  {
+   "id": "1-54b",
+   "refs": [
+    "baley",
+    "daneel:caves"
+   ],
+   "scene": "Medium shot in a grey enclosed corridor lined with closed doors. The detective Elijah Baley, on the left, and R. Daneel Olivaw, on the right, shake hands, their right hands clasped between them. Exactly two people.",
+   "checks": {
+    "narration": "才重新伸了出去。",
+    "must": [
+     "以利亚·贝莱：黑发、长脸、四十多岁的男人，穿灰褐色外套",
+     "机·丹尼尔：铜色短发、英俊、站得笔直，浅色衬衫",
+     "两人在握手"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ],
+    "count": {
+     "humans": 2,
+     "robots": 0
+    }
+   },
+   "desc": {
+    "daneel:caves": "a calm, strikingly handsome, tall and sturdily built man who looks about thirty, broad face with high cheekbones, short copper-coloured hair combed flat and back, calm brown eyes, perfectly symmetrical face, upright motionless posture, wearing a plain pale teal shirt open at the collar with a zip down the front, and dark teal trousers with an orange stripe down each side"
+   }
+  },
+  {
+   "id": "1-55",
+   "refs": [
+    "daneel:caves"
+   ],
+   "scene": "Portrait of R. Daneel Olivaw facing the viewer, calm and perfectly composed, in a grey corridor. Head and shoulders.",
+   "checks": {
+    "narration": "这是一台新型机器人，还在实验阶段，照着死者萨顿博士的样子造的。他叫丹尼尔·奥利瓦。他是贝莱这辈子见过、最不像机器人的机器。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "机·丹尼尔：铜色短发、宽脸高颧骨、英俊的男人，浅青色衬衫",
+     "正脸，平静"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   },
+   "desc": {
+    "daneel:caves": "a calm, strikingly handsome, tall and sturdily built man who looks about thirty, broad face with high cheekbones, short copper-coloured hair combed flat and back, calm brown eyes, perfectly symmetrical face, upright motionless posture, wearing a plain pale teal shirt open at the collar with a zip down the front, and dark teal trousers with an orange stripe down each side"
+   }
+  },
+  {
+   "id": "1-56",
+   "refs": [],
+   "scene": "Cosmic split composition. On the left, dozens of small green and blue planets scattered across space. On the right, the night side of the huge Earth, its whole surface glittering with a dense web of city lights. Pure cosmic composition, empty space all around.",
+   "checks": {
+    "narration": "外围世界有五十个，每一个都靠机器人供养。有些太空族最在意的，是一笔账：五十个世界加起来，最多五十五亿人；光地球就有八十亿。这八十亿人，算不算机器人要保护的“人类”？",
+    "must": [
+     "左边：好几颗小星球散布在太空",
+     "右边：一颗很大的地球，夜面布满城市灯光"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ],
+    "count": {
+     "humans": 0
+    }
+   }
+  },
+  {
+   "id": "1-56b",
+   "refs": [],
+   "scene": "A single elegant isolated mansion on a vast empty estate under a pale sky, rolling fields to the horizon, rows of robots working the fields far away, an atmosphere of utter solitude. Pure wide landscape painting, empty foreground of bare earth.",
+   "checks": {
+    "narration": "（下一集预告）下一集：一个人们几乎从不当面相见的世界，一台被“杀死”的机器人，和一条比第一法则更大的法则。",
+    "must": [
+     "一座孤零零的宅邸，周围是广阔的空地",
+     "远处田里有机器人在干活"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ],
+    "count": {
+     "humans": 0
+    }
+   }
+  },
+  {
+   "id": "1-57",
+   "refs": [
+    "daneel:caves"
+   ],
+   "scene": "R. Daneel Olivaw standing perfectly still in a grey enclosed corridor, full figure, looking calmly straight at the viewer, cold artificial light.",
+   "checks": {
+    "narration": "这个人，才刚刚开始。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "机·丹尼尔：铜色短发、宽脸高颧骨、英俊的男人，浅青色衬衫",
+     "站着，一动不动（全身或大半身都可以）",
+     "看着镜头"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   },
+   "desc": {
+    "daneel:caves": "a calm, strikingly handsome, tall and sturdily built man who looks about thirty, broad face with high cheekbones, short copper-coloured hair combed flat and back, calm brown eyes, perfectly symmetrical face, upright motionless posture, wearing a plain pale teal shirt open at the collar with a zip down the front, and dark teal trousers with an orange stripe down each side"
+   }
+  }
+ ]
+}

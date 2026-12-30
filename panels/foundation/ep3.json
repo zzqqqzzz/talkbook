@@ -1,0 +1,1584 @@
+{
+ "size": [
+  1344,
+  768
+ ],
+ "panels": [
+  {
+   "id": "3-01",
+   "refs": [],
+   "scene": "A whole round planet seen from far away in space, half in sunlight and half in night, with a thin hazy blue atmosphere at its rim: its entire surface is one endless city of countless small rounded metal domes, like the skin of a pearl, the night half glittering with millions of tiny city lights. Smooth, majestic. Stars around it.",
+   "checks": {
+    "narration": "有一颗行星，几乎整个地面都被穹顶盖住了。四百多亿人住在穹顶下面；它统治着将近两千五百万个有人住的世界。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "一颗完整的圆形行星（球体），有一层薄薄的大气",
+     "整个表面是城市穹顶和灯光，看不见陆地和海洋"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）",
+     "像一座战斗空间站（有沟槽、炮口或巨大的凹盘）"
+    ]
+   }
+  },
+  {
+   "id": "3-02",
+   "refs": [
+    "cleon1",
+    "seldon:young"
+   ],
+   "scene": "A vast, opulent imperial audience chamber. On a raised seat sits the young Galactic Emperor Cleon I; standing before him, a little below, the young mathematician Hari Seldon, hands at his sides, respectful but uneasy. Exactly two people.",
+   "checks": {
+    "narration": "这里的皇帝，召见了一个三十二岁的数学家，问他：用你的数学算一算，我会不会被人刺杀？",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "克里昂一世：三十多岁的皇帝，深色卷发，白、金、紫色的华丽长袍，坐着",
+     "谢顿：三十出头、圆脸、深色短发的男人，蓝灰色短上衣，站在他面前"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "谢顿看起来像少年或小孩（脸太稚嫩、个子像孩子）",
+     "皇帝胸前或衣领上有星形的大徽章"
+    ]
+   }
+  },
+  {
+   "id": "3-03",
+   "refs": [],
+   "scene": "A glowing cloud of tiny blue-white points of light in darkness, like a swarm, dense at the centre and fading at the edges; one single bright point has a faint blurred trail, its path smeared and uncertain.",
+   "checks": {
+    "narration": "数学家说：一个电子会往哪里跑，谁也算不出来；算得出来的，只有一大群电子的平均。一门只算得了亿万人的学问，救得了一个人吗？",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "黑暗中一团发光的小光点（像一群）",
+     "其中一个光点拖着模糊的轨迹"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "3-04",
+   "refs": [],
+   "scene": "A very long glowing horizontal timeline bar stretching across a starry deep-space background, with evenly spaced plain tick marks receding toward the right; a single small bright marker sits at the very far right end of the bar, and a large round magnifying lens hovers over the last short stretch of the bar at the right end, enlarging it.",
+   "checks": {
+    "narration": "上一集结尾，他落了单，要守护整个银河。这一集，一万九千多年过去了。人类早已散布到整个银河，建起了一个帝国。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "一条横贯画面的刻度轴（等距的刻度线）",
+     "发光的游标在最右端",
+     "最右端那一段被一块放大镜放大"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "刻度上有数字",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "3-05",
+   "refs": [],
+   "scene": "Deep black space with three distant stars far apart from each other, each one glowing with a soft halo of a different colour: amber, red and pale blue. Quiet, vast.",
+   "checks": {
+    "narration": "这漫长的岁月，我们先用两分钟，看三个故事。那时候，帝国还没变成帝国。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "深空里三颗相隔很远的星，各自发着光"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "3-06",
+   "refs": [],
+   "scene": "The bridge of an old starship: a young man in a dark spacer's jacket and a tall grey-haired older man in a long ruler's robe stand side by side at a wide viewport, seen from behind and the side, looking out at a vast dark nebula of black dust edged with glowing red gas. Exactly two people.",
+   "checks": {
+    "narration": "《繁星若尘》：星云里的一群小王国，被太暴人统治着。年轻的贵族拜伦，父亲被太暴人处死，他去找传说中的“叛军世界”。结局是：叛军的首领，就是那个装了二十年糊涂的执政者；他藏着的武器，是地球上的一份古老文件——《美利坚合众国宪法》。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "飞船舰桥，一个年轻人和一个灰发的年长男人并排站在舷窗前",
+     "窗外是巨大的暗色星云"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "3-07",
+   "refs": [],
+   "scene": "Endless fields of tall fibre plants with vivid scarlet and golden blossoms under a blazing, too-bright white sun low in the sky, its glare washing the horizon. A few tiny distant figures of farm workers among the rows.",
+   "checks": {
+    "narration": "《星空暗流》：弗罗伦纳的农民，世世代代替萨克的贵族，种一种只长在那里的纤维。一个来自地球的太空分析员发现，弗罗伦纳的太阳快要爆成新星，却被人抹掉了记忆。结局是：真相被翻了出来，整颗行星的人，开始撤离。",
+    "must": [
+     "一望无际的作物田，开着鲜红和金黄的花",
+     "天上一颗刺眼的太阳"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "3-08",
+   "refs": [],
+   "scene": "Night. A small military aircraft dives steeply out of a dark sky toward a lonely star-shaped five-pointed stone building on a patch of dark ground; the building is bursting apart in a huge orange fireball. Far wider landscape glowing faintly.",
+   "checks": {
+    "narration": "《苍穹一粟》：一个芝加哥的退休裁缝，一抬脚，掉进了遥远的未来。那时的地球又穷又受人轻视，地球上的狂热分子，要放出一种病毒，毁掉整个银河。他的大脑被一台机器改造过，能读人心；病毒放出去之前，他用这个本事驱使一名飞行员，炸掉了藏病毒的圣殿。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "夜空中一架飞机俯冲",
+     "地面一座五角星形的建筑正在爆炸起火"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "3-09",
+   "refs": [],
+   "scene": "A plain student bedroom at night: on the bedside table an old-fashioned handheld radiation counter with a small round dial and a short metal probe. Through the window beyond, a grey, barren, lifeless landscape under a dull sky.",
+   "checks": {
+    "narration": "三本书里，有两条线一直没断。第一条：地球，一直带着放射性。外星来的大学生，到地球第一周就要买一个辐射计数器；太空分析员说，他的家乡是一颗有放射性的行星；《苍穹一粟》的结尾，整个银河运来正常的泥土，地球人要一块一块，把有放射性的土换掉。上一集吉斯卡放过的那件事，就是这样的下场。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "床头柜上放着一个老式的手持辐射计数器",
+     "窗外是灰暗荒凉的大地"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "3-10",
+   "refs": [],
+   "scene": "A large three-dimensional holographic map of the spiral galaxy floating in a dark room: near its centre a small cluster of stars glows deep red, and the red spreads outward in rings across more and more stars.",
+   "checks": {
+    "narration": "第二条：川陀在长大。《繁星若尘》里，还没有人提到川陀；《星空暗流》里，川陀已经从五个世界组成的小共和国，长成快要吞下整个银河的帝国；到了《苍穹一粟》，整个银河都归川陀统治。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "一张立体的银河星图",
+     "中心附近一小片星是红色的，红色向外一圈圈扩散"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "3-11",
+   "refs": [],
+   "scene": "The same three-dimensional holographic map of the spiral galaxy, now almost entirely glowing deep red, with one point near the centre shining brightest of all.",
+   "checks": {
+    "narration": "不是我们这条线，但川陀这个名字，已经在那里了。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "立体银河星图几乎全被红色染满",
+     "中心有一点最亮"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "3-12",
+   "refs": [
+    "seldon:young"
+   ],
+   "scene": "A huge convention hall under a soaring metal dome, crowded with delegates in many styles of clothing. In the foreground, the young mathematician Hari Seldon looks around with alert curious eyes, a satchel strap across his chest, clearly a newcomer.",
+   "checks": {
+    "narration": "后来，川陀成了整个银河帝国的首都，就是冷开场里那颗穹顶下的行星。一个叫哈里·谢顿的年轻人，从外围的小世界赫利肯来到这里，参加十年一次的数学大会。",
+    "must": [
+     "谢顿：三十出头、圆脸、深色短发的男人，蓝灰色短上衣，在前景",
+     "背景是穹顶下的大会场和人群"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "谢顿看起来像少年或小孩（脸太稚嫩、个子像孩子）"
+    ]
+   }
+  },
+  {
+   "id": "3-13",
+   "refs": [
+    "seldon:young"
+   ],
+   "scene": "Hari Seldon stands on a lecture stage, one hand raised mid-explanation; behind him a huge glowing display of smooth curves and bell-shaped probability distributions in blue light, with no numbers and no letters.",
+   "checks": {
+    "narration": "他在会上发表了一篇论文：选对起点，做对假设，就能压住混乱，算出人类社会的大趋势和各种可能的几率——但算不出细节。他把这门学问叫“心理史学”。可他自己也承认：这只证明了理论上做得到，实际上做不到。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "谢顿：三十出头、圆脸、深色短发的男人，蓝灰色短上衣，站在讲台上",
+     "身后是发光的曲线和钟形分布图"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "图上有数字或字母",
+     "谢顿看起来像少年或小孩（脸太稚嫩、个子像孩子）"
+    ]
+   }
+  },
+  {
+   "id": "3-14",
+   "refs": [
+    "cleon1",
+    "seldon:young"
+   ],
+   "scene": "The imperial audience chamber: Emperor Cleon I sits on an ornate throne, chin raised; Hari Seldon stands before him, shaking his head slightly with an apologetic open hand. Exactly two people.",
+   "checks": {
+    "narration": "皇帝克里昂一世召他进宫。皇帝想要的，是一个能安定人心的预言。谢顿说，他的数学，对实际问题毫无用处。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "克里昂一世：三十多岁的皇帝，深色卷发，白、金、紫色的华丽长袍，坐在宝座上",
+     "谢顿：三十出头、圆脸、深色短发的男人，蓝灰色短上衣，站着"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "谢顿看起来像少年或小孩（脸太稚嫩、个子像孩子）",
+     "皇帝胸前或衣领上有星形的大徽章"
+    ]
+   }
+  },
+  {
+   "id": "3-15",
+   "refs": [
+    "cleon1"
+   ],
+   "scene": "In the foreground, Emperor Cleon I on his throne with a scornful little smile. Behind him, half hidden in the shadows of tall pillars, several courtiers in long robes and palace guards in sleek dark grey futuristic uniforms stand watching him.",
+   "checks": {
+    "narration": "冷开场那个问题，谢顿还有后半句回答：近四百年来，差不多一半的皇帝死于刺杀，所以陛下遇刺的机会，大约是二分之一。皇帝冷笑：这种答案，随便哪个傻瓜都说得出来。谢顿又补了一句：几乎每一次行刺，都出自宫廷内部；对皇帝威胁最大的，是离皇帝最近的人。",
+    "must": [
+     "克里昂一世：三十多岁的皇帝，深色卷发，白、金、紫色的华丽长袍，带着冷笑",
+     "他身后的阴影里站着几个侍从和卫兵"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "皇帝胸前或衣领上有星形的大徽章"
+    ]
+   }
+  },
+  {
+   "id": "3-16",
+   "refs": [
+    "seldon:young"
+   ],
+   "scene": "Hari Seldon seen from behind walking alone out through a towering ornate palace gateway into a bright garden, small against the huge doors. Exactly one person.",
+   "checks": {
+    "narration": "皇帝让他走了。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "谢顿：三十出头、圆脸、深色短发的男人，蓝灰色短上衣（背影）",
+     "走出高大的宫门"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "谢顿看起来像少年或小孩（脸太稚嫩、个子像孩子）"
+    ]
+   }
+  },
+  {
+   "id": "3-17",
+   "refs": [
+    "daneel:demerzel",
+    "cleon1"
+   ],
+   "scene": "Inside the palace: the seated Emperor Cleon I listens with a frown, while the tall First Minister Eto Demerzel stands at his side, hands clasped behind his back, bending slightly to speak quietly near his ear. Exactly two people.",
+   "checks": {
+    "narration": "他一走，首相伊图·丹莫刺尔对皇帝说：放他走，但要用一根看不见的绳子拴住他；万一他落到别人手里，宁可谁都得不到他。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "丹莫刺尔：高大壮硕、脸庞方正的男人，深色头发向后梳，深绿和金色的高领长袍，弯腰低声说话",
+     "克里昂一世：三十多岁的皇帝，深色卷发，白、金、紫色的华丽长袍，坐着听"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "皇帝胸前或衣领上有星形的大徽章"
+    ]
+   }
+  },
+  {
+   "id": "3-18",
+   "refs": [],
+   "scene": "Seen from high above at night, countless tiny points of warm light flow together across a dark plain like a wide glowing river with a clear overall direction; among them, a single point of light drifts off on its own, its course unclear.",
+   "checks": {
+    "narration": "这一集最要紧的一句话，先记住：心理史学，就像统计出来的物理定律。它算得出亿万人往哪里走，永远算不出一个人。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "无数小光点汇成一条发光的河流",
+     "有一个光点单独偏离出去"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "3-19",
+   "refs": [
+    "seldon:young",
+    "daneel:hummin"
+   ],
+   "scene": "A small sunlit park on Trantor with a fountain. Hari Seldon sits on a curved chair, tense, as two rough young men in loud clothes lean in over him menacingly. To one side, Chetter Hummin rises calmly from his seat to stand beside Seldon. Exactly four people.",
+   "checks": {
+    "narration": "第二天，谢顿在一座小公园里，被两个流氓找上门。旁边一个自称记者的男人，站出来帮他把人赶走了。他叫夫铭。",
+    "count": {
+     "humans": 4,
+     "robots": 0
+    },
+    "must": [
+     "谢顿：三十出头、圆脸、深色短发的男人，蓝灰色短上衣，坐着",
+     "夫铭：相貌普通、神情严肃的中年男人，深褐色短发，棕色上衣、深色长外套，站起来",
+     "两个流里流气的年轻人逼近"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "谢顿看起来像少年或小孩（脸太稚嫩、个子像孩子）"
+    ]
+   }
+  },
+  {
+   "id": "3-20",
+   "refs": [
+    "daneel:hummin",
+    "seldon:young"
+   ],
+   "scene": "Inside a sleek high-speed train carriage racing through a tunnel, streaks of tunnel lights flashing past the windows. Chetter Hummin sits facing Hari Seldon, speaking gravely; Seldon listens, stunned. Exactly two people.",
+   "checks": {
+    "narration": "夫铭告诉他：首相已经盯上你了。还有一件事，几个字就说得完：银河帝国，就要灭亡了。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "夫铭：相貌普通、神情严肃的中年男人，深褐色短发，棕色上衣、深色长外套，神情严肃地说话",
+     "谢顿：三十出头、圆脸、深色短发的男人，蓝灰色短上衣，愣住",
+     "窗外是飞驰而过的隧道灯光"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "谢顿看起来像少年或小孩（脸太稚嫩、个子像孩子）"
+    ]
+   }
+  },
+  {
+   "id": "3-21",
+   "refs": [
+    "dors",
+    "seldon:young"
+   ],
+   "scene": "A university campus courtyard under a high dome, trees and low buildings. Dors Venabili smiles and holds out her hand in greeting to Hari Seldon. Exactly two people.",
+   "checks": {
+    "narration": "夫铭带着他东躲西藏，先把他安顿在斯璀璘大学，请一位女历史学家照看他：铎丝·凡纳比里。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "铎丝：红金色短卷发的年轻女子，深绿色紧身外套和长裤，伸出手",
+     "谢顿：三十出头、圆脸、深色短发的男人，蓝灰色短上衣"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "谢顿看起来像少年或小孩（脸太稚嫩、个子像孩子）"
+    ]
+   }
+  },
+  {
+   "id": "3-22",
+   "refs": [
+    "seldon:young",
+    "dors"
+   ],
+   "scene": "A university library alcove: Hari Seldon sits slumped among tall stacks of small glowing book-reader tablets, rubbing his forehead in frustration; Dors Venabili leans on the table beside him. Exactly two people.",
+   "checks": {
+    "narration": "谢顿埋头翻历史，越翻越泄气：要推出心理史学的定律，得知道全部的历史；可历史学家总是挑挑拣拣，大家挑的又都是同样的东西。铎丝说：那样的话，你永远写不出来。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "谢顿：三十出头、圆脸、深色短发的男人，蓝灰色短上衣，被一大堆阅读板围着，很沮丧",
+     "铎丝：红金色短卷发的年轻女子，深绿色紧身外套和长裤，在他旁边"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "谢顿看起来像少年或小孩（脸太稚嫩、个子像孩子）"
+    ]
+   }
+  },
+  {
+   "id": "3-23",
+   "refs": [
+    "seldon:young"
+   ],
+   "scene": "On top of the world-city's domes: an endless grey landscape of dome roofs with patches of scrubby wild vegetation under a heavy overcast sky, wind blowing. Hari Seldon lies curled up alone on the cold surface, shivering. Exactly one person.",
+   "checks": {
+    "narration": "他不死心，爬到穹顶上面去看——川陀人管那里叫“上方”。结果和同伴走散，在冷风里迷了路，冻倒在地上。是铎丝找到他，把他救了回来。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "谢顿：三十出头、圆脸、深色短发的男人，蓝灰色短上衣，一个人蜷倒在地上",
+     "灰色阴天，穹顶顶上的荒野"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "谢顿看起来像少年或小孩（脸太稚嫩、个子像孩子）"
+    ]
+   }
+  },
+  {
+   "id": "3-24",
+   "refs": [
+    "seldon:young",
+    "dors"
+   ],
+   "scene": "A dim, hushed sacred hall lit by a single shaft of light. In its centre stands a tall metal humanoid statue of a robot, gleaming dully. In the foreground two figures in white robes and tight bald skin caps gaze up at it, seen from behind and the side. Exactly two people and one metal statue.",
+   "checks": {
+    "narration": "下一站，麦曲生。这是一个守着古老典籍的封闭族群，男男女女一进入青春期就做脱毛手术，从此一根头发也没有。他们的书里写着，自己的故乡叫“奥罗拉”，就是上一集那个奥罗拉。谢顿和铎丝偷偷闯进他们的圣地，看见了一尊金属的人像：一个机器人。",
+    "count": {
+     "humans": 2,
+     "robots": 1
+    },
+    "must": [
+     "昏暗的大厅中央立着一尊金属的人形机器人像",
+     "前景两个人戴着光头头套、穿白袍，仰头看它"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "谢顿看起来像少年或小孩（脸太稚嫩、个子像孩子）"
+    ]
+   },
+   "desc": {
+    "seldon:young": "a man of thirty-two with a smooth round face, his whole head covered by a tight smooth flesh-coloured skin cap so that he looks completely bald, wearing a loose plain white kirtle robe with a belt",
+    "dors": "a slim young woman with a round face and full lips, her whole head covered by a tight smooth flesh-coloured skin cap so that she looks completely bald, wearing a loose plain grey-white kirtle robe with a belt"
+   }
+  },
+  {
+   "id": "3-25",
+   "refs": [
+    "daneel:hummin"
+   ],
+   "scene": "An austere white chamber. In the foreground, Chetter Hummin faces a stern, very old man who is completely hairless, no eyebrows, sharp piercing blue eyes, wearing a long plain white robe with a wide red sash, speaking calmly and persuasively; the old man listens coldly. Behind them, small in the background, two figures in white robes wait.",
+   "checks": {
+    "narration": "两人当场被抓。又是夫铭赶来，说服了麦曲生的领袖日主十四，放他们走。",
+    "must": [
+     "夫铭：相貌普通、神情严肃的中年男人，深褐色短发，棕色上衣、深色长外套",
+     "一个完全没有头发的老人，锐利的蓝眼睛，白色长袍，面对着他"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "3-26a",
+   "refs": [
+    "amaryl"
+   ],
+   "scene": "A hot, steamy industrial heat-sink level deep underground: shirtless workers sweat among huge pipes and vents in red light. In the foreground, a young worker with a thick moustache, its ends turned up, wipes his brow and looks up with eager, intelligent eyes.",
+   "checks": {
+    "narration": "再下一站，达尔，一个穷区。谢顿在这里遇见两个人：一个是在热闾里干苦活的工人雨果·阿马瑞尔，没钱上学，靠电脑自学数学；",
+    "must": [
+     "雨果：年轻男人，浓密的八字胡两端上翘（在热闾里可以光着上身）",
+     "背景是蒸汽、管道和干活的工人"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "3-26b",
+   "refs": [
+    "raych"
+   ],
+   "scene": "A grimy crowded street in a poor sector of Trantor. In the foreground, a small streetwise twelve-year-old boy in a ragged oversized grey shirt leans against a wall, grinning cheekily.",
+   "checks": {
+    "narration": "一个是街头的流浪男孩，芮奇。",
+    "must": [
+     "芮奇：十二岁左右的瘦小男孩，深色卷发，破旧宽大的灰衬衫",
+     "破旧拥挤的街道"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "3-27",
+   "refs": [
+    "rittah"
+   ],
+   "scene": "A dim cluttered little room lit by a lamp. In the foreground a very short, stout old woman with full round cheeks sits telling a story, her hands raised, eyes half closed as if remembering. Two listeners sit opposite her, seen from behind.",
+   "checks": {
+    "narration": "一位叫瑞塔嬷嬷的老妇人，给他们讲了一个很古老的故事：人类最早的世界，叫地球。那时候，有一个人造的人帮过地球；他从来没有死，一直活在某个角落，总有一天，他会回来。",
+    "must": [
+     "一个很矮很胖的老妇人，圆脸，深色披肩，在讲故事",
+     "对面坐着两个听的人（背影）"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "3-28",
+   "refs": [
+    "dors"
+   ],
+   "scene": "A narrow grimy street. Dors Venabili stands poised in a fighting stance with a long knife in each hand. Facing her, a big burly man with a black moustache staggers back clutching his bleeding face, his own knife falling. A ring of roughs watches in shock in the background.",
+   "checks": {
+    "narration": "在达尔，一群混混把他们堵在路上，带头的要对铎丝下手。铎丝双手一闪，各亮出一把刀；他也拔出刀来。几个回合，就把他砍得落荒而逃，其余的人一哄而散。谢顿简直不敢相信自己的眼睛。",
+    "must": [
+     "铎丝：红金色短卷发的年轻女子，深绿色紧身外套和长裤，双手各握一把刀",
+     "对面一个大块头往后退"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里有大片的血"
+    ]
+   }
+  },
+  {
+   "id": "3-29",
+   "refs": [
+    "thalus"
+   ],
+   "scene": "An open doorway in a modest apartment: a huge burly soldier stands filling the frame of the door, a long extravagantly curled blond moustache, crisp maroon uniform, polite but unmoving. Exactly one person.",
+   "checks": {
+    "narration": "达尔也待不下去了。来接他们的是一个中士，只说奉了“上级”的命令。谢顿以为是夫铭派来的；其实，他是另一个区——卫荷——的人。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "中士：魁梧的大块头士兵，长长的弯曲金色八字胡，暗红色制服，站在门口"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "3-30",
+   "refs": [
+    "rashelle",
+    "seldon:young"
+   ],
+   "scene": "A lavish palace room with ornate furniture. Rashelle leans toward Hari Seldon, talking eagerly with bright ambitious eyes; Seldon leans back, refusing, arms folded. Exactly two people.",
+   "checks": {
+    "narration": "卫荷区的区长，年纪大了，真正掌权的，是他的女儿芮喜尔。她想推翻皇帝，自己统治川陀；谢顿的名字，正好拿来号召人心：只要那位大数学家宣布，心理史学预测川陀可以自己治理自己，人们就会相信。谢顿不肯当这个江湖术士。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "芮喜尔：丰满的中年女人，头发略带灰白、盘成华丽的发髻，酒红和金色的华丽长裙，热切地说话",
+     "谢顿：三十出头、圆脸、深色短发的男人，蓝灰色短上衣，抱着手臂拒绝"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "谢顿看起来像少年或小孩（脸太稚嫩、个子像孩子）"
+    ]
+   }
+  },
+  {
+   "id": "3-31",
+   "refs": [],
+   "scene": "Night over a sector of the world-city: a dense formation of sleek imperial jet aircraft sweeps low over the dome roofs and towers, their lights streaking.",
+   "checks": {
+    "narration": "可是政变还没发动，就散了。她手下的军官，不愿意听命于一个女人。一夜之间，帝国的部队开进卫荷，几乎没遇到抵抗，卫荷投降了。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "夜空中一大队喷射机低飞掠过城市"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "3-32a",
+   "refs": [
+    "thalus",
+    "rashelle"
+   ],
+   "scene": "A palace room. In the foreground, the huge blond-moustached sergeant holds out a hand weapon pointing past the viewer, his arm trembling, his face anguished. Beside him, Rashelle points furiously and shouts an order. Exactly two people.",
+   "checks": {
+    "narration": "芮喜尔走投无路，命令那个中士开枪打死谢顿：她得不到的，也不能让首相得到。谢顿站着没动，提醒中士：十天前我饶了你一命，你用荣誉担保过，会保护我。中士的手垂了下来，枪掉在地上。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "中士：魁梧的大块头士兵，长长的弯曲金色八字胡，暗红色制服，举着武器，手在发抖",
+     "芮喜尔：丰满的中年女人，头发略带灰白、盘成华丽的发髻，酒红和金色的华丽长裙，在旁边厉声下令"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "3-32b",
+   "refs": [
+    "rashelle",
+    "raych",
+    "dors"
+   ],
+   "scene": "A palace room, a moment of action. On the left, Rashelle holds a hand weapon in both hands, hesitating. In the middle, a small skinny twelve-year-old boy with dark curly hair throws himself in front of her with arms spread wide, his face fierce and frightened, mouth shut, not smiling. From the right, Dors Venabili lunges in mid-leap toward Rashelle. Exactly three people. No blood, no one lying on the floor.",
+   "checks": {
+    "narration": "芮喜尔捡起枪，打死了中士，又转过来对准谢顿。小芮奇冲上去，挡在两人中间。就在芮喜尔迟疑的那一下，铎丝扑过去，把她撞倒在地。",
+    "count": {
+     "humans": 3,
+     "robots": 0
+    },
+    "must": [
+     "芮喜尔：丰满的中年女人，头发略带灰白、盘成华丽的发髻，酒红和金色的华丽长裙，双手拿着武器，在迟疑",
+     "芮奇：十二岁左右的瘦小男孩，深色卷发，破旧宽大的灰衬衫，张开双臂挡在前面",
+     "铎丝：红金色短卷发的年轻女子，深绿色紧身外套和长裤，从一侧扑过来"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里有血",
+     "有人倒在地上",
+     "男孩在笑"
+    ]
+   }
+  },
+  {
+   "id": "3-33",
+   "refs": [
+    "seldon:young"
+   ],
+   "scene": "Hari Seldon sits in a chair in a ransacked palace room, a captured hand weapon resting loosely in his lap, staring into the distance, lost in a sudden thought. Exactly one person.",
+   "checks": {
+    "narration": "谢顿饶了芮喜尔。这一路的逃亡，也让他想通了心理史学的第一步。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "谢顿：三十出头、圆脸、深色短发的男人，蓝灰色短上衣，坐在椅子上，手里松松地拿着武器",
+     "眼神放空，像在想事情"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "谢顿看起来像少年或小孩（脸太稚嫩、个子像孩子）"
+    ]
+   }
+  },
+  {
+   "id": "3-34a",
+   "refs": [],
+   "scene": "A whole round planet floating in space, its surface divided into hundreds of irregular puzzle-like pieces, each piece a different colour; far behind it, the stars of the galaxy are pale and faded.",
+   "checks": {
+    "narration": "点醒他的，竟然是芮喜尔早先拉拢他时说的一句话：她只要川陀，外面那些世界，等于不存在。谢顿一路从这个区逃到那个区，每个区都像一个不同的世界。他忽然明白：川陀有八百个区，本身就够复杂，复杂到心理史学有意义；可是和整个帝国比，又够简单，简单到也许真算得出来。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "一颗圆形行星，表面分成几百块颜色不同的拼图",
+     "背景的星空很淡"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "3-34b",
+   "refs": [
+    "seldon:young"
+   ],
+   "scene": "Inside a tall building at night: Hari Seldon stands at a big window, seen from behind and slightly to the side, looking down. Far below his feet spreads the endless glittering world-city of Trantor, layer upon layer of lit domes and towers to the horizon. Exactly one person.",
+   "checks": {
+    "narration": "先把川陀算出来，外面那两千五百万个世界，以后再当作修正加进去。他一直在遥远的过去里寻找那一个世界——其实，它一直就在他脚下。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "谢顿：三十出头、圆脸、深色短发的男人，蓝灰色短上衣，站在大窗前往下看（背影或侧面）",
+     "脚下是一望无际、灯火通明的城市"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "谢顿看起来像少年或小孩（脸太稚嫩、个子像孩子）"
+    ]
+   }
+  },
+  {
+   "id": "3-35",
+   "refs": [
+    "seldon:young",
+    "daneel:hummin"
+   ],
+   "scene": "A quiet dim room. Hari Seldon and Chetter Hummin sit facing each other across a small table; Seldon leans forward, intent and searching; half of Hummin's grave face is in shadow. Exactly two people.",
+   "checks": {
+    "narration": "接着，谢顿把一路上的怪事摆在一起，当面逼问夫铭，逼出了夫铭的一个秘密。夫铭承认了，答应给他需要的一切资料；条件是，这个秘密，他永远不能对外人说。这个秘密是什么，我们留到最后一集。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "谢顿：三十出头、圆脸、深色短发的男人，蓝灰色短上衣，身体前倾",
+     "夫铭：相貌普通、神情严肃的中年男人，深褐色短发，棕色上衣、深色长外套，半张脸在阴影里"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "谢顿看起来像少年或小孩（脸太稚嫩、个子像孩子）"
+    ]
+   }
+  },
+  {
+   "id": "3-36",
+   "refs": [
+    "seldon:young",
+    "dors"
+   ],
+   "scene": "A softly lit room. Hari Seldon and Dors Venabili stand very close, facing each other; he looks at her tenderly, she looks back uncertain and moved. Exactly two people.",
+   "checks": {
+    "narration": "最后，谢顿去找铎丝。他一样一样数出她身上那些不寻常的地方：反应快得惊人，肌肉结实得出奇，简直不像一个人。然后他说：我不在乎。他吻了她。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "谢顿：三十出头、圆脸、深色短发的男人，蓝灰色短上衣",
+     "铎丝：红金色短卷发的年轻女子，深绿色紧身外套和长裤",
+     "两人面对面站得很近"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "谢顿看起来像少年或小孩（脸太稚嫩、个子像孩子）"
+    ]
+   }
+  },
+  {
+   "id": "3-37",
+   "refs": [
+    "seldon:middle",
+    "dors",
+    "amaryl"
+   ],
+   "scene": "A comfortable study at the university, eight years later. Only three people in the room. In the foreground, Hari Seldon, now in his forties, stands beside Dors Venabili. In the background, a young man with a thick upturned moustache sits at a desk computer, working. Nobody else.",
+   "checks": {
+    "narration": "八年后，谢顿娶了铎丝，收养了芮奇。当年的热闾工雨果，成了一位数学家，跟着他一起做心理史学。",
+    "count": {
+     "humans": 3,
+     "robots": 0
+    },
+    "must": [
+     "谢顿：四五十岁、圆脸、深色头发的男人，深蓝灰色长袍",
+     "铎丝：红金色短卷发的年轻女子，深绿色紧身外套和长裤",
+     "背景里一个留八字胡的年轻人在电脑前工作"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   }
+  },
+  {
+   "id": "3-38",
+   "refs": [
+    "joranum"
+   ],
+   "scene": "Seen from low in the crowd, looking up at a high speaker's platform: one single politician stands at the front edge of the platform with both arms raised, speaking with a broad half-smile. Below him and beyond, filling the rest of the frame, a vast crowd of tiny figures with arms raised under the domes. Exactly one large figure in the picture.",
+   "checks": {
+    "narration": "这时，一个叫九九·久瑞南的政客，靠煽动群众，眼看就要扳倒首相丹莫刺尔，再往上，就是皇位。",
+    "must": [
+     "九九：高大、身体松软的男人，圆脸，浓密的沙色头发，灰色连身服，站在高台上演讲",
+     "台下远处人山人海"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "desc": {
+    "joranum": "a tall, broad politician with a round face, pale blue eyes and thick sandy hair, wearing a plain cool-grey one-piece jumpsuit"
+   }
+  },
+  {
+   "id": "3-39",
+   "refs": [
+    "seldon:middle",
+    "raych:adult"
+   ],
+   "scene": "A private study. Hari Seldon, in his forties, grips the shoulder of Raych, a short muscular young man with a bushy black moustache, and speaks to him earnestly, face to face. Exactly two people.",
+   "checks": {
+    "narration": "谢顿走了一步险棋。他先一本正经地告诉芮奇：丹莫刺尔不是机器人。然后，他让芮奇混进久瑞南的阵营，去告诉久瑞南一个“秘密”：首相，其实是个机器人。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "谢顿：四五十岁、圆脸、深色头发的男人，深蓝灰色长袍",
+     "芮奇：矮壮的年轻男人，深色卷发，浓密的黑色八字胡",
+     "谢顿郑重地对他说话"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "3-40",
+   "refs": [],
+   "scene": "A busy street in the world-city: scattered leaflets fly in the air and litter the pavement, and above the crowd a large glowing hologram shows the head and shoulders of a small boy speaking.",
+   "checks": {
+    "narration": "久瑞南出身麦曲生，从小听惯了机器人的传说，一下就信了，满川陀散播“首相是机器人”。",
+    "must": [
+     "街上满地飞着传单",
+     "人群上空有一个小男孩的全息投影"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "传单或画面上有可读的文字"
+    ]
+   }
+  },
+  {
+   "id": "3-41",
+   "refs": [
+    "daneel:demerzel"
+   ],
+   "scene": "A large holovision screen shows Eto Demerzel, the First Minister, at a podium, the corner of his mouth lifted in a small amused smile. In the foreground, the silhouettes of an audience, many of them laughing.",
+   "checks": {
+    "narration": "丹莫刺尔在全息电视上发表演说，什么都谈，就是不谈机器人。演说一结束，第一个问题就来了：首相先生，您是机器人吗？他先是微微一笑，接着笑出声来，满场观众跟着哄堂大笑。他只反问了一句：我真有必要回答吗？在人们的印象里，机器人最不会做的事，就是笑。",
+    "must": [
+     "屏幕上是丹莫刺尔：高大壮硕、脸庞方正的男人，深色头发向后梳，深绿和金色的高领长袍，带着一点笑容",
+     "前景是观众的剪影，有人在笑"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "3-42",
+   "refs": [],
+   "scene": "An austere white chamber: a stern, very old man who is completely hairless, no eyebrows, sharp piercing blue eyes, wearing a long plain white robe with a wide red sash holds open a long document with both hands, reading it with a cold, contemptuous expression. Exactly one person.",
+   "checks": {
+    "narration": "谢顿还把久瑞南的真实出身，连同证据，送到了麦曲生领袖的手里。麦曲生的领袖写信谴责他：一个叛离本族的人，犯了最重的亵渎罪。他成了人人眼里的骗子。久瑞南的把戏当场被揭穿，最后选择了流放。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "一个完全没有头发的老人，锐利的蓝眼睛，白色长袍",
+     "双手展开一份文书，神情冰冷"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "文书上有可读的文字"
+    ]
+   }
+  },
+  {
+   "id": "3-43",
+   "refs": [],
+   "scene": "An empty, softly lit palace office of the First Minister: a tall high-backed chair stands alone, and draped over its back hangs a long heavy black robe. The room is quiet and deserted, the door open onto an empty corridor.",
+   "checks": {
+    "narration": "可皇帝的结论是：这场危机证明，丹莫刺尔已经力不从心。他让丹莫刺尔退休，新首相，就是谢顿。丹莫刺尔离开了皇宫，从此没有人知道他去了哪里。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "空无一人的宫殿办公室",
+     "一张高背椅上搭着一件黑色长袍"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "3-44",
+   "refs": [],
+   "scene": "A dim room: a small dark opaque cube rests on a desk, and from it a three-dimensional cloud of glowing coloured curves and swirling lines spreads out into the air all around, filling the room with light. No numbers, no letters.",
+   "checks": {
+    "narration": "当了首相的谢顿，手里有了一样新工具：一个深色的小方块，线路是谢顿设计的，雨果亲手拼装。打开它，心理史学的方程式会在四周散开，变成一团立体的光。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "桌上一个深色的小立方体",
+     "四周漂浮着发光的立体曲线"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）",
+     "光里有数字或字母"
+    ]
+   }
+  },
+  {
+   "id": "3-45",
+   "refs": [
+    "raych:adult"
+   ],
+   "scene": "A sunny ceremony on the vast lawns of the imperial palace gardens, a crowd of gardeners and officials. In the foreground, a short muscular clean-shaven young man in a green gardener's smock stands stiffly, his eyes blank and glazed, staring at nothing.",
+   "checks": {
+    "narration": "将近十年后，久瑞南的余党又在密谋。芮奇奉谢顿之命混了进去，却早被识破。他们一直在芮奇的饭里下药，要在皇宫御苑迎接新园丁的那天，借他的手，刺杀谢顿。",
+    "must": [
+     "一个矮壮的年轻男人，深色卷发，没有胡子，穿绿色园丁上衣",
+     "眼神呆滞",
+     "背景是皇宫御苑里的典礼和人群"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "他留着八字胡"
+    ]
+   },
+   "desc": {
+    "raych:adult": "a short, wiry, muscular young man of about twenty, dark curly hair, clean-shaven upper lip, wearing a loose green palace gardener's smock with a hood thrown back"
+   }
+  },
+  {
+   "id": "3-46",
+   "refs": [
+    "raych:adult"
+   ],
+   "scene": "Palace gardens. In the foreground, the clean-shaven young man in a green gardener's smock raises a hand weapon, his face blank. Just behind him, a woman gardener with freshly cropped short hair, her hood pulled back, fires her own weapon. A flash of light, no blood.",
+   "checks": {
+    "narration": "芮奇拔出枪，对准了谢顿，眼神像在看一个陌生人。就在这时，一个扮成园丁的女保安官抢先开枪，打死了芮奇身后的刺客。她叫玛妮拉，后来成了芮奇的妻子。谢顿和芮奇，都活了下来。",
+    "must": [
+     "一个矮壮的年轻男人，深色卷发，没有胡子，穿绿色园丁上衣，举着武器",
+     "他身后一个剪短头发的女园丁在开枪"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里有血",
+     "他留着八字胡"
+    ]
+   },
+   "desc": {
+    "raych:adult": "a short, wiry, muscular young man of about twenty, dark curly hair, clean-shaven upper lip, wearing a loose green palace gardener's smock with a hood thrown back"
+   }
+  },
+  {
+   "id": "3-47",
+   "refs": [
+    "gruber"
+   ],
+   "scene": "The foot of a grand curved marble staircase in a palace side hall. Mandell Gruber, the balding gardener in a green smock, crouches huddled against the wall, staring blankly in shock; a hand weapon lies on the floor at his feet. Exactly one person.",
+   "checks": {
+    "narration": "可是就在同一片混乱里，一个在御苑干了三十年的园丁葛鲁柏，拿着刺客的枪，杀死了皇帝克里昂一世。皇帝刚刚决定提拔他当园丁长。问他为什么，他只说：这样，他就不必当园丁长了。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "葛鲁柏：秃顶、头皮发红、只剩几缕沙色头发的中年园丁，绿色工作服，缩在墙边发呆",
+     "他脚边的地上有一把武器"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里有尸体或血"
+    ]
+   }
+  },
+  {
+   "id": "3-48",
+   "refs": [
+    "cleon1",
+    "seldon:young"
+   ],
+   "scene": "The imperial audience chamber drawn entirely in faded grey monochrome tones like an old memory: Emperor Cleon I on his throne and young Hari Seldon standing before him, speaking. Exactly two people.",
+   "checks": {
+    "narration": "谢顿最提防的，是心怀不满的官员和被收买的军人。可是动手的，竟是一个皇帝刚想提拔的园丁，为了一个谁也算不出来的小理由。心理史学，算不出这一个人。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "整个画面是褪色的灰色调",
+     "克里昂一世：三十多岁的皇帝，深色卷发，白、金、紫色的华丽长袍",
+     "谢顿：三十出头、圆脸、深色短发的男人，蓝灰色短上衣"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "谢顿看起来像少年或小孩（脸太稚嫩、个子像孩子）",
+     "皇帝胸前或衣领上有星形的大徽章"
+    ]
+   }
+  },
+  {
+   "id": "3-49",
+   "refs": [
+    "seldon:middle"
+   ],
+   "scene": "Hari Seldon, in his fifties, walks out through a palace gate into daylight, carrying a folded official robe over his arm, his face calm and relieved. Exactly one person.",
+   "checks": {
+    "narration": "谢顿辞去当了十年的首相，回到大学。军人上台执政。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "谢顿：四五十岁、圆脸、深色头发的男人，深蓝灰色长袍（头发可以开始花白）",
+     "走出宫门，手臂上搭着一件叠好的长袍"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "3-50",
+   "refs": [
+    "wanda"
+   ],
+   "scene": "A dim study at night. A little girl of about eight with straight light brown hair sleeps curled up in a big leather armchair. Behind her, in the deep shadows across the room, two blurred tall male silhouettes stand talking.",
+   "checks": {
+    "narration": "又过了些年，谢顿和雨果都老了。芮奇和玛妮拉的女儿，小婉达，有一天迷迷糊糊地，听见两个男人在说话，说的是什么“柠檬水之死”。她以为是梦，铎丝却不这么想：那是两个真人。",
+    "must": [
+     "小女孩：七八岁，淡褐色直发，浅黄色裙子，蜷在大椅子里睡着",
+     "背后阴影里有两个模糊的男人身影"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "3-51",
+   "refs": [
+    "linn"
+   ],
+   "scene": "A research office. On the desk a small compact device with a row of glowing indicator lights. Standing beside it, a tall pale-skinned man in a light grey tunic rests one hand on it, smiling confidently. Exactly one person.",
+   "checks": {
+    "narration": "她顺着这句话，查到了计划里一个叫林恩的数学家。林恩想接替谢顿，当心理史学计划的主持人，还和军政府搭上了线。他手里有一台加强过的“电子阐析器”：对人体，几乎没有影响；可是对一个用金属和电子零件造成的“人”，却是致命的。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "林恩：高个子、皮肤很白的男人，浅灰色上衣",
+     "桌上一台亮着指示灯的小仪器"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "3-52",
+   "refs": [
+    "dors",
+    "linn"
+   ],
+   "scene": "An office. Dors Venabili sways unsteadily, one hand pressed to her forehead, her face strained; across from her, the tall pale man in grey stands with his hand on a small glowing device, smiling coldly. Exactly two people.",
+   "checks": {
+    "narration": "他当面说穿了铎丝：只要你活着，谁也动不了谢顿；可你根本不是人类，你是一个机器人。他把机器开到了最大功率。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "铎丝：红金色短卷发的年轻女子，深绿色紧身外套和长裤，扶着额头，站不稳",
+     "林恩：高个子、皮肤很白的男人，浅灰色上衣，在她对面冷笑"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "3-53",
+   "refs": [
+    "dors"
+   ],
+   "scene": "A dark silhouette of a slim woman with short curly hair lunging forward fast, one arm drawn back to strike, against a bright doorway. Exactly one person.",
+   "checks": {
+    "narration": "铎丝扑了上去，一掌砍在林恩的脖子上，他当场倒地身亡。这是她第一次杀人。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "一个短卷发女子向前猛扑的剪影"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "3-54",
+   "refs": [
+    "seldon:middle",
+    "dors"
+   ],
+   "scene": "A study. Hari Seldon, about sixty with greying hair, holds Dors Venabili in his arms as he lowers her onto a long couch; she is limp, her eyes still open; his face is stricken. Exactly two people.",
+   "checks": {
+    "narration": "她跌跌撞撞地找到谢顿，倒在他怀里。谢顿说，可以把她重新调整好；她说，整个川陀，没有人会修。她最放不下的，是以后谁来保护他。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "谢顿：六十岁左右、头发花白的男人，抱着她",
+     "铎丝：红金色短卷发的年轻女子，深绿色紧身外套和长裤，无力地躺下"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   },
+   "desc": {
+    "seldon:middle": "a man of about sixty, short at about 1.73 metres, round lined face, greying very dark hair, tired kind eyes, wearing a long plain dark blue-grey scholar's robe"
+   }
+  },
+  {
+   "id": "3-55",
+   "refs": [
+    "dors"
+   ],
+   "scene": "Close-up of Dors Venabili's face as she lies back on a couch cushion, her reddish-gold curls spread around her head, her eyes looking up tenderly at someone just out of frame. Exactly one person.",
+   "checks": {
+    "narration": "最后，她告诉谢顿：是他的爱，让她成了人类。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "铎丝：红金色短卷发的年轻女子，深绿色紧身外套和长裤（脸部特写）",
+     "她仰着脸，望着画面外的人"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "3-56",
+   "refs": [
+    "dors"
+   ],
+   "scene": "The same close-up of Dors Venabili's face on the couch cushion, perfectly still, her eyes still open but empty and unseeing, the light gone from them. Exactly one person.",
+   "checks": {
+    "narration": "她的眼睛还睁着，可是，她已经停止了运作。那个一路护着他的人，原来是一个机器人。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "铎丝：红金色短卷发的年轻女子，深绿色紧身外套和长裤（脸部特写）",
+     "眼睛睁着，但空洞、一动不动"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "3-57",
+   "refs": [],
+   "scene": "Night: a grand university building with columns and a dome is on fire, flames and smoke pouring from its windows against a dark sky.",
+   "checks": {
+    "narration": "后来，雨果病逝了。芮奇死在一场轰炸里：叛军要炸掉他所在的大学，他明知道，却不肯离开自己的岗位。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "夜里，一座有柱廊和圆顶的大学建筑在燃烧"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "3-58",
+   "refs": [
+    "seldon:old"
+   ],
+   "scene": "A frail old man with thin white hair sits in a plain wheelchair facing a small recording camera on a tripod, speaking to it. Behind him, through a tall window, a small lonely planet hangs in the black sky. Exactly one person.",
+   "checks": {
+    "narration": "八十一岁的谢顿，坐着轮椅。他录好了“危机全息录像”，让助手盖尔·多尼克带到很远很远的一颗行星，端点星，封进一座穹窿。将来每逢危机，穹窿就会重新开启，让那里的人看见他的全息像。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "坐在轮椅上的白发老人",
+     "他面前有一台架在三脚架上的录影机"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "3-59",
+   "refs": [
+    "seldon:old"
+   ],
+   "scene": "A dim, empty research office. An old man with thin white hair sits in his wheelchair pulled right up to the desk, collapsed forward with his head and arms resting face-down on the desk top, eyes closed, motionless; under his hand on the desk, a small dark cube still faintly glowing. Exactly one person.",
+   "checks": {
+    "narration": "他每天还是来到空荡荡的研究室，打开元光体，看着方程式在身边散开。后来，人们发现他伏在书桌上，手里握着还亮着的元光体。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "坐在轮椅上的白发老人，伏在书桌上",
+     "他手里的小方块还发着微光"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕"
+    ]
+   }
+  },
+  {
+   "id": "3-60",
+   "refs": [],
+   "scene": "A simple memorial hall, a large crowd of mourners seen entirely from behind, rows of heads. At the very back of the hall, near the doorway, one tall broad-shouldered man in a long dark green robe stands apart, also seen only from behind.",
+   "checks": {
+    "narration": "追悼会很简单，来的人却很多。值得一提的是：失踪多年的前首相，伊图·丹莫刺尔，也来了。此后，再也没有人见过他。",
+    "must": [
+     "追悼会，人群全是背影",
+     "最后面靠门口站着一个高大的人（背影）"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "那个高大的人露出正脸",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "3-61",
+   "refs": [],
+   "scene": "Close view of the front row of a memorial hall from slightly behind: in the centre of the frame one single empty chair, softly lit, and on both sides of it mourners sit shoulder to shoulder, seen from behind; more filled rows behind them.",
+   "checks": {
+    "narration": "孙女婉达没有出席。她后来去了哪里，至今是个谜。",
+    "must": [
+     "画面中央是一张空椅子",
+     "空椅子两边都坐着人（背影）"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）",
+     "所有椅子都是空的"
+    ]
+   }
+  },
+  {
+   "id": "3-62",
+   "refs": [],
+   "scene": "A small, bleak planet seen from low orbit at its edge; on its surface, a single sealed windowless dome-shaped vault stands alone on a plain.",
+   "checks": {
+    "narration": "下一集：大约五十年后，端点星上那座穹窿，第一次打开。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "一颗荒凉的小行星",
+     "地面上孤零零一座封闭的圆顶建筑"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "3-63",
+   "refs": [],
+   "scene": "A very long glowing horizontal timeline bar stretching across a starry deep-space background, with evenly spaced plain tick marks receding toward the right; a single small bright marker sits at the very far right end of the bar.",
+   "checks": {
+    "narration": "这个人，已经活了约一万九千五百年。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "一条横贯画面的刻度轴（等距的刻度线）",
+     "发光的游标在最右端"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "刻度上有数字",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  }
+ ]
+}

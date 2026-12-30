@@ -1,0 +1,2298 @@
+{
+ "_doc": "基地宇宙角色表：生图的唯一来源。appearance 只写外貌与服装（英文，直接进 prompt）；canon 写原著外貌依据（待核实）。改外貌只改这里，然后 tools/gen_cast.py --only <id> --force 重出。",
+ "title": "阿西莫夫「基地宇宙」",
+ "style": "Franco-Belgian science-fiction comic album illustration in the style of 1970s European adult sci-fi graphic novels, realistic adult anatomy and proportions, fine uniform-weight black ink outlines, flat colour fills with minimal soft shading, muted retro-futurist palette of teal, ochre, rust red and cream, careful realistic facial features, not cartoonish, not animation, not anime, not a children's cartoon",
+ "characters": [
+  {
+   "id": "daneel",
+   "zh": "机·丹尼尔·奥利瓦",
+   "en": "R. Daneel Olivaw",
+   "tier": "A",
+   "episodes": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "canon": "宽阔高颧的脸、铜色短发向后梳得服帖（《钢穴》第二章；《曙光中的机器人》第二章§06）。夫铭、丹莫刺尔都是他（《基地前奏》第十八–十九章）。 外观补充（钢穴）：宽阔高颧的脸、铜色短发；长裤紧束腰际、裤管宽松、两侧各一条彩色条纹，人造纤维衬衫领口敞开、前有拉链、袖口折边（09 L343）；棕色眼珠（09 L2035，《机器人与帝国》L75 作蓝色，原著前后不一，EP1–2 用棕色）；古铜色汗毛（09 L1188）；高大结实（12 L75）。 夫铭：神情严肃（04 L431、L583），一双黑眼珠（04 L598），初见时穿粉红色紧身裤（04 L273）。丹莫刺尔：棱角分明的脸、身材高大壮硕、头发是略带金黄的浅黑色，不算英俊但威严高贵（05 L502）。",
+   "note": "夫铭、丹莫刺尔、两万年后三个造型共用同一双沉静的深褐色眼睛（EP6 回看点名的视觉暗号；夫铭\"一双黑眼珠\" 04 L598，钢穴时代棕色眼珠 09 L2035）。EP3 里夫铭和丹莫刺尔不同框。",
+   "forms": [
+    {
+     "form": "caves",
+     "label": "钢穴时代（EP1–2）",
+     "appearance": "a calm, strikingly handsome, tall and sturdily built man who looks about thirty, broad face with high cheekbones, short copper-coloured hair combed flat and back, calm brown eyes, perfectly symmetrical face, bronze-toned skin, upright motionless posture, wearing Earth-style clothes: dark teal trousers fitted at the waist but loose in the leg with an orange stripe down each side, a plain pale teal synthetic-fibre shirt open at the collar with a zip down the front and turned-back cuffs, no lettering and no logos",
+     "names": [
+      "丹尼尔"
+     ],
+     "books": [
+      "09",
+      "10",
+      "11",
+      "12"
+     ]
+    },
+    {
+     "form": "hummin",
+     "label": "夫铭（EP3）",
+     "appearance": "an unremarkable, serious middle-aged man of medium build, ordinary forgettable face, short dark brown hair, calm dark brown eyes, grave composed expression, wearing a loose plain brown traveller's tunic and a long dark coat, quiet watchful stance",
+     "names": [
+      "夫铭"
+     ],
+     "books": [
+      "04"
+     ]
+    },
+    {
+     "form": "demerzel",
+     "label": "丹莫刺尔（EP3）",
+     "appearance": "a tall, powerfully built man who looks about forty, strong angular face, not handsome but dignified and commanding, dark hair with a faint golden tint combed straight back, calm dark brown eyes, wearing long layered high-collared robes of deep green and gold of the First Minister of the Galactic Empire",
+     "names": [
+      "丹莫刺尔"
+     ],
+     "books": [
+      "04",
+      "05"
+     ]
+    },
+    {
+     "form": "ancient",
+     "label": "两万年后（EP6）",
+     "appearance": "the same tall, sturdily built man with a broad face, high wide cheekbones and very short copper hair, wearing a plain floor-length cream robe with a wide collar and a simple cloth belt",
+     "names": [
+      "丹尼尔"
+     ],
+     "books": [
+      "07"
+     ],
+     "note": "07 L4854：身材高大、表情严肃、古铜色头发剪得很短、颧骨宽阔、双眼炯炯有神、衣着像古老史书里的款式、依稀有倦意。以 caves 头像为参考图换装，保证是同一张脸。"
+    }
+   ]
+  },
+  {
+   "id": "baley",
+   "zh": "以利亚·贝莱",
+   "en": "Elijah Baley",
+   "tier": "A",
+   "episodes": [
+    1,
+    2
+   ],
+   "canon": "地球纽约市警探，害怕开阔空间（待核实）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a tired Earth police detective in his forties, long serious face, dark hair, deep-set brown eyes under heavy brows, slight stoop, wearing a rumpled grey-brown utilitarian city suit with a high collar",
+     "names": [
+      "贝莱"
+     ],
+     "books": [
+      "09",
+      "10",
+      "11"
+     ]
+    },
+    {
+     "form": "old",
+     "label": "临终",
+     "appearance": "a very old, gaunt, emaciated Earthman near death, sunken cheeks, deep-set brown eyes, thin white hair, pale cracked lips, long serious face worn to the bone, wearing a plain pale grey hospital gown",
+     "names": [
+      "贝莱"
+     ],
+     "books": [
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "calvin",
+   "zh": "苏珊·凯文",
+   "en": "Susan Calvin",
+   "tier": "A",
+   "episodes": [
+    1
+   ],
+   "canon": "苍白细薄的嘴唇、清瘦的面颊、细瘦的双手（《我，机器人》第一、五、七篇）。 年龄：生于 1982 年；《骗子！》时 38 岁（L1162），2052 年 70 岁，接受采访时 75 岁（引言 L58）。 冰冷的灰色眼珠、薄唇周围细小皱纹（08 L1115–1116）；外表平庸（L60）。",
+   "forms": [
+    {
+     "form": "young",
+     "label": "38 岁（骗子！）",
+     "appearance": "a thin, severe woman robopsychologist aged about thirty-eight, plain, unremarkable pale face with fine lines around her thin lips, dark hair pinned back tightly, thin pressed lips, cold grey eyes, wearing a dark high-necked mid-century-modern laboratory suit with a plain white lab coat over it, plain fabric with no patches, no badges, no flags, no emblems, no lettering and no logos",
+     "names": [
+      "凯文"
+     ],
+     "books": [
+      "08"
+     ]
+    },
+    {
+     "form": "main",
+     "label": "约 70 岁（可避免的冲突）",
+     "appearance": "a thin, severe elderly woman robopsychologist aged about seventy, plain pale lined face, iron-grey hair pinned back tightly, thin pressed lips, cold grey eyes, upright posture, wearing a dark high-necked tailored suit, no lab coat, no lettering and no logos",
+     "names": [
+      "凯文"
+     ],
+     "books": [
+      "08"
+     ]
+    },
+    {
+     "form": "old",
+     "label": "75 岁（受访）",
+     "appearance": "a frail but upright elderly woman aged about seventy-five, pale deeply lined face, thin white hair pinned back, thin pressed lips, cold grey eyes, sitting very straight, wearing a plain dark high-necked dress, no lettering and no logos",
+     "names": [
+      "凯文"
+     ],
+     "books": [
+      "08"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giskard",
+   "zh": "机·吉斯卡",
+   "en": "R. Giskard Reventlov",
+   "tier": "A",
+   "episodes": [
+    2
+   ],
+   "canon": "眼睛会发光，丹尼尔则否（《曙光中的机器人》第二章§07）；颜色待查。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "an old-fashioned humanoid robot of polished but worn bronze-grey metal, simple rounded head with no human face, two softly glowing dull red eyes, segmented jointed limbs, broad simple torso, gentle hunched posture",
+     "names": [
+      "吉斯卡"
+     ],
+     "books": [
+      "11",
+      "12"
+     ]
+    }
+   ],
+   "robot": true
+  },
+  {
+   "id": "gladia",
+   "zh": "嘉蒂雅",
+   "en": "Gladia",
+   "tier": "A",
+   "episodes": [
+    2
+   ],
+   "canon": "娇小（《裸阳》第十三章）；发色待查。",
+   "forms": [
+    {
+     "form": "young",
+     "label": "《裸阳》",
+     "appearance": "a small, delicate young Solarian woman, pale light-blonde hair in a soft bob, wide anxious eyes, wearing a flowing sleeveless pale lilac gown, holding herself apart as if afraid of being touched",
+     "names": [
+      "嘉蒂雅"
+     ],
+     "books": [
+      "10",
+      "11"
+     ]
+    },
+    {
+     "form": "elder",
+     "label": "《机器人与帝国》",
+     "appearance": "a small, poised Spacer woman who looks middle-aged though centuries old, light-blonde hair touched with silver in an elegant short cut, composed sad eyes, wearing a long fitted pale lilac Auroran coat-dress",
+     "names": [
+      "嘉蒂雅"
+     ],
+     "books": [
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seldon",
+   "zh": "哈里·谢顿",
+   "en": "Hari Seldon",
+   "tier": "A",
+   "episodes": [
+    3,
+    4
+   ],
+   "canon": "《基地前奏》时 32 岁，1.73 米，脸庞光润、喜气洋洋，头发接近黑色的深褐色（第一章§02）；晚年坐轮椅（《迈向基地》尾声）。 《迈向基地》开场在八年后（05 L57）；当首相十年（05 L2271）；六十岁时（05 L2206）。",
+   "forms": [
+    {
+     "form": "young",
+     "label": "《基地前奏》",
+     "appearance": "a grown man of thirty-two with adult proportions and a mature face, average height and a sturdy build, a round cheerful adult face with a firm jaw and faint lines at the corners of the eyes, very dark brown almost black short hair, alert curious eyes, wearing a simple blue-grey provincial tunic with a satchel strap across the chest",
+     "names": [
+      "谢顿"
+     ],
+     "books": [
+      "04"
+     ]
+    },
+    {
+     "form": "middle",
+     "label": "首相时期（四十到五十岁）",
+     "appearance": "a man in his forties, short at about 1.73 metres, round pleasant face starting to line, very dark brown almost black hair, thoughtful eyes, wearing a long plain dark blue-grey official robe with a high collar",
+     "names": [
+      "谢顿"
+     ],
+     "books": [
+      "05"
+     ]
+    },
+    {
+     "form": "old",
+     "label": "暮年／影像",
+     "appearance": "a frail elderly mathematician with a deeply lined kind face, thin white hair, bright knowing eyes, wearing a long dark blue scholar's robe, seated in a plain mechanical wheelchair with a blanket on his knees",
+     "names": [
+      "谢顿"
+     ],
+     "books": [
+      "05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dors",
+   "zh": "铎丝·凡纳比里",
+   "en": "Dors Venabili",
+   "tier": "A",
+   "episodes": [
+    3
+   ],
+   "canon": "川陀大学历史学家：中等个子，略红的金色头发烫成许多短发卷，丰满的双唇，身材苗条健美，看来相当年轻（04 L797）；娃娃脸般的圆脸，红褐色头发（04 L1101）。实为机器人（05 L3266、L3294）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a slim, athletic woman historian who looks young, about thirty, of medium height, a round almost baby-faced face with full lips, reddish-gold hair cut in many short tight curls, steady alert eyes, wearing a close-fitting dark green Trantorian jacket and trousers with two slim knives sheathed at her belt",
+     "names": [
+      "铎丝"
+     ],
+     "books": [
+      "04",
+      "05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mule",
+   "zh": "骡",
+   "en": "The Mule",
+   "tier": "A",
+   "episodes": [
+    5
+   ],
+   "canon": "小丑：鼻子又大又长，像个手把，瘦脸集中在长鼻子周围，四肢瘦弱、身躯细长（02 L1110），褐色大眼睛（02 L1112），越笑越愁（02 L1114）。征服者：一百二十磅、五英尺八英寸，眼睛温柔而哀伤（03 L94–95），仍是褐色（02 L2495）。",
+   "forms": [
+    {
+     "form": "magnifico",
+     "label": "小丑马尼菲科",
+     "appearance": "a painfully thin, frail young man with a narrow hollow-cheeked face, a large hooked aquiline nose, large sad brown eyes, short dark hair, narrow shoulders, wearing a loose faded orange tailcoat covered with purple patches over a cream shirt, brown trousers and flat brown shoes",
+     "names": [
+      "巨擘"
+     ],
+     "books": [
+      "02"
+     ]
+    },
+    {
+     "form": "conqueror",
+     "label": "征服者",
+     "appearance": "a painfully thin, frail man of thirty-four with a narrow hollow-cheeked face, a large hooked aquiline nose, large gentle brown eyes, short dark hair, narrow shoulders, wearing a plain black high-collared tunic with deep crimson trim, black trousers and boots",
+     "names": [
+      "骡"
+     ],
+     "books": [
+      "02",
+      "03"
+     ]
+    },
+    {
+     "form": "winter",
+     "label": "骡·罗珊冬装",
+     "appearance": "the same man in a long dark grey wool overcoat, grey scarf and black boots"
+    },
+    {
+     "form": "child",
+     "label": "骡·童年",
+     "appearance": "a small thin boy with short black hair and a large hooked nose, in ragged grey shirt and brown short trousers"
+    }
+   ]
+  },
+  {
+   "id": "bayta",
+   "zh": "贝泰·达瑞尔",
+   "en": "Bayta Darell",
+   "tier": "A",
+   "episodes": [
+    5
+   ],
+   "canon": "二十四岁，五英尺四英寸（02 L930）；末端微卷的直发（02 L988）；黑眼珠（02 L1582）。发色未写，按深色画。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a sharp-eyed young woman of twenty-four, average height, chin-length straight dark hair curling inward at the ends, dark eyes, intelligent warm determined face, wearing a practical rust-coloured spacer's jacket over a cream shirt and dark trousers",
+     "names": [
+      "贝泰"
+     ],
+     "books": [
+      "02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trevize",
+   "zh": "葛兰·崔维兹",
+   "en": "Golan Trevize",
+   "tier": "A",
+   "episodes": [
+    6
+   ],
+   "canon": "三十二岁（06 L343），身材高大，黑发微微鬈曲，总系一条宽厚的软纤腰带、走路时拇指勾在腰带上（06 L91）；棕色眼睛（06 L353）。上衣颜色式样是本片设计。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a tall, lean man of thirty-two with natural proportions, slightly wavy thick black hair a little tousled, brown eyes, clean-shaven, restless sceptical look, wearing a cream long-sleeved high-collared futuristic tunic of smooth plain fabric, a very wide soft rust-red fabric sash around the waist, slim dark teal trousers and plain dark ankle boots, no badges, no lettering and no logos",
+     "names": [
+      "崔维兹"
+     ],
+     "books": [
+      "06",
+      "07"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pelorat",
+   "zh": "裴洛拉特",
+   "en": "Janov Pelorat",
+   "tier": "A",
+   "episodes": [
+    6
+   ],
+   "canon": "五十二岁（07 L2368），丝一般的白发，又长又严肃的脸（07 L128）。衣着是本片设计。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a mild, bookish man of fifty-two, very long solemn face, fine silky white hair, clean-shaven, kind absent-minded eyes, slightly stooped, wearing a loose ochre-brown cardigan jacket over a cream collarless shirt and grey-brown trousers, no badges, no lettering and no logos",
+     "names": [
+      "裴洛拉特"
+     ],
+     "books": [
+      "06",
+      "07"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bliss",
+   "zh": "宝绮思",
+   "en": "Bliss",
+   "tier": "A",
+   "episodes": [
+    6
+   ],
+   "canon": "及肩的黑色秀发、黑色大眼睛、稍不对称的丰唇，腰细、臀部浑圆、小腿修长，外袍刚好及膝（06 L3480–3481）；微鬈的黑发披在肩上（07 L159）；二十出头（07 L122）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a graceful adult woman of about twenty-four, shoulder-length softly wavy black hair, large black eyes, full lips, calm warm half-smile, wearing an opaque layered moss-green tunic dress reaching the knees with long loose sleeves over slim cream trousers and flat soft shoes, no badges, no lettering and no logos",
+     "names": [
+      "宝绮思"
+     ],
+     "books": [
+      "06",
+      "07"
+     ]
+    }
+   ],
+   "note": "原著外袍半透明，画成不透明的及膝长衣（偏离原著，已注明）。"
+  },
+  {
+   "id": "hardin",
+   "zh": "塞佛·哈定",
+   "en": "Salvor Hardin",
+   "tier": "A",
+   "episodes": [
+    4
+   ],
+   "canon": "端点市市长；身材魁梧（01 L457）；第一次危机时是年轻的傀儡市长（01 L1365），三十年后第二次穹窿时已垂垂老矣（01 L1378）。",
+   "forms": [
+    {
+     "form": "young",
+     "label": "第 50 年·年轻市长",
+     "appearance": "a tall, lean, broad-shouldered young man of about thirty-five with realistic adult anatomy, broad shoulders and a strong athletic build with a flat stomach, a long shrewd face with a firm jaw and a wry knowing half-smile, short dark hair, wearing a plain cream civic coat with a teal sash of office",
+     "names": [
+      "哈定"
+     ],
+     "books": [
+      "01"
+     ]
+    },
+    {
+     "form": "old",
+     "label": "第 80 年·老市长",
+     "appearance": "a tall, lean, broad-shouldered man in his mid-sixties with realistic adult anatomy, broad shoulders slightly stooped, lean and wiry, grey thinning hair, a long deeply lined shrewd face with a calm wry half-smile, wearing a plain cream civic coat with a teal sash of office",
+     "names": [
+      "哈定"
+     ],
+     "books": [
+      "01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mallow",
+   "zh": "侯伯·马洛",
+   "en": "Hober Mallow",
+   "tier": "A",
+   "episodes": [
+    4
+   ],
+   "canon": "行商长，生于司密尔诺（01 L1655–1656）；手指、手掌粗壮（01 L1711、L1823）；后任市长（01 L2326）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a big, broad-shouldered master trader in his forties, bold heavy-jawed face, short dark hair, amused calculating eyes, wearing a rich ochre-and-brown merchant's coat with brass fittings",
+     "names": [
+      "马洛"
+     ],
+     "books": [
+      "01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "riose",
+   "zh": "贝尔·里欧思",
+   "en": "Bel Riose",
+   "tier": "A",
+   "episodes": [
+    4
+   ],
+   "canon": "帝国第二十舰队司令、西维纳军政府总督，三十四岁（02 L81、L88、L741）；太好斗，被派驻边疆（02 L106–107）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a handsome, ambitious young imperial general, square jaw, short-cropped dark hair, proud intense eyes, wearing an ornate deep crimson and gold Galactic Empire military uniform with a short cape",
+     "names": [
+      "里欧思"
+     ],
+     "books": [
+      "02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "robbie",
+   "zh": "小机",
+   "en": "Robbie",
+   "tier": "B",
+   "episodes": [
+    1
+   ],
+   "canon": "1996 年造的无声保姆机器人（08 L95）。头是带圆角的小长方体，经一根又短又软的轴连着大得多的长方体躯干；两片金属薄膜可降下遮住发亮的眼睛，眼睛火红；肩膀宽阔平坦；铬钢手臂、金属手指；体型巨大（08《小机》L109–143、321）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a huge early household nanny robot of polished chrome steel: a small rectangular box head with rounded corners, joined by a short flexible neck shaft to a much larger rectangular box torso, broad flat square shoulders, long chrome-steel arms with stiff metal fingers, two fiery red glowing eyes with thin metal eyelid shutters above them, no mouth, sturdy box legs, standing protectively, no lettering and no logos",
+     "names": [
+      "小机"
+     ],
+     "books": [
+      "08"
+     ]
+    }
+   ],
+   "robot": true
+  },
+  {
+   "id": "gloria",
+   "zh": "葛洛莉雅",
+   "en": "Gloria",
+   "tier": "B",
+   "episodes": [
+    1
+   ],
+   "canon": "八岁女孩（08 L106），胖胖的小手臂（L99），嗓音尖细（L270）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a lively eight-year-old girl with chubby little arms, dark pigtails and a bright grin, wearing a simple red dress and white socks, no lettering and no logos",
+     "names": [
+      "葛洛莉雅"
+     ],
+     "books": [
+      "08"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "speedy",
+   "zh": "速必敌",
+   "en": "Speedy (SPD-13)",
+   "tier": "B",
+   "episodes": [
+    1
+   ],
+   "canon": "新型实验机器人，\"光润的新式机器人\"（08 L554），时速可达六十英里（L489），钢铁手指/金属爪子（L561、567），造价抵得上一艘战舰（L479）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a sleek, glossy new-model robot built for harsh planets and speed, smooth polished grey and orange plating, a domed metal head with a smooth featureless metal faceplate and one narrow glowing visor slit, no human face, no mouth, no chin, long running legs, steel claw-like fingers, no lettering and no logos",
+     "names": [
+      "速必敌"
+     ],
+     "books": [
+      "08"
+     ]
+    }
+   ],
+   "robot": true
+  },
+  {
+   "id": "powell",
+   "zh": "鲍尔",
+   "en": "Gregory Powell",
+   "tier": "B",
+   "episodes": [
+    1
+   ],
+   "canon": "褐色八字胡（08 L354、578、832）；凯文眼中\"相当年轻的小伙子\"（L329）；冷静。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a calm field engineer in his late twenties with brown hair and a thin brown moustache, wearing a bulky white and orange insulated planetary work suit, helmet tucked under his arm, plain fabric with no patches, no badges, no flags, no emblems, no lettering and no logos",
+     "names": [
+      "鲍尔"
+     ],
+     "books": [
+      "08"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "donovan",
+   "zh": "多诺凡",
+   "en": "Mike Donovan",
+   "tier": "B",
+   "episodes": [
+    1
+   ],
+   "canon": "一头蓬乱的红发（08 L334、358、605），多毛的手指（L826），容易激动。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "an excitable field engineer in his late twenties with a tousled shock of red hair and a freckled face, wearing a bulky white and orange insulated planetary work suit, helmet tucked under his arm, plain fabric with no patches, no badges, no flags, no emblems, no lettering and no logos",
+     "names": [
+      "多诺凡"
+     ],
+     "books": [
+      "08"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "herbie",
+   "zh": "厄比",
+   "en": "Herbie (RB-34)",
+   "tier": "B",
+   "episodes": [
+    1
+   ],
+   "canon": "《骗子！》中能读心的机器人 RB-34。深不可测的暗红色光电眼（08 L1234、1291）；金属脸孔（L1289、1371）；强壮的钢铁手臂、冰冷沉重的手掌（L1147、1186、1296）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a sturdy humanoid robot of dark steel-grey metal, a smooth metal face, two deep, dark red glowing photoelectric eyes, strong steel arms with heavy cold metal hands, thoughtful posture, no lettering and no logos",
+     "names": [
+      "厄比"
+     ],
+     "books": [
+      "08"
+     ]
+    }
+   ],
+   "robot": true,
+   "note": "编号 RB-34"
+  },
+  {
+   "id": "byerley",
+   "zh": "史蒂芬·拜尔莱",
+   "en": "Stephen Byerley",
+   "tier": "B",
+   "episodes": [
+    1
+   ],
+   "canon": "《证据》时四十岁，外表\"健康、营养均衡、和蔼可亲\"（08 L2104），双臂强壮（L2158）；EP1 出场在 2052 年，约六十岁，世界总协（L2351）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a composed, distinguished statesman of about sixty who looks healthy, well-fed and approachable, calm unreadable face, neatly combed greying hair, wearing a sober dark charcoal suit, no lettering and no logos",
+     "names": [
+      "拜尔莱"
+     ],
+     "books": [
+      "08"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fastolfe",
+   "zh": "法斯陀夫",
+   "en": "Han Fastolfe",
+   "tier": "B",
+   "episodes": [
+    1,
+    2
+   ],
+   "canon": "奥罗拉机器人学家（待核实）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a tall, genial elderly Auroran roboticist, long face, large ears, thin silver hair, friendly crinkled eyes, wearing a long pristine white and pale gold Spacer robe",
+     "names": [
+      "法斯陀夫"
+     ],
+     "books": [
+      "09",
+      "11",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amadiro",
+   "zh": "凯顿·阿玛狄洛",
+   "en": "Kelden Amadiro",
+   "tier": "B",
+   "episodes": [
+    2
+   ],
+   "canon": "奥罗拉政客、法斯陀夫的对手（待核实）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a tall, imposing Auroran politician with a hard smile, dark slicked-back hair, cold ambitious eyes, wearing a sharply tailored black and silver Spacer coat",
+     "names": [
+      "阿玛狄洛"
+     ],
+     "books": [
+      "11",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vasilia",
+   "zh": "瓦西莉娅",
+   "en": "Vasilia Aliena",
+   "tier": "B",
+   "episodes": [
+    2
+   ],
+   "canon": "法斯陀夫的女儿，机器人学家；长得很像嘉蒂雅（11 L1899、L2466），和嘉蒂雅一样身材娇小（L2645），神情冷酷时与嘉蒂雅毫无相似（L2685）；小女孩时改写过吉斯卡的程序（L4810）。发色原著未写：设计上用浅栗色、向后束紧，和嘉蒂雅的金发区分。",
+   "forms": [
+    {
+     "form": "girl",
+     "label": "少女",
+     "appearance": "a small, slight, serious girl of about twelve with a heart-shaped face, high cheekbones and a pointed chin, light chestnut-brown hair tied back in a short ponytail, intent clever eyes, wearing a simple teal Auroran smock over pale trousers",
+     "names": [
+      "瓦西莉娅"
+     ],
+     "books": [
+      "11"
+     ]
+    },
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a small, slight Auroran woman roboticist who looks about forty, heart-shaped face with high cheekbones and a pointed chin, light chestnut-brown hair pulled severely back, cold hard eyes and a thin tight mouth, wearing a severe high-collared dark rust-red Auroran laboratory coat-dress",
+     "names": [
+      "瓦西莉娅"
+     ],
+     "books": [
+      "11",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mandamus",
+   "zh": "曼达玛斯",
+   "en": "Levular Mandamus",
+   "tier": "B",
+   "episodes": [
+    2
+   ],
+   "canon": "阿玛狄洛的心腹，年轻的机器人学家：很年轻、约一百八十五公分、太瘦显得单薄，发色就奥罗拉人而言偏深，淡褐色眼珠太浅，脸太长、嘴唇太薄、嘴巴太宽，肤色不够白皙，神情太正经，像个“清教徒”（12 L238）；瘦脸（L3173、L4638）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a very tall, too-thin young Auroran man who looks about thirty, long narrow solemn face, thin lips and a wide mouth, short dark brown hair, very pale light-brown eyes, slightly sallow skin, grave puritanical expression, wearing a plain severe dark grey high-collared Spacer suit",
+     "names": [
+      "曼达玛斯"
+     ],
+     "books": [
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leebig",
+   "zh": "约珊·李比",
+   "en": "Jothan Leebig",
+   "tier": "B",
+   "episodes": [
+    2
+   ],
+   "canon": "《裸阳》索拉利机器人学家：身材瘦削、站得笔直，鼓凸的黑眼珠显得心不在焉，一边眼睑有点下垂（10 L2006）；换上宽松、闪闪发光的衣服（10 L2096）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a thin, rigidly upright Solarian man of indeterminate middle age, gaunt pale face, prominent bulging dark eyes with an absent-minded stare, his left eyelid drooping noticeably, neatly combed dark hair, wearing a loose shimmering silver-grey Solarian robe",
+     "names": [
+      "李比"
+     ],
+     "books": [
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jander",
+   "zh": "詹德·潘尼尔",
+   "en": "Jander Panell",
+   "tier": "B",
+   "episodes": [
+    2
+   ],
+   "canon": "《黎明机器人》中脑锁死的类人机器人（待核实）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a strikingly handsome young man in his twenties with flawless smooth skin and fine regular features, short light brown hair, eyes open but blank and empty, expressionless, wearing a simple pale Auroran tunic and trousers, standing perfectly straight and motionless like a statue",
+     "names": [
+      "詹德"
+     ],
+     "books": [
+      "11"
+     ]
+    }
+   ],
+   "note": "外貌 prompt 里不写 robot：Z-Image 一见 robot 就画出机械关节，而詹德在原著里与真人无法分辨。"
+  },
+  {
+   "id": "cleon1",
+   "zh": "克里昂一世",
+   "en": "Cleon I",
+   "tier": "B",
+   "episodes": [
+    3
+   ],
+   "canon": "银河帝国皇帝，与谢顿同岁，32 岁（04 L94）；生于皇宫、一生没离开御苑（04 L268）；全息像中是年轻英俊的君主，四十岁时已发福（05 L764、L857）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a stately, slightly bored Galactic Emperor in his thirties, soft well-fed face, carefully curled dark hair, wearing towering layered robes of white, gold and imperial purple with a high plain embroidered collar",
+     "names": [
+      "克里昂"
+     ],
+     "books": [
+      "04",
+      "05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "raych",
+   "zh": "芮奇",
+   "en": "Raych",
+   "tier": "B",
+   "episodes": [
+    3
+   ],
+   "canon": "达尔街头男孩（04 L3569）；八年后蓄起又黑又浓的八字胡（达尔男性象征），个子不高、动作灵活、肌肉发达（05 L295）；卧底时剃掉过胡子（05 L2275）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "男孩（《基地前奏》）",
+     "appearance": "a small, streetwise twelve-year-old boy from the Dahl sector, dark curly hair, quick clever eyes, cheeky grin, wearing a ragged oversized grey work shirt and patched trousers",
+     "names": [
+      "芮奇"
+     ],
+     "books": [
+      "04",
+      "05"
+     ]
+    },
+    {
+     "form": "adult",
+     "label": "青年（《迈向基地》）",
+     "appearance": "a short, wiry, muscular young man of about twenty, dark curly hair, a thick bushy black moustache, proud lifted chin, wearing a plain dark brown jacket",
+     "names": [
+      "芮奇"
+     ],
+     "books": [
+      "05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "barr",
+   "zh": "杜森·巴尔",
+   "en": "Ducem Barr",
+   "tier": "B",
+   "episodes": [
+    4
+   ],
+   "canon": "西维纳老贵族，欧南·巴尔之子（02 L124–125）；脸颊瘦削（02 L762）、手指细长（02 L631）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a dignified old provincial patrician with a short white beard, grave wise face, wearing a faded but fine dark blue noble's coat",
+     "names": [
+      "巴尔"
+     ],
+     "books": [
+      "02"
+     ]
+    }
+   ],
+   "names": [
+    "巴尔"
+   ]
+  },
+  {
+   "id": "toran",
+   "zh": "杜伦·达瑞尔",
+   "en": "Toran Darell",
+   "tier": "B",
+   "episodes": [
+    5
+   ],
+   "canon": "贝泰的丈夫，赫汶行商之子；褐色蓬松鬈发，一绺垂到眼前（02 L998）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "an earnest young man in his twenties, fluffy brown curls with one lock falling over his forehead, open honest face, wearing a worn brown leather spacer's jacket and dark trousers",
+     "names": [
+      "杜伦"
+     ],
+     "books": [
+      "02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mis",
+   "zh": "艾布林·米斯",
+   "en": "Ebling Mis",
+   "tier": "B",
+   "episodes": [
+    5
+   ],
+   "canon": "矮胖、脸圆（02 L1499、L1736），头发所剩无几、粉红色头皮（02 L1309）；到川陀后消瘦、枯黄、没刮胡子（02 L2346），稀疏白发快掉光（02 L2286）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "端点星、赫汶",
+     "appearance": "a short, stocky old scientist with realistic adult anatomy, a moderately round belly, a full fleshy face, a nearly bald pink scalp with only a few wisps of white hair, bristling eyebrows, a gruff impatient look, wearing a stained shapeless grey lab coat over rumpled clothes",
+     "names": [
+      "米斯"
+     ],
+     "books": [
+      "02"
+     ]
+    },
+    {
+     "form": "gaunt",
+     "label": "川陀·消瘦",
+     "appearance": "a short, emaciated old scientist with hollow sallow cheeks, a nearly bald scalp with only a few wisps of white hair, white stubble, sunken burning eyes, stooped bony shoulders, wearing a stained grey lab coat now far too large for his wasted body",
+     "names": [
+      "米斯"
+     ],
+     "books": [
+      "02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pritcher",
+   "zh": "汉·普利吉",
+   "en": "Han Pritcher",
+   "tier": "B",
+   "episodes": [
+    5
+   ],
+   "canon": "四十三岁（02 L1036）；高大、手长脚长，脸由紧绷的平面构成，从不笑（02 L1234）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "基地上尉",
+     "appearance": "a tall, long-limbed, hard-faced officer of forty-three with a stern unsmiling angular face, close-cropped dark hair greying at the temples, wearing a plain teal military uniform with a high collar",
+     "names": [
+      "普利吉"
+     ],
+     "books": [
+      "02",
+      "03"
+     ]
+    },
+    {
+     "form": "mule",
+     "label": "骡的军官",
+     "appearance": "a tall, long-limbed, hard-faced officer in his late forties with a stern unsmiling angular face, close-cropped dark hair greying at the temples, wearing a plain black military uniform with deep crimson piping and a high collar",
+     "names": [
+      "普利吉"
+     ],
+     "books": [
+      "02",
+      "03"
+     ]
+    },
+    {
+     "form": "civilian",
+     "label": "普利吉·便装",
+     "appearance": "the same man in a plain dark charcoal civilian coat over a dark shirt"
+    }
+   ]
+  },
+  {
+   "id": "arkady",
+   "zh": "艾卡蒂·达瑞尔",
+   "en": "Arkady Darell",
+   "tier": "B",
+   "episodes": [
+    5
+   ],
+   "canon": "十四岁（03 L801），金发（03 L1334），脸颊粉红、自嫌太胖（03 L803）；贝泰的孙女。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a bold, precocious fourteen-year-old schoolgirl with a round rosy-cheeked face, wavy blonde hair to the shoulders, mischievous determined eyes, wearing a cream school tunic with rust trim over long trousers and flat boots",
+     "names": [
+      "艾卡蒂"
+     ],
+     "books": [
+      "03"
+     ]
+    },
+    {
+     "form": "adult",
+     "label": "艾卡蒂·成年",
+     "appearance": "the same person at thirty, cream blouse and long rust-red skirt"
+    }
+   ]
+  },
+  {
+   "id": "palver",
+   "zh": "帕佛",
+   "en": "Preem Palver",
+   "tier": "B",
+   "episodes": [
+    5
+   ],
+   "canon": "又矮又胖、脸又红又圆，浓密白发整齐往后梳（03 L1561）；川陀农夫，实为第一发言者（03 L2320）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a short, stout elderly farmer with realistic adult anatomy, a moderately round belly, a round face with pink cheeks and a small ordinary nose, clean-shaven, thick white hair combed neatly straight back, kindly shrewd eyes, wearing a simple brown farmer's coat, a plain shirt and boots",
+     "names": [
+      "帕佛"
+     ],
+     "books": [
+      "03"
+     ]
+    },
+    {
+     "form": "robe",
+     "label": "帕佛·第一发言者长袍",
+     "appearance": "the same man in a long plain dark charcoal robe"
+    }
+   ]
+  },
+  {
+   "id": "gendibal",
+   "zh": "坚迪柏",
+   "en": "Stor Gendibal",
+   "tier": "B",
+   "episodes": [
+    6
+   ],
+   "canon": "瘦削的年轻人，中等身高、嘴唇很薄、双手瘦骨嶙峋、一双冰冷的黑眼睛（06 L974）；相貌不出众，眼睛深陷（06 L3199）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a thin man of about thirty of medium height, plain narrow face, thin lips, deep-set cold black eyes, short black hair, bony hands, wearing a plain long dark grey scholar robe, no badges, no lettering and no logos",
+     "names": [
+      "坚迪柏"
+     ],
+     "books": [
+      "06"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "branno",
+   "zh": "布拉诺",
+   "en": "Harla Branno",
+   "tier": "B",
+   "episodes": [
+    6
+   ],
+   "canon": "快满六十三岁，中性服装，铁灰色头发紧扎脑后，看来像个平庸的老太婆，甚至会被误认为老头（06 L339–341）；灰色眼睛（06 L353）；面容严肃（06 L130）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a stern, plain-looking woman of sixty-two with a lined, almost mannish face, iron-grey hair pulled back tightly and tied behind the head, grey eyes, thin firm mouth, upright posture, wearing a plain unisex slate-grey jacket buttoned to the neck and straight grey trousers, no badges, no lettering and no logos",
+     "names": [
+      "布拉诺"
+     ],
+     "books": [
+      "06"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fallom",
+   "zh": "菲龙",
+   "en": "Fallom",
+   "tier": "B",
+   "episodes": [
+    6
+   ],
+   "canon": "索拉利孩子，雌雄同体；十四岁，看来像十一岁（07 L2752–2753）；棕色长发（L2750）；有修长手指的小手（L4729）；笑起来很讨人喜欢（L2738）；声音高亢如女高音（L2775、3161）。衣着：跟单亲一样只穿一件前胸敞开的长袍，下面系腰布（L2748、3159）。转换叶突尚未发育：守护机器人说他\"没有转换叶突\"（L2858），日后才会长出（第十三章§58 L3034）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a slight, solemn androgynous Solarian child who is fourteen but looks about eleven, long tousled brown hair, small hands with long slender fingers, deep unfathomable eyes, a smooth head with no bumps, wearing a simple long loose Solarian robe, closed and belted at the waist, covering the chest, reaching the knees, barefoot, no lettering and no logos",
+     "names": [
+      "菲龙"
+     ],
+     "books": [
+      "07"
+     ]
+    }
+   ],
+   "note": "原著长袍前胸敞开、下系腰布；儿童角色为公开视频起见，画成合拢系带的长袍（偏离原著，已注明）。"
+  },
+  {
+   "id": "amaryl",
+   "zh": "雨果·阿马瑞尔",
+   "en": "Yugo Amaryl",
+   "tier": "B",
+   "episodes": [
+    3
+   ],
+   "canon": "达尔的热闾工，没钱受教育、自修数学（04 L3318–3320）；浓密的八字胡梳理过、两端微微上翘，短衫白得惊人（04 L3303）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a lean, earnest young working man in his twenties, neat dark hair, a thick dark moustache combed with its ends turned slightly upward, intense eager eyes, wearing a startlingly clean plain white short-sleeved work shirt and dark trousers",
+     "names": [
+      "雨果",
+      "阿马瑞尔"
+     ],
+     "books": [
+      "04",
+      "05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rashelle",
+   "zh": "芮喜尔",
+   "en": "Rashelle",
+   "tier": "B",
+   "episodes": [
+    3
+   ],
+   "canon": "卫荷区长之女，实际掌权：步入中年，体型丰满但不胖，头发透出些许灰白，双颊有酒涡，淡褐色眼睛，衣裳装饰华丽（04 L4369–4370，名字 L4375）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a plump but not fat middle-aged woman of commanding presence, hair streaked with a little grey pinned up in an elaborate style, dimpled cheeks, bright hazel eyes, wearing an extravagantly ornamented gown of deep wine red and gold",
+     "names": [
+      "芮喜尔"
+     ],
+     "books": [
+      "04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thalus",
+   "zh": "爱玛·塔勒斯",
+   "en": "Emmer Thalus",
+   "tier": "B",
+   "episodes": [
+    3
+   ],
+   "canon": "卫荷中士：大块头，制服笔挺，长长的金色八字胡弯曲得很厉害（04 L4646）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a huge, burly soldier with a long, extravagantly curled blond moustache, blunt honest face, wearing a crisp spotless plain dark maroon uniform with no insignia",
+     "names": [
+      "中士",
+      "塔勒斯"
+     ],
+     "books": [
+      "04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joranum",
+   "zh": "九九·久瑞南",
+   "en": "Laskin Joranum",
+   "tier": "B",
+   "episodes": [
+    3
+   ],
+   "canon": "高个子，体格松软但不胖，圆脸，浅蓝色眼珠，浓密的沙色头发，穿冷色连身服，似笑非笑（05 L130、L288）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a tall, big, soft-bodied man, not fat, round face, pale blue eyes, thick sandy hair, a half-smile that looks friendly but is not, wearing a plain cool-grey one-piece jumpsuit",
+     "names": [
+      "九九",
+      "久瑞南"
+     ],
+     "books": [
+      "05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gruber",
+   "zh": "曼德尔·葛鲁柏",
+   "en": "Mandell Gruber",
+   "tier": "B",
+   "episodes": [
+    3
+   ],
+   "canon": "御苑园丁，坐四望五，皮肤粗糙，笑口常开、刮得干净的脸，头顶粉红、稀疏的沙色头发所剩无几（05 L1159）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a weathered palace gardener in his late forties, rough outdoor skin, clean-shaven good-natured face, pink balding scalp with a few thin wisps of sandy hair, wearing a plain green gardener's smock and work trousers",
+     "names": [
+      "葛鲁柏"
+     ],
+     "books": [
+      "05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "linn",
+   "zh": "泰姆外尔·林恩",
+   "en": "(英文名待查)",
+   "tier": "B",
+   "episodes": [
+    3
+   ],
+   "canon": "三十六岁，资深数学家，高个子，有眨眼的习惯，很自信（05 L2453）；雪白的皮肤（05 L2476）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a tall, self-assured mathematician of thirty-six, very pale white skin, neat short brown hair, a confident thin smile, wearing a plain light grey academic tunic",
+     "names": [
+      "林恩"
+     ],
+     "books": [
+      "05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wanda",
+   "zh": "婉达·谢顿",
+   "en": "Wanda Seldon",
+   "tier": "B",
+   "episodes": [
+    3,
+    5
+   ],
+   "canon": "快满八岁，像个小妇人、举止庄重，淡褐色直发，蓝眼珠渐深（05 L2176）。",
+   "forms": [
+    {
+     "form": "girl",
+     "label": "八岁",
+     "appearance": "a serious, composed little girl of almost eight, straight light brown hair, blue eyes, wearing a simple pale yellow dress",
+     "names": [
+      "婉达"
+     ],
+     "books": [
+      "05"
+     ]
+    },
+    {
+     "form": "adult",
+     "label": "成年",
+     "appearance": "a composed young woman in her twenties, straight light brown hair to the shoulders, deep blue eyes, calm serious face, wearing a long plain pale yellow dress with a grey travelling cloak",
+     "names": [
+      "婉达"
+     ],
+     "books": [
+      "05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rittah",
+   "zh": "瑞塔嬷嬷",
+   "en": "Mother Rittah",
+   "tier": "B",
+   "episodes": [
+    3
+   ],
+   "canon": "七十好几，脸乍看没那么老，面颊丰满，嘴巴不大，又小又圆的双下巴，个子非常矮（不到一米五），身躯粗壮（04 L3627）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a very short, stout old woman in her seventies, under 1.5 metres tall, full round cheeks, a small mouth and a small round double chin, a face younger than her years, wearing a shapeless dark shawl over a worn brown dress",
+     "names": [
+      "瑞塔嬷嬷"
+     ],
+     "books": [
+      "04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "devers",
+   "zh": "拉珊·迪伐斯",
+   "en": "Lathan Devers",
+   "tier": "B",
+   "episodes": [
+    4
+   ],
+   "canon": "基地行商；个子很高、络腮胡（修剪整齐），人造皮短大衣带兜帽（02 L387、L418、L560）；后死于奴工矿坑（02 L968）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a tall, rangy Foundation trader in his late thirties with adult proportions, a neatly trimmed full dark beard, sardonic careless eyes, wearing a short synthetic-leather jacket with a hood hanging at the back of the neck, thumbs hooked in his belt",
+     "names": [
+      "迪伐斯"
+     ],
+     "books": [
+      "02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brodrig",
+   "zh": "安枚尔·布洛缀克",
+   "en": "Ammel Brodrig",
+   "tier": "B",
+   "episodes": [
+    4
+   ],
+   "canon": "克里昂二世的宠臣、枢密大臣（02 L740）；制服考究（02 L488）；白色手杖、彩晕方巾（02 L587）；脸庞优雅高贵（02 L624）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a slender, elegant imperial courtier in his forties, a refined aristocratic face with a thin cold smile, smooth dark hair, wearing an immaculately tailored high-collared pale grey and silver court uniform, carrying a slim white cane",
+     "names": [
+      "布洛缀克"
+     ],
+     "books": [
+      "02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cleon2",
+   "zh": "克里昂二世",
+   "en": "Cleon II",
+   "tier": "B",
+   "episodes": [
+    4
+   ],
+   "canon": "帝国皇帝，身染怪病、卧床（02 L285–287）；满脸皱纹（02 L631）；第一帝国最后一位强势皇帝（02 L282）。",
+   "forms": [
+    {
+     "form": "sick",
+     "label": "病中",
+     "appearance": "an ailing Galactic Emperor in his sixties, a deeply wrinkled stern commanding face, thin grey hair, gaunt and pale with pain, wearing a heavy robe of imperial purple and gold, propped up in a huge bed",
+     "names": [
+      "克里昂"
+     ],
+     "books": [
+      "02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wienis",
+   "zh": "温尼斯",
+   "en": "Wienis",
+   "tier": "B",
+   "episodes": [
+    4
+   ],
+   "canon": "安纳克里昂摄政王，列普德的叔父；皮肤黝黑、右眼斜视、鹰钩鼻，黑发如今灰白（01 L965–969）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a swarthy middle-aged regent with a prominent hooked nose, a squint in his right eye, greying black hair, a scheming arrogant expression, wearing rich dark red and black royal court robes with gold trim",
+     "names": [
+      "温尼斯"
+     ],
+     "books": [
+      "01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lepold",
+   "zh": "列普德",
+   "en": "Lepold I",
+   "tier": "C",
+   "episodes": [
+    4
+   ],
+   "canon": "安纳克里昂少年国王，加冕时快满十六岁（01 L966）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a slim teenage king of about fifteen, a pale nervous young face, wearing a jewelled gold and white coronation robe and a light circlet crown",
+     "names": [
+      "列普德"
+     ],
+     "books": [
+      "01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aporat",
+   "zh": "泰欧·艾波拉特",
+   "en": "Theo Aporat",
+   "tier": "C",
+   "episodes": [
+    4
+   ],
+   "canon": "安纳克里昂高级教士，旗舰首席随军教士，在基地受训（01 L1304–1306）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "an austere elderly priest with a lean severe face and short grey hair, wearing long flowing deep crimson priestly vestments embroidered with golden atom-like circles and orbit lines",
+     "names": [
+      "艾波拉特"
+     ],
+     "books": [
+      "01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sutt",
+   "zh": "乔兰·瑟特",
+   "en": "Jorane Sutt",
+   "tier": "C",
+   "episodes": [
+    4
+   ],
+   "canon": "市长的机要秘书（01 L1647）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a thin, precise middle-aged man of fifty-five with a masculine narrow face, a clipped grey moustache, short neatly combed grey hair, wearing a sober dark grey civil-service tunic",
+     "names": [
+      "瑟特"
+     ],
+     "books": [
+      "01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "twer",
+   "zh": "詹姆·杜尔",
+   "en": "Jaim Twer",
+   "tier": "C",
+   "episodes": [
+    4
+   ],
+   "canon": "自称退休行商的政客，实为瑟特收买的人（01 L1703、L2245）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a soft-handed, earnest-looking man in his fifties posing as a retired trader, a round worried face, thinning brown hair, wearing a plain brown traveller's jacket",
+     "names": [
+      "杜尔"
+     ],
+     "books": [
+      "01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "argo",
+   "zh": "阿斯培·艾哥",
+   "en": "Asper Argo",
+   "tier": "C",
+   "episodes": [
+    4
+   ],
+   "canon": "科瑞尔领袖，头发稀疏、后脑一撮灰发垂到肩上，衬衣该烫洗了，浓重的鼻音（01 L1838）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "an old balding dictator with only a lank tuft of grey hair at the back of his head hanging to his shoulders, a shrewd greedy face, wearing a rumpled shirt under a gaudy ornate ceremonial jacket",
+     "names": [
+      "领袖",
+      "阿斯培"
+     ],
+     "books": [
+      "01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onumbarr",
+   "zh": "欧南·巴尔",
+   "en": "Onum Barr",
+   "tier": "C",
+   "episodes": [
+    4
+   ],
+   "canon": "西维纳贵族、星省议员，流亡中的老人，独居、抢救下来的书籍为伴（01 L1975；02 L124–125）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a very old, frail but fearless provincial nobleman with long white hair and a lined calm face, wearing a worn faded dark blue coat",
+     "names": [
+      "欧南·巴尔"
+     ],
+     "books": [
+      "01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dorwin",
+   "zh": "道尔文",
+   "en": "Lord Dorwin",
+   "tier": "C",
+   "episodes": [
+    4
+   ],
+   "canon": "帝国总理大臣；长发、精巧的鬈曲发式，金黄色蓬松鬓须，嗜吸鼻烟，手势优雅（01 L594、L650–651）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a foppish imperial chancellor in his fifties, long elaborately curled hair, fluffy golden side-whiskers, a languid affected expression, wearing a lavish brocade court coat with lace cuffs",
+     "names": [
+      "道尔文"
+     ],
+     "books": [
+      "01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rodric",
+   "zh": "安瑟姆·浩·若缀克",
+   "en": "Anselm haut Rodric",
+   "tier": "C",
+   "episodes": [
+    4
+   ],
+   "canon": "安纳克里昂特使（01 L492、L547）；原著无外貌描写，造型为设计。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a stiff, self-important provincial envoy in his forties, short black hair and a clipped moustache, wearing a dark green military dress uniform with a sword at his hip",
+     "names": [
+      "若缀克",
+      "特使"
+     ],
+     "books": [
+      "01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "forell",
+   "zh": "森内特·弗瑞尔",
+   "en": "Sennett Forell",
+   "tier": "C",
+   "episodes": [
+    4
+   ],
+   "canon": "基地大亨，咬着粗雪茄（02 L846–848）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a heavy-set, wealthy Foundation magnate in his fifties, a fleshy shrewd face, slicked-back grey hair, a thick cigar, wearing an expensive dark tailored suit with a rich waistcoat",
+     "names": [
+      "弗瑞尔"
+     ],
+     "books": [
+      "02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "darell",
+   "zh": "达瑞尔博士",
+   "en": "Dr. Toran Darell",
+   "tier": "B",
+   "episodes": [
+    5
+   ],
+   "canon": "四十二岁，头发花白，穿着讲究，显老（03 L1038）；艾卡蒂之父。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a dignified scientist of forty-two who looks older, neatly combed grey hair, thoughtful tired face, clean-shaven, wearing a well-cut dark green jacket over a cream shirt",
+     "names": [
+      "达瑞尔"
+     ],
+     "books": [
+      "03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anthor",
+   "zh": "裴礼斯·安索",
+   "en": "Pelleas Anthor",
+   "tier": "B",
+   "episodes": [
+    5
+   ],
+   "canon": "二十九岁（03 L1046），棕色鬈发、深蓝眼珠（03 L885）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a handsome young man of twenty-nine with curly brown hair and deep blue eyes, an intense eager face, clean-shaven, wearing a plain slate-blue student's jacket",
+     "names": [
+      "安索"
+     ],
+     "books": [
+      "03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "munn",
+   "zh": "侯密尔·孟恩",
+   "en": "Homir Munn",
+   "tier": "B",
+   "episodes": [
+    5
+   ],
+   "canon": "图书馆员，瘦长，总是惴惴不安（03 L1038），胸毛斑白（03 L1226）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a tall, lanky, nervous librarian in his late forties, thin worried face, prominent Adam's apple, thinning salt-and-pepper hair, wearing a baggy tan cardigan over a shirt",
+     "names": [
+      "孟恩"
+     ],
+     "books": [
+      "03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "channis",
+   "zh": "拜尔·程尼斯",
+   "en": "Bail Channis",
+   "tier": "B",
+   "episodes": [
+    5
+   ],
+   "canon": "二十八岁（03 L554），英俊（03 L80），鬈发，一绺垂到前额（03 L201）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a dashing handsome young man of twenty-eight, artfully tousled curly black hair with one lock on his forehead, bright confident smile, wearing an elegant plum-coloured jacket with a grey fur collar",
+     "names": [
+      "程尼斯"
+     ],
+     "books": [
+      "03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "callia",
+   "zh": "嘉莉贵妇",
+   "en": "Lady Callia",
+   "tier": "B",
+   "episodes": [
+    5
+   ],
+   "canon": "不年轻、稍丰满（03 L1337），湛蓝眼珠（03 L1486）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a slightly plump woman of about forty with a soft anxious face, bright blue eyes, elaborate light brown upswept hair, wearing a modest long-sleeved floor-length pink gown with a high neckline",
+     "names": [
+      "嘉莉"
+     ],
+     "books": [
+      "03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kalganlord",
+   "zh": "卡尔根新统领",
+   "en": "Lord of Kalgan",
+   "tier": "B",
+   "episodes": [
+    5
+   ],
+   "canon": "身材魁梧，舰队司令制服金光闪闪（03 L1288）；六英尺六英寸，宽下颚（03 L1456）。旁白不念名字。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a towering, broad-shouldered muscular man in his forties with a wide jaw and a hard granite face, short dark hair, wearing a dark blue fleet commander's uniform heavy with plain gold braid",
+     "names": [
+      "统领"
+     ],
+     "books": [
+      "03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indbur",
+   "zh": "基地市长",
+   "en": "Mayor Indbur",
+   "tier": "B",
+   "episodes": [
+    5
+   ],
+   "canon": "矮小（02 L1021），瘦脸（02 L1028）。旁白只称市长。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a very small, thin, fussy middle-aged bureaucrat with a narrow pinched face and neatly parted flat hair, wearing an immaculate stiff teal formal suit with a cream sash of office across the chest and a gold chain",
+     "names": [
+      "市长"
+     ],
+     "books": [
+      "02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prince",
+   "zh": "新川陀皇储",
+   "en": "Crown Prince of Neotrantor",
+   "tier": "B",
+   "episodes": [
+    5
+   ],
+   "canon": "大肚子、头发稀疏、眼袋浮肿，银边紧身上衣，插羽毛的遮檐帽（02 L2101）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a pot-bellied dissolute middle-aged prince with sparse hair, puffy eyes with dark circles, wearing a tight violet jacket trimmed with silver and a peaked cap with one gaudy long feather",
+     "names": [
+      "皇储"
+     ],
+     "books": [
+      "02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cruiser",
+   "zh": "帝国巡弋舰／主力舰",
+   "en": "Imperial starship",
+   "ship": true,
+   "tier": "S",
+   "episodes": [
+    4
+   ],
+   "canon": "帝国国徽\"星舰与太阳\"：金球放射光芒，上面叠一艘倾斜的雪茄状星舰（01 L1958）。修复的帝国巡弋舰全长二英里（01 L1312），容量相当于安纳克里昂舰队总容量的 1.5 倍，有能摧毁行星的核炮与防护罩（01 L990）。里欧思麾下十艘主力舰（02 L327）。",
+   "note": "设计讨论 studio/ship-design/（agy 方案，Opus/Codex 修订；2026-12-23）。雪茄形取自国徽；全船封闭装甲壳、不画驾驶舱罩，以免显小。旧舰（4-15）、四王国的旧帝国舰（4-13b）用 desc 覆盖改涂装与锈蚀。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "帝国巡弋舰",
+     "appearance": "an immensely long, slender imperial starship six times longer than wide, shaped as a faceted cylindrical spindle tapering symmetrically to blunt tips at both ends, its whole hull a closed armoured shell, the top as smooth and bare as the underside, pierced only by rows of tiny dark ports, encircled around its forward third by two thick raised ochre-gold armour rings, finely seamed cream and slate-teal plating with rust-red bands, a flat painted golden sunburst emblem on its side, and a recessed teal-glowing rear drive ring"
+    }
+   ]
+  },
+  {
+   "id": "transport",
+   "zh": "帝国运输巨舰",
+   "en": "Imperial transport spacecraft",
+   "ship": true,
+   "tier": "S",
+   "episodes": [
+    4
+   ],
+   "canon": "帝国造物庞大、靠世袭技官维护（01 L2381–2385）；主力舰的附属舰艇完全满额（02 L327）。原著未描写运输舰外形，此为美术设定。",
+   "note": "设计讨论 studio/ship-design/（agy 方案）。外露桁架＋球形舱，一眼是真空工业品。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "运输巨舰",
+     "appearance": "a colossal deep-space transport spacecraft built around a long exposed metal truss spine, carrying twelve giant spherical pressurized cargo pods clamped symmetrically around its central axis, a blunt rounded forward command capsule with a narrow teal sensor band, and a wide rear ring of glowing ochre thruster cones, painted in weathered cream, muted teal and ochre geometric blocks with clean blank metal panels"
+    }
+   ]
+  },
+  {
+   "id": "trader",
+   "zh": "基地行商太空商船",
+   "en": "Foundation trading spacecraft",
+   "ship": true,
+   "tier": "S",
+   "episodes": [
+    4
+   ],
+   "canon": "个体户太空商船舱内狭小（01 L1397）；基地商船速度奇快、有强力屏蔽（02 L653）；基地技术小而精（01 L2381–2385）。原著未描写外形，此为美术设定。",
+   "note": "设计讨论 studio/ship-design/（Codex 方案，降落态取 agy 的登船跳板）。马洛的远星号、迪伐斯的商船同型。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "飞行",
+     "appearance": "a compact cargo spacecraft with a plump rounded ochre capsule body, its length only about twice its height, deeply rounded ends and a thick dark teal lower half, a single dark teal horizontal viewing slit high on the left of the front face, a large rust-red rectangular cargo hatch with rounded corners set in the middle of its side, worn paint along the edges, a smooth teal underside, two round thruster nozzles at the rear blazing with bright teal exhaust as it flies at speed"
+    },
+    {
+     "form": "landed",
+     "label": "降落",
+     "appearance": "a compact cargo spacecraft with a plump rounded ochre capsule body, its length only about twice its height, deeply rounded ends and a thick dark teal lower half, a single dark teal horizontal viewing slit high on the left of the front face, a large rust-red rectangular cargo hatch with rounded corners set in the middle of its side, worn paint along the edges, resting firmly on a concrete pad on three sturdy extended hydraulic legs, all three legs visible, with a short metal boarding ramp lowered from its red cargo hatch, the hatch twice as tall as a grown man"
+    }
+   ]
+  },
+  {
+   "id": "yacht",
+   "zh": "帝国游艇",
+   "en": "Imperial pleasure spacecraft",
+   "ship": true,
+   "tier": "S",
+   "episodes": [],
+   "canon": "帝国遗留的小船\"根本不是战舰，只是高速太空游艇……外形是十分华丽却不堪一击的椭圆体\"（01 L1434）；皇家游艇金碧辉煌（02 L106）。",
+   "note": "设计讨论 studio/ship-design/（Opus 方案）。EP4 暂未用，系列备用。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "游艇",
+     "appearance": "a small ornate imperial space yacht, a smooth glossy egg-shaped ellipsoid hull of pearly cream with delicate gold filigree patterns, a thin golden decorative ring circling the hull, one small glowing engine at the rear, elegant and fragile"
+    }
+   ]
+  },
+  {
+   "id": "vault",
+   "zh": "时光穹窿",
+   "en": "Time Vault",
+   "ship": true,
+   "tier": "S",
+   "episodes": [
+    4,
+    5
+   ],
+   "canon": "玻璃室占据室内一半面积，平时空无一物；灯光转暗后，轮椅上的谢顿出现在里面（01 L811–816）；膝上覆着一本书（02 L1590 前后）。石墙、拱门、椅子样式是本片设计，书中未写。",
+   "note": "场所定型图（2026-12-27）：出图时作参考图输入。按 EP4 4-01 的长方形玻璃室定型。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "空的穹窿",
+     "appearance": "an underground sandstone vault chamber with one round arch on each side and a large rectangular glass room with a dark teal metal frame, facing rows of dark grey chairs"
+    },
+    {
+     "form": "seldon",
+     "label": "谢顿影像出现",
+     "appearance": "the same vault chamber with an old man in a wheelchair inside the glass room, a book on his knees"
+    }
+   ]
+  },
+  {
+   "id": "beach",
+   "zh": "卡尔根海滩",
+   "en": "Kalgan beach",
+   "ship": true,
+   "tier": "S",
+   "episodes": [
+    5
+   ],
+   "canon": "度假胜地的海滩（02 L1003、L1107 起）。景物样式：本片设计（定型图，2026-12-27）",
+   "note": "场所／道具定型图，出图时作参考图。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "海滩",
+     "appearance": "a subtropical beach with palm trees"
+    }
+   ]
+  },
+  {
+   "id": "farmhouse",
+   "zh": "罗珊农舍",
+   "en": "Rossem farmhouse",
+   "ship": true,
+   "tier": "S",
+   "episodes": [
+    5
+   ],
+   "canon": "骡、程尼斯与第一发言者对峙的农舍（03 第一篇末）。室内样式：本片设计（定型图，2026-12-27）",
+   "note": "场所／道具定型图，出图时作参考图。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "农舍室内",
+     "appearance": "interior of a bare wooden farmhouse at night"
+    }
+   ]
+  },
+  {
+   "id": "library",
+   "zh": "川陀图书馆",
+   "en": "Trantor library",
+   "ship": true,
+   "tier": "S",
+   "episodes": [
+    5
+   ],
+   "canon": "米斯查找第二基地的图书馆（02 第二篇末）。室内样式：本片设计（定型图，2026-12-27）",
+   "note": "场所／道具定型图，出图时作参考图。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "图书馆室内",
+     "appearance": "interior of a vast old library hall"
+    }
+   ]
+  },
+  {
+   "id": "terminus",
+   "zh": "端点星城市",
+   "en": "Terminus City",
+   "ship": true,
+   "tier": "S",
+   "episodes": [
+    5
+   ],
+   "canon": "基地首都（端点星）。城市样式：本片设计（定型图，2026-12-28），原著外观描写待核实",
+   "note": "场所定型图，出图时作参考图。未来城市：不出现电线杆、烟囱、老式汽车和路灯。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "城市全景",
+     "appearance": "far-future city: slender pale towers, teal domes, sky bridges, stacked rust-red poor district below"
+    }
+   ]
+  },
+  {
+   "id": "visisonor",
+   "zh": "声光琴",
+   "en": "Visi-Sonor",
+   "ship": true,
+   "tier": "S",
+   "episodes": [
+    5
+   ],
+   "canon": "有很多按键的乐器，声与光同时出现（02 L1473 前后）。样式：本片设计（定型图，2026-12-27）",
+   "note": "场所／道具定型图，出图时作参考图。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "声光琴",
+     "appearance": "a small boxy wooden instrument with ivory keys and a glass lens"
+    }
+   ]
+  },
+  {
+   "id": "novi",
+   "zh": "诺微",
+   "en": "Sura Novi",
+   "tier": "B",
+   "episodes": [
+    6
+   ],
+   "canon": "不超过二十五岁，黑发、瘦削平庸的脸、骨节粗大的手、吃苦耐劳的身材（06 L1477）；鼻子稍大、手臂肌肉发达（06 L1361）；开会时头发梳到后头挽成髻，晒黑的脸，长裙（06 L1823）；浓眉（06 L1845）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a lean, wiry young farm woman of twenty-five, narrow plain sun-browned face with slightly hollow cheeks, slightly large nose, thick black eyebrows, big dark eyes, black hair combed back into a simple bun, large rough hands, wearing a simple rust-brown long-sleeved blouse and a long straight dark ochre skirt down to the ankles, coarse shoes, no badges, no lettering and no logos",
+     "names": [
+      "诺微"
+     ],
+     "books": [
+      "06"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dom",
+   "zh": "杜姆",
+   "en": "Dom",
+   "tier": "B",
+   "episodes": [
+    6
+   ],
+   "canon": "又高又瘦，几乎皮包骨；深陷的眼睛闪着青春光芒；鼻子细长、鼻孔大；灰发；垂到足踝的灰袍，凉鞋（06 L3664）；九十三岁（06 L3666）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a very tall, thin, dignified old man of ninety-three, wise calm face with deep wrinkles, deep-set gentle bright eyes, long narrow nose, shoulder-length grey hair, veined thin hands, wearing a plain ankle-length grey robe and open sandals, no badges, no lettering and no logos",
+     "names": [
+      "杜姆"
+     ],
+     "books": [
+      "06",
+      "07"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "compor",
+   "zh": "康普",
+   "en": "Munn Li Compor",
+   "tier": "B",
+   "episodes": [
+    6
+   ],
+   "canon": "乳黄色头发、天蓝色眼睛（06 L90）；头发相当长、烫成波浪状，有淡淡蓝色眼影，有点秀气（06 L564）；崔维兹的同辈老朋友。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a handsome, rather delicate man of thirty-two, long wavy butter-blond hair, sky-blue eyes, clean-shaven, a trace of pale blue eye shadow, self-assured faint smile, wearing a neat pale blue-grey tunic with a high collar, dark trousers and boots, no badges, no lettering and no logos",
+     "names": [
+      "康普"
+     ],
+     "books": [
+      "06"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shandess",
+   "zh": "桑帝斯（第一发言者）",
+   "en": "Quindor Shandess",
+   "tier": "B",
+   "episodes": [
+    6
+   ],
+   "canon": "亲切和善的老好人（06 L935），老态龙钟、郁郁寡欢（06 L1539）。外貌细节是本片设计。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a dignified, tired old man in his seventies, kind wrinkled face, thinning short white hair, clean-shaven, melancholy gentle eyes, natural realistic proportions, standing upright, wearing a plain long dark charcoal scholar robe, no badges, no lettering and no logos",
+     "names": [
+      "桑帝斯",
+      "第一发言者"
+     ],
+     "books": [
+      "06"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deniador",
+   "zh": "丹尼亚多（康普隆历史学家）",
+   "en": "Vasil Deniador",
+   "tier": "B",
+   "episodes": [
+    6
+   ],
+   "canon": "小个子，小鼻子小眼睛，看人时不抬头、只把眼珠往上翻，一闪即逝的笑容（07 L1376）。年纪和衣着是本片设计。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a very short, slight man of about sixty, small nose, small eyes, fleeting ironic smile, thin grey hair, clean-shaven, wearing a heavy plain dark grey wool coat over a black sweater and dark trousers, no badges, no lettering and no logos",
+     "names": [
+      "丹尼亚多"
+     ],
+     "books": [
+      "07"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bander",
+   "zh": "班德",
+   "en": "Sarton Bander",
+   "tier": "B",
+   "episodes": [
+    6
+   ],
+   "canon": "雌雄同体；长袍前胸敞开、下系腰布（07 L2748 说菲龙\"跟他的单亲一样\"）；两耳后各有一个突起，像鸡蛋的钝端（07 L2422）。其余外貌是本片设计。 定型图里头发盖住耳朵；要露叶突的格单独画。",
+   "note": "原著长袍前胸敞开，画成合拢（和菲龙一致）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a proud, androgynous adult, neither clearly man nor woman, natural warm pale skin, smooth ageless face, thin arched eyebrows, aloof faint smile, chin-length straight silver hair covering the ears, slender build, wearing a long elegant closed robe of deep violet with gold trim, belted at the waist, sandals, no badges, no lettering and no logos",
+     "names": [
+      "班德"
+     ],
+     "books": [
+      "07"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jemby",
+   "zh": "健比",
+   "en": "Jemby",
+   "tier": "B",
+   "episodes": [
+    6
+   ],
+   "canon": "金属之躯（07 L4962）；停摆时微弯着腰、伸出双臂，像要做个亲昵的动作（07 L2707）。样式是本片设计。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a slim, gentle robot whose whole body is bare smooth copper-coloured metal from head to feet, simple egg-shaped metal head with two round softly lit amber eyes and no other facial features, smooth cylindrical torso, slender jointed arms with long fine metal fingers, slim jointed legs, tall as an adult",
+     "names": [
+      "健比"
+     ],
+     "books": [
+      "07"
+     ]
+    }
+   ],
+   "robot": true
+  },
+  {
+   "id": "hiroko",
+   "zh": "广子",
+   "en": "Hiroko",
+   "tier": "B",
+   "episodes": [
+    6
+   ],
+   "canon": "黑长发几乎垂到腰际，光滑柔润；淡棕色皮肤；眯眯眼；印花短裙、帆布凉鞋，上身赤裸（07 L3868–3869）；演出时长裙、头戴一大朵花（07 L4217）；个子矮（07 L3926）。",
+   "note": "原著日常上身赤裸，画成完整的印花长裙（偏离原著，已注明）。",
+   "forms": [
+    {
+     "form": "main",
+     "label": "",
+     "appearance": "a petite adult woman of about twenty-six, perfectly straight very long smooth black hair hanging loose down to her waist, light brown skin, narrow dark eyes, gentle shy face, wearing a modest loose ankle-length dress with a high round neckline and half sleeves, simple small flower pattern in rust red on cream, one large white flower in her hair, canvas sandals, no badges, no lettering and no logos",
+     "names": [
+      "广子"
+     ],
+     "books": [
+      "07"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farstar",
+   "zh": "远星号",
+   "en": "Far Star",
+   "tier": "S",
+   "episodes": [
+    6
+   ],
+   "canon": "重力太空艇，相当小，船体光润，里外没有多余线条（06 L676–678）；驾驶舱的电脑桌面有左右两只手掌的轮廓（06 L723–725）；降落时伸出四个宽大脚垫（07 L3864）。造型是本片设计。",
+   "note": "场所／道具定型图，出图时作参考图。",
+   "ship": true,
+   "forms": [
+    {
+     "form": "main",
+     "label": "外形",
+     "appearance": "a small spacecraft in deep space, its hull one completely smooth, seamless, glossy cream teardrop shape with a single dark teal window near the front end"
+    },
+    {
+     "form": "cockpit",
+     "label": "驾驶舱",
+     "appearance": "interior of a small far-future spacecraft cockpit seen from behind the pilot place, smooth seamless curved cream walls, one very wide panoramic window with black starry space, a sculpted dark teal seat growing out of the floor on a single smooth pedestal in the exact centre, in front of it a smooth slanted cream console with two glowing pale blue handprints side by side, fingers pointing toward the window, a second identical seat at the right side, warm soft light"
+    }
+   ]
+  },
+  {
+   "id": "gaia",
+   "zh": "盖娅",
+   "en": "Gaia (surface)",
+   "tier": "S",
+   "episodes": [
+    6
+   ],
+   "canon": "一大片绿地，一侧是一排排果树，另一侧是绵长的海岸线；多云的天空透出明亮阳光（06 L3597）。",
+   "note": "场所／道具定型图，出图时作参考图。",
+   "ship": true,
+   "forms": [
+    {
+     "form": "main",
+     "label": "果园与海岸",
+     "appearance": "a wide green meadow, on the left long neat rows of fruit trees, on the right a long curving sea shore with calm blue water, bright sunlight breaking through soft clouds, a few low round organic houses covered with grass far away"
+    }
+   ]
+  },
+  {
+   "id": "moonhouse",
+   "zh": "月球宅邸",
+   "en": "Daneel's mansion on the Moon",
+   "tier": "S",
+   "episodes": [
+    6
+   ],
+   "canon": "月球内部的大洞穴，头上是柔和的漫射日光（07 L4876）；宅邸壮观、美丽、精致（07 L4879），内外仿照两万年前在奥罗拉的住所（07 L4880–4882）。样式是本片设计。",
+   "note": "场所／道具定型图，出图时作参考图。",
+   "ship": true,
+   "forms": [
+    {
+     "form": "main",
+     "label": "厅堂",
+     "appearance": "a grand serene hall of a far-future mansion, smooth flowing white walls that curve into a high vaulted ceiling, slender pale organic pillars, a tall oval window wall with soft diffuse white daylight, a circle of low rounded cream seats around a low round table of polished stone, ochre floor, spotless, minimal and empty"
+    },
+    {
+     "form": "gate",
+     "label": "入口走廊",
+     "appearance": "a wide tunnel with a perfectly smooth round cross-section cut through grey moon rock, continuous strips of white light along its walls, polished pale floor, at its far end a serene far-future mansion of smooth white curved terraces and slender pillars standing in soft diffuse daylight, empty"
+    }
+   ]
+  },
+  {
+   "id": "solaria",
+   "zh": "索拉利庄园",
+   "en": "Solaria estate",
+   "tier": "S",
+   "episodes": [
+    6
+   ],
+   "canon": "班德的属地：果园、谷物（07 L2508）；宅邸在地下（07 L2700–2707）。样式是本片设计。",
+   "note": "场所／道具定型图，出图时作参考图。",
+   "ship": true,
+   "forms": [
+    {
+     "form": "main",
+     "label": "庄园地面",
+     "appearance": "a vast far-future country estate under a clear sky, perfectly regular geometric orchards and golden grain fields reaching to the horizon, a wide smooth pale path leading to a single low white dome half sunk in the ground, a few slim copper-coloured metal robots standing far apart among the trees"
+    },
+    {
+     "form": "hall",
+     "label": "地下大厅",
+     "appearance": "an enormous far-future underground hall, smooth seamless violet-grey walls curving into the ceiling, long glowing golden light bands along the walls, polished dark floor reflecting the light, wide round corridor openings leading away, a few low sculpted seats, empty, full-bleed image without border"
+    }
+   ]
+  }
+ ]
+}

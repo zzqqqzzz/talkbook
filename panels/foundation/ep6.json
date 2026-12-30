@@ -1,0 +1,1966 @@
+{
+ "size": [
+  1344,
+  768
+ ],
+ "panels": [
+  {
+   "id": "6-01",
+   "refs": [],
+   "scene": "A geological cut-away diagram-like view of the Moon, one single picture: a thin strip of black starry sky at the very top, under it the flat grey cratered surface line, and below it solid dark grey rock in thick horizontal layers filling the whole rest of the picture; deep in the middle of the solid rock, completely enclosed, one tiny domed room glows with warm golden light.",
+   "checks": {
+    "narration": "他活了两万年。月球深处，厚厚的岩层底下，藏着一座宅邸。",
+    "count": {
+     "humans": 0
+    },
+    "must": [
+     "上方是灰色的月球地表和黑色星空",
+     "下方厚厚的岩层深处有一点暖光"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）",
+     "看上去是在山洞里面往外看，而不是岩层的剖面"
+    ]
+   }
+  },
+  {
+   "id": "6-02",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "里里外外，都照着他两万年前住过的房子。外面的世界换了一轮又一轮，只有这里，还是当年的样子。整个银河，没有一个人知道他在这里。",
+    "count": {
+     "humans": 0
+    },
+    "must": [
+     "空无一人的未来宅邸大厅",
+     "圆桌、弧形座椅、椭圆形高窗"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   },
+   "imgs": [
+    "moonhouse"
+   ],
+   "edit": "The same hall as image 1, empty, seen from a different camera position: from low beside the round table, looking diagonally past the curved cream seats toward the tall oval window. Quiet evening light, long soft shadows, nobody there."
+  },
+  {
+   "id": "6-03",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "他在这里等几个人，已经等了很久。今天，门开了。他是谁？他等的，又是什么？",
+    "count": {
+     "humans": 1
+    },
+    "must": [
+     "一个高大的黑色背影站在圆形门口",
+     "门外是强光"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "能看清背影人物的脸、发色或衣服颜色"
+    ]
+   },
+   "imgs": [
+    "moonhouse:gate"
+   ],
+   "edit": "The same tunnel as image 1. In the middle foreground stands one tall man in a long robe, seen from behind, a completely black silhouette, no face and no colours visible, looking toward the round opening, where blinding white light floods in. Exactly one person."
+  },
+  {
+   "id": "6-04",
+   "refs": [],
+   "scene": "A very long glowing horizontal timeline bar stretching across a starry deep-space background, with evenly spaced plain tick marks from the far left to the far right; a single small bright marker sits at the very far right end of the bar. One single picture, nothing but black space, tiny stars and the bar.",
+   "checks": {
+    "narration": "谢顿死后，大约五百年。他的千年计划，刚好走到一半。这一次，一切都顺利得过了头。",
+    "count": {
+     "humans": 0
+    },
+    "must": [
+     "一条横贯画面的刻度轴（等距的刻度线）",
+     "发光的游标在最右端"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）",
+     "刻度上有数字",
+     "画面被分成上下两格，或有地面、山丘"
+    ]
+   }
+  },
+  {
+   "id": "6-05",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "端点星，时光穹窿。谢顿的影像又一次出现，分析眼前的局势，连最小的细节都分毫不差。市长布拉诺大获全胜，因为谢顿说的，几乎就是她一直主张的。",
+    "must": [
+     "玻璃室里坐着轮椅上的老人",
+     "座位上坐着听众",
+     "布拉诺：灰发往后梳的年长女人，灰色外套"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "vault:seldon"
+   ],
+   "edit": "Keep image 1 exactly the same: same woman in front, same audience, same hall, same glass room. Add only one thing: inside the glass room, behind the glass, sits the old man in the wheelchair of image 2 with the book on his knees."
+  },
+  {
+   "id": "6-06",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "只有一个人，越听越不对劲。葛兰·崔维兹，三十二岁，基地的议员。他想：两百年前，骡就已经把计划搅得粉碎。五百年前录下的话，怎么可能还这么准？",
+    "count": {
+     "humans": 1
+    },
+    "must": [
+     "崔维兹：黑发男人，米白色高领上衣，腰系很宽的锈红色腰带，神情怀疑",
+     "背后是未来城市"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "有电线杆、烟囱、砖房、街灯或带轮子的老式汽车"
+    ]
+   },
+   "imgs": [
+    "terminus",
+    "trevize"
+   ],
+   "edit": "On the right, large, seen from the waist up, the man from image 2 stands on a wide pale stone terrace, turned three-quarters toward us, frowning in doubt, looking out over the city of image 1 in bright sunlight, which fills the left of the picture. Each person keeps exactly the face, hair and costume of their image. Exactly one person."
+  },
+  {
+   "id": "6-07",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "答案只有一个：第二基地还在，一直在暗中摆布我们。上一集里，五十个人甘愿被抓，让整个基地相信，第二基地已经完了。这个骗局，骗不过他。他在议会上站起来，当众质疑谢顿计划。",
+    "must": [
+     "崔维兹：黑发男人，米白色高领上衣，腰系很宽的锈红色腰带，站着慷慨陈词",
+     "一排排坐着的议员"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "近处的议员长得一模一样"
+    ]
+   },
+   "imgs": [
+    "comp"
+   ],
+   "edit": "Keep image 1 exactly the same: same standing man in front, same hall, same long curved desk, same faces of the seated people. Change only the clothes of the seated people: they all wear plain high-collared robes in teal and cream, no suits, no ties. They look shocked."
+  },
+  {
+   "id": "6-08",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "市长当天就让人把他抓了。深夜，她亲自找上门来。崔维兹没想到，她也相信第二基地还在。她气的，是他居然大声说了出来。",
+    "count": {
+     "humans": 2
+    },
+    "must": [
+     "崔维兹：黑发男人，米白色高领上衣，腰系很宽的锈红色腰带",
+     "布拉诺：灰发往后梳的年长女人，灰色外套",
+     "两人对坐，窗外是夜晚的未来城市"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "有电线杆、烟囱、砖房、街灯或带轮子的老式汽车",
+     "窗外像现代地球的摩天大楼城市"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "terminus"
+   ],
+   "edit": "Keep image 1 exactly the same: same man and woman, same faces, clothes, poses, sofas and table. Change two things: through the wide window the towers and big floating domes of image 2 glow in the dark night, instead of the skyscrapers; and the standing lamp on the left is gone, soft light strips in the ceiling light the room."
+  },
+  {
+   "id": "6-09",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "她给他派了一个任务：离开端点星，去找第二基地，没有答案就不准回来。表面上，是去找传说中人类的故乡，地球。有一件事她没告诉他：他是她的避雷针。第二基地要是动手，雷会先劈在他身上。",
+    "count": {
+     "humans": 1
+    },
+    "must": [
+     "布拉诺：灰发往后梳的年长女人，灰色外套，望着窗外",
+     "窗外是夜晚的未来城市"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "她看上去不到五十岁"
+    ]
+   },
+   "imgs": [
+    "branno",
+    "terminus",
+    "branno:main:head"
+   ],
+   "edit": "Night. Inside the smooth cabin of a wheelless hovering ground car, the woman from image 1 and image 3 sits alone by a wide side window, seen from the chest up, turned three-quarters, calm and calculating, looking out. Outside the window the towers of image 2 glow in the dark. She keeps exactly the face with all its lines, the hair and the grey costume. Exactly one person."
+  },
+  {
+   "id": "6-10",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "同行的，是历史学者裴洛拉特，研究了一辈子人类的起源。他们的飞船叫远星号。驾驶它不用操纵杆，只要把双手放上感应板，用心去想。",
+    "count": {
+     "humans": 2
+    },
+    "must": [
+     "崔维兹：黑发男人，米白色高领上衣，腰系很宽的锈红色腰带，双手放在台面发光的手印上",
+     "裴洛拉特：白发、长脸的男人，赭褐色开衫"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp"
+   ],
+   "edit": "Keep image 1 exactly the same: same two men, same cockpit. Change only the console: the two glowing handprint symbols on it are gone, the top is plain; the man's two palms rest flat on the console and a soft cyan light glows on the console top under and around his hands. Exactly two people."
+  },
+  {
+   "id": "6-11",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "再看川陀。第二基地的年轻发言者，坚迪柏，也看出了同一个问题：谢顿计划，完美得不像真的。一百多年，没有一点偏差。这种事，连第二基地自己都做不到。",
+    "count": {
+     "humans": 2
+    },
+    "must": [
+     "坚迪柏：黑短发的瘦男人，深灰色长袍，指着墙",
+     "穿深色长袍的老人，稀疏白发",
+     "墙上有发光的曲线或光点"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "gendibal",
+    "shandess"
+   ],
+   "edit": "A dark round study without windows. The whole back wall glows with fine flowing curves, dots and branching lines of white and red light. The young man from image 1 stands on the left pointing at the wall, intense; the old man from image 2 stands on the right, leaning on a chair, worried. Each person keeps exactly the face, hair and costume of their image. Exactly two people."
+  },
+  {
+   "id": "6-12",
+   "refs": [],
+   "scene": "Dark deep space with stars. A long thin glowing golden line of light crosses the upper half of the picture from the left edge to the right edge. From the bottom edge of the picture rises one gigantic ghostly open hand of pale blue mist, seen from the front, fingers spread upward, fingertips just touching the golden line from below, stars visible through the mist.",
+   "checks": {
+    "narration": "他得出一个可怕的推论：在他们背后，还有一股更高明的力量，在悄悄扶着这个计划。当年的骡，一心要破坏它；这股力量，正好相反。他们管它叫：反骡。",
+    "must": [
+     "一条横贯画面的金色光线",
+     "一只巨大的、雾一样的手从下面托着它"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "光线和手臂连成一体，或手把光线攥住"
+    ]
+   }
+  },
+  {
+   "id": "6-13",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "会议上，他带来一个川陀的农妇，诺微。她的心灵里，有一处极细微的改动，精巧到在座的人，没有一个做得出来。更怪的是，川陀的图书馆里，所有关于地球的资料，全都不见了。",
+    "must": [
+     "诺微：黑发盘在脑后的年轻农妇，锈红色上衣，闭着眼靠在椅背上",
+     "坚迪柏：黑短发的瘦男人，深灰色长袍",
+     "桌边的老人们神色震惊"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp:-s1a",
+    "gendibal"
+   ],
+   "edit": "Keep image 1 exactly the same. Only add one person: the man from image 2 stands on the far left behind the chair of the sleeping woman, looking across at the others, serious. He keeps exactly the face, hair and costume of image 2."
+  },
+  {
+   "id": "6-14",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "坚迪柏带上诺微，去追崔维兹。一路给他报信的，是崔维兹的老朋友，康普。原来康普是第二基地的人，崔维兹被放逐，也有他在背后推了一把。布拉诺也没闲着，亲自带着战舰，跟了上来。",
+    "count": {
+     "humans": 1
+    },
+    "must": [
+     "康普：金色长发的男人，浅灰蓝色上衣",
+     "舷窗外是太空"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "compor"
+   ],
+   "edit": "Inside the tiny cream-coloured cabin of a small spacecraft, the man from image 1 sits alone at a console, seen from the chest up, speaking quietly toward a small glowing screen, his face lit from below, a sly look. Behind him a round window shows black space with a distant formation of many tiny points of light. He keeps exactly the face, hair and costume of image 1. Exactly one person."
+  },
+  {
+   "id": "6-15",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "线索把崔维兹引向一颗行星。附近的人都怕它，传说连骡也不敢碰。远星号刚刚靠近，就失去了控制，被拖向一座太空站。来接他们的，是一个年轻女子，叫宝绮思。",
+    "count": {
+     "humans": 0
+    },
+    "must": [
+     "米白色水滴形的小飞船",
+     "一座太空站",
+     "下方是绿色行星的弧形地平线"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）",
+     "飞船像海上的船（有平甲板、烟囱、桅杆），或像飞机（有机翼、尾翼）"
+    ]
+   },
+   "imgs": [
+    "farstar"
+   ],
+   "edit": "One single continuous view of black starry space. In the left half the spacecraft of image 1, exactly that smooth hull, small. In the right half a whole old space station floats, seen complete from outside at a distance: a rough grey metal ring with a hub and blocky modules. A faint pale beam of light runs from the station to the spacecraft. Along the bottom edge of the whole picture lies the wide curved horizon of a lush green planet with blue seas and white clouds."
+  },
+  {
+   "id": "6-16",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "落了地，崔维兹问：盖娅在哪里？宝绮思说：我就是盖娅。那些树也是，草丛里的兔子也是，脚下的土地也是。这颗星球上的一切，共用同一个意识。盖娅，就是这颗活着的行星。",
+    "count": {
+     "humans": 1
+    },
+    "must": [
+     "宝绮思：及肩黑发的年轻女人，绿色长衣，张开双臂",
+     "草地里一只兔子",
+     "果树和海岸"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "gaia",
+    "bliss"
+   ],
+   "edit": "The meadow of image 1. The woman from image 2 stands in the middle, seen from the knees up, arms opened wide to the land, smiling warmly at the viewer; in the grass at her feet sits one small brown rabbit. She keeps exactly the face, hair and costume of image 2. Exactly one person."
+  },
+  {
+   "id": "6-17",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "九十三岁的老人杜姆，给他们讲盖娅的来历。很久很久以前，人类和机器人一起生活过。盖娅人的祖先，从机器人那里学会了心灵感应，一代一代，连成了一体。",
+    "count": {
+     "humans": 3
+    },
+    "must": [
+     "杜姆：瘦高的老人，灰白长发，灰色长袍，在讲述",
+     "崔维兹：黑发男人，米白色高领上衣，腰系很宽的锈红色腰带",
+     "裴洛拉特：白发、长脸的男人，赭褐色开衫"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "dom",
+    "trevize",
+    "pelorat"
+   ],
+   "edit": "Inside a low round organic house with smooth earthen walls and a round window full of green leaves. The old man from image 1 sits behind a small round table, facing us, one hand raised, telling a story, calm. In front the man from image 2 on the left and the man from image 3 on the right sit listening, seen from behind and in profile. Each person keeps exactly the face, hair and costume of their image. Exactly three people."
+  },
+  {
+   "id": "6-18",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "他还说出一件旧事。上一集的骡，到底是从哪里来的？就是这里。骡，原本是盖娅的人。他天生畸变，擅自离开了这颗星球。盖娅没想到会有这种事，没来得及拦住他。",
+    "count": {
+     "humans": 1
+    },
+    "must": [
+     "一个瘦削的黑衣男人的背影，独自走开",
+     "旁边是森林"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "看得见他的脸"
+    ]
+   },
+   "imgs": [
+    "mule:conqueror",
+    "gaia"
+   ],
+   "edit": "A lonely picture: the thin man from image 1, seen from behind, small, walks away alone out of the edge of a deep green forest onto the empty meadow of image 2 toward a grey sky, a long shadow behind him. His face is not visible. Exactly one person."
+  },
+  {
+   "id": "6-19",
+   "refs": [],
+   "scene": "Endless black space filled with many spiral galaxies like pale transparent grey glass discs, floating in rows into the distance, all of them dim and colourless; only one of them in the centre shines brightly in warm gold.",
+   "checks": {
+    "narration": "杜姆又讲了一个古老的传说，他自己也不敢保证是真的。曾经有人，在无数个宇宙里挑来挑去，最后挑中了这一个。为什么？因为在这个银河里，只有人类一种智慧生物，这样最安全。这句话，请先记住。",
+    "count": {
+     "humans": 0
+    },
+    "must": [
+     "许多暗淡、半透明的星系",
+     "只有一个明亮发光"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "6-20",
+   "refs": [],
+   "scene": "View from low orbit: the curved horizon of a lush world fills the lower two thirds of the picture, an endless carpet of emerald forest, small round turquoise seas and swirling white clouds flowing into one another like one single living creature; hair-thin glowing pale green threads run through forest, water and clouds; a soft green glow along the edge of the air; above it, black space full of stars.",
+   "checks": {
+    "narration": "上一集说，还有第四样东西，一直没露面。现在，它露面了。可是在它背后，还站着一个人。",
+    "count": {
+     "humans": 0
+    },
+    "must": [
+     "绿色星球的弧形地平线，森林、海和云连成一片",
+     "淡淡的绿光"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）",
+     "星球上能认出地球的大陆（非洲、美洲等）"
+    ]
+   }
+  },
+  {
+   "id": "6-21",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "盖娅附近的太空里，市长的战舰和坚迪柏的飞船，撞到了一起。一边有防护罩，一边有心灵的力量，谁也压不倒谁。就在这时，第三个声音响了起来，两边都动不了了。",
+    "count": {
+     "humans": 0
+    },
+    "must": [
+     "太空中三艘飞船",
+     "其中一艘是米白色水滴形的小飞船"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）",
+     "飞船像海上的船（有平甲板、烟囱、桅杆），或像飞机（有机翼、尾翼）"
+    ]
+   },
+   "imgs": [
+    "comp"
+   ],
+   "edit": "Keep image 1 exactly the same: same camera, same background, same people, same poses. Remove only the small fins at the tail of the dark grey spacecraft on the right: its hull is completely smooth there."
+  },
+  {
+   "id": "6-22",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "说话的，是那个农妇，诺微。她说：我就是盖娅。她说，你们都是盖娅请来的。盖娅没有强迫谁，只是顺着你们各自的野心，把你们引到了这里。银河已经走到岔路口，往后，有三条路。",
+    "count": {
+     "humans": 2
+    },
+    "must": [
+     "诺微：黑发盘在脑后的年轻农妇，锈红色上衣，神情平静",
+     "坚迪柏：黑短发的瘦男人，深灰色长袍，神情惊愕"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "novi",
+    "gendibal"
+   ],
+   "edit": "Inside a plain grey spacecraft cabin. The woman from image 1 stands in the centre, upright, seen from the knees up, facing the viewer, completely calm and serene, a soft pale light around her. Behind her on the right the man from image 2 recoils, eyes wide, stunned. Each person keeps exactly the face, hair and costume of their image. Exactly two people."
+  },
+  {
+   "id": "6-23",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "第一条，是第一基地的路。布拉诺说：这条路，叫自由意志。宁可自由地失败，也不要像齿轮一样活着。可是盖娅看到了代价：靠武力建起来的帝国，只能靠武力撑着，最后，也会毁在武力手里。",
+    "count": {
+     "humans": 1
+    },
+    "must": [
+     "布拉诺：灰发往后梳的年长女人，灰色外套",
+     "背后窗外是整齐的舰队"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "飞船像海上的船（有平甲板、烟囱、桅杆），或像飞机（有机翼、尾翼）"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "comp:-ship"
+   ],
+   "edit": "Keep the woman and the bridge of image 1 exactly the same. Change only what is outside the big window: remove all the ships with wings; instead black starry space with nine large identical starships in perfect straight rows, each one exactly like the smooth teal spindle of image 2, no wings, no fins, with wide empty space between them."
+  },
+  {
+   "id": "6-24",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "第二条，是第二基地的路。坚迪柏说：这条路，叫指导与和平，从此不用再有人白白流血。代价是：整个银河，永远活在一小群人的算计里。",
+    "must": [
+     "坚迪柏：黑短发的瘦男人，深灰色长袍，低头俯视",
+     "脚下是一张由许多小人组成的发光的网"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "gendibal"
+   ],
+   "edit": "The man from image 1 stands alone in darkness on the upper part of the picture, looking down, cold and confident, lit from below. Under his feet spreads a vast glowing net of thin blue threads, and at every knot of the net stands one tiny human figure, thousands of them into the distance. He keeps exactly the face, hair and costume of image 1."
+  },
+  {
+   "id": "6-25",
+   "refs": [],
+   "scene": "The whole spiral galaxy seen against black space: a glowing warm golden core, wide arms of countless stars in soft green and gold light; thousands of straight hair-thin pale green threads of light join the stars to one another into one single fine shining web. Empty dark space at the upper left.",
+   "checks": {
+    "narration": "第三条，是盖娅自己的路：盖娅星系。每一颗星球，每一个人，每一团星云，连成一个活的生命。诺微只说了两个字：生命。代价也摆在那里：到了那一天，你，还是不是你？",
+    "count": {
+     "humans": 0
+    },
+    "must": [
+     "一整个旋涡星系",
+     "星星之间有发光的细线相连"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）",
+     "像血管、珊瑚或肉块的红色东西"
+    ]
+   }
+  },
+  {
+   "id": "6-26",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "盖娅自己不能选。它守着和机器人一样的法则，不敢冒险伤害人类。它要找一个人，来替整个银河做主。它找到了崔维兹，因为他有一种少见的天赋：事情该怎么做才对，他就是知道。",
+    "count": {
+     "humans": 3
+    },
+    "must": [
+     "崔维兹：黑发男人，米白色高领上衣，腰系很宽的锈红色腰带，在中间，神情凝重",
+     "裴洛拉特：白发、长脸的男人，赭褐色开衫，看着他",
+     "宝绮思：及肩黑发的年轻女人，绿色长衣，看着他"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp:-s1b",
+    "bliss"
+   ],
+   "edit": "Keep image 1 the same: same cockpit, same two men. Only add one person: the woman from image 2 stands at the right edge, a little behind the man in the cream tunic, seen from the waist up, looking at him, waiting. She keeps exactly the face, hair and costume of image 2. Exactly three people."
+  },
+  {
+   "id": "6-27a",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "崔维兹把双手，放上了感应板。他选了盖娅。",
+    "must": [
+     "两只手按在发光的台面上",
+     "光从指间漫开"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "有第三只手",
+     "手指数目明显不对"
+    ]
+   },
+   "imgs": [
+    "trevize"
+   ],
+   "edit": "Close-up from above of a smooth slanted cream console under a window of stars. Two hands of one man, the man from image 1, seen only from the forearms down in his long sleeves, lie flat side by side on the console, palms down, fingers spread; bright cyan-white light glows under both hands and streams out between the fingers. No face, no body, only two forearms and two hands."
+  },
+  {
+   "id": "6-27b",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "然后，一切就像没有发生过。布拉诺带着一份贸易条约回家，坚迪柏回川陀，准备接任第一发言者。两个人都以为自己赢了，也都忘了盖娅。康普回了端点星。诺微跟着坚迪柏走了，他已经不记得，她就是盖娅。裴洛拉特留了下来，因为他爱上了宝绮思。",
+    "count": {
+     "humans": 2
+    },
+    "must": [
+     "裴洛拉特：白发、长脸的男人，赭褐色开衫",
+     "宝绮思：及肩黑发的年轻女人，绿色长衣",
+     "天上有飞船远去的光迹"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp"
+   ],
+   "edit": "Keep image 1 exactly the same: same camera, same background, same people, same poses. Change only the sky: the three rockets are gone; instead three tiny bright white points of light high up in the sky fly apart in three different directions, one to the left, one straight up, one to the right, each with a hair-thin white trail."
+  },
+  {
+   "id": "6-28",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "可是崔维兹，心里不踏实。选盖娅，是他的缓兵之计：盖娅星系要好几代人、甚至几百年才建得成，万一错了，还来得及改。他觉得自己没有选错。可是光凭感觉，他不放心。他想知道，为什么。",
+    "count": {
+     "humans": 1
+    },
+    "must": [
+     "崔维兹：黑发男人，米白色高领上衣，腰系很宽的锈红色腰带，独自坐着皱眉",
+     "海边"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "gaia",
+    "trevize"
+   ],
+   "edit": "On the sea shore of image 1 at sunset. The man from image 2 sits alone on the grass, knees drawn up, seen in full, chin on his hand, frowning, brooding. He keeps exactly the face, hair and costume of image 2. Exactly one person."
+  },
+  {
+   "id": "6-29",
+   "refs": [],
+   "scene": "A far-future archive hall: a long row of tall smooth pale metal shelves with many compartments, every compartment completely empty and bare, dust in the pale light, the shelves running away into the shadows.",
+   "checks": {
+    "narration": "他有一种感觉：找到地球，就能找到答案。图书馆里的资料被人拿走了，连盖娅都不知道地球在哪里。他想，一定是有人，要把它藏起来。",
+    "count": {
+     "humans": 0
+    },
+    "must": [
+     "长长一排空的架子，上面什么都没有"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "6-30",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "三个人重新上路：崔维兹、裴洛拉特，还有宝绮思。在一个叫康普隆的世界，一位历史学家给了他们三组坐标，是从一艘古代飞船的日志里找到的，也许，通向当年太空族的世界。",
+    "count": {
+     "humans": 3
+    },
+    "must": [
+     "矮小的老人，深灰色大衣，指着星图",
+     "崔维兹：黑发男人，米白色高领上衣，腰系很宽的锈红色腰带",
+     "裴洛拉特：白发、长脸的男人，赭褐色开衫",
+     "星图上有三个亮点"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp:-s1a",
+    "trevize",
+    "pelorat"
+   ],
+   "edit": "Keep image 1 the same: same room, same sphere with three orange points, same small man in the grey coat pointing at it. Add two people standing on the left of the desk, looking up at the sphere: the man from image 2 and beside him the man from image 3. Each person keeps exactly the face, hair and costume of their image. Exactly three people."
+  },
+  {
+   "id": "6-31",
+   "refs": [],
+   "scene": "The ruins of a far-future city on a deserted planet: cracked white domes and broken smooth white towers, overgrown with tall wild grass and vines, under a pale windy sky; far away in the grass a pack of dogs runs.",
+   "checks": {
+    "narration": "还记得第一集里，那五十个外围世界吗？那里的人瞧不起地球，寿命长达几百年，样样靠机器人伺候。第一组坐标，就是其中之一，奥罗拉。现在，那里一个人也没有了。",
+    "count": {
+     "humans": 0
+    },
+    "must": [
+     "废弃的未来建筑，长满荒草",
+     "远处有一群狗"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）",
+     "有电线杆、烟囱、砖房、街灯或带轮子的老式汽车"
+    ]
+   }
+  },
+  {
+   "id": "6-32",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "人走光了，狗还在，变成了成群的野兽。崔维兹被它们逼到树上，靠一条神经鞭，还有宝绮思帮忙，才逃了出来。",
+    "count": {
+     "humans": 1
+    },
+    "must": [
+     "崔维兹：黑发男人，米白色高领上衣，腰系很宽的锈红色腰带，在树上",
+     "树下一群大狗"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp"
+   ],
+   "edit": "Keep image 1 exactly the same: same camera, same background, same people, same poses. Remove only the collars of the dogs: the fur of their necks is continuous. The dogs are wild."
+  },
+  {
+   "id": "6-33",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "第二组坐标，索拉利，还有人。整颗星球，只有一千两百个。每人守着一大片土地，彼此不见面，身边全是机器人。",
+    "count": {
+     "humans": 0
+    },
+    "must": [
+     "广阔整齐的果园和田地",
+     "几个铜色机器人"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "solaria",
+    "jemby"
+   ],
+   "edit": "The same estate as image 1, seen from lower down along the path. Six slim copper robots, all like the robot of image 2, work far apart from each other among the orchards and golden fields. No human anywhere."
+  },
+  {
+   "id": "6-34",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "接待他们的，叫班德。在索拉利人身上，男女早就合成了一体。班德两只耳朵后面，各长着一块突起，有鸡蛋那么大，能把热变成能量。整座宅邸的灯，所有的机器人，都靠他一个人供电。",
+    "count": {
+     "humans": 1
+    },
+    "must": [
+     "班德：银色头发，紫色长袍",
+     "地下大厅，灯光明亮"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "戴着耳罩或耳机"
+    ]
+   },
+   "imgs": [
+    "comp:-s1a",
+    "solaria:hall"
+   ],
+   "edit": "Keep the person of image 1 exactly the same: same profile, same face, hair, robe and pose. Add on the head, on the bare skin directly behind the ear, one smooth rounded bump of flesh in skin colour, the size of a hen egg. Replace the plain wall behind with the hall of image 2, all its golden light bands blazing brightly. Exactly one person."
+  },
+  {
+   "id": "6-35",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "班德难得有人说话，聊得很尽兴。聊完，他决定，把三个客人杀掉。宝绮思抢先出手，本来只想让他睡过去。可是她从来没碰过这样的大脑，失手了。班德死了，宝绮思哭了。",
+    "count": {
+     "humans": 2
+    },
+    "must": [
+     "班德：银色头发，紫色长袍，倒在地上",
+     "宝绮思：及肩黑发的年轻女人，绿色长衣，跪着，双手掩面"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面里有血"
+    ]
+   },
+   "imgs": [
+    "solaria:hall",
+    "bander",
+    "bliss"
+   ],
+   "edit": "The hall of image 1, dim. The person from image 2 lies motionless on the floor on the left, eyes closed. On the right the woman from image 3 kneels beside, her face buried in both hands, weeping. Each person keeps exactly the face, hair and costume of their image. Exactly two people."
+  },
+  {
+   "id": "6-36",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "灯，全灭了。整座地下宅邸里，所有的机器人，都停在了原地。",
+    "count": {
+     "humans": 0
+    },
+    "must": [
+     "很暗的大厅",
+     "一排停住不动的铜色机器人"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp"
+   ],
+   "edit": "Keep image 1 exactly the same: same hall, same seven robots in the same places. Change only the light: every yellow light band on the walls is switched off and dark grey, the red openings are black, the whole hall lies in deep blue-black darkness, only a faint cold bluish gleam on the edges of the robots."
+  },
+  {
+   "id": "6-37",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "黑暗里，有个孩子在哭喊，身边是一个不会动的机器人。机器人叫健比，是孩子的保姆。孩子叫菲龙，是班德的骨肉。菲龙问：健比，为什么不动了？",
+    "count": {
+     "humans": 1
+    },
+    "must": [
+     "菲龙：棕色长发的孩子，米白色长袍，抱着机器人哭",
+     "一个铜色机器人一动不动",
+     "周围很暗，一束光照着"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "fallom:main:head"
+   ],
+   "edit": "Keep the child and the copper robot of image 1 in the same poses: the child clings to the robot, the robot stands motionless with dark eyes. The child has exactly the face of the child from image 2, crying, tears on the cheeks. Remove the burning torch from the wall: the wall is smooth and bare. The only light is one round white beam of a flashlight that falls on both of them from the left edge of the picture; the corridor behind them is pitch dark."
+  },
+  {
+   "id": "6-38",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "守护机器人赶来，说这个孩子还没长大，算不上索拉利人；儿童已经太多，这一个，会被销毁。宝绮思让那些机器人停了下来，抱着菲龙，逃上飞船。裴洛拉特说，她害死了一条命，像是想救回一条，来弥补。",
+    "count": {
+     "humans": 2
+    },
+    "must": [
+     "宝绮思：及肩黑发的年轻女人，绿色长衣，抱着孩子奔跑",
+     "菲龙：棕色长发的孩子，米白色长袍",
+     "米白色水滴形飞船"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp:-s1a",
+    "bliss",
+    "fallom"
+   ],
+   "edit": "Keep image 1 exactly the same: same field, same spacecraft with the open hatch, same robots far behind. Add in the left foreground, large, the woman from image 2 running to the right toward the hatch, determined, carrying in her arms the child from image 3, who clings to her neck. Each person keeps exactly the face, hair and costume of their image."
+  },
+  {
+   "id": "6-39",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "飞船上，菲龙学说话学得飞快，心里最想的，还是一件事：回家，找健比。宝绮思把菲龙当成自己的孩子。只有崔维兹，一看见这个孩子就不自在。他说他害怕，可是怕什么，他说不清楚。",
+    "count": {
+     "humans": 2
+    },
+    "must": [
+     "菲龙：棕色长发的孩子，米白色长袍，坐着，手里没有东西",
+     "崔维兹：黑发男人，米白色高领上衣，腰系很宽的锈红色腰带，在门口皱眉"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "trevize"
+   ],
+   "edit": "Keep image 1 exactly the same: same camera, same background, same people, same poses. Change only the clothes of the man in the doorway: he wears exactly the costume of image 2, no scarf, nothing around the neck; arms folded, frowning, looking at the child."
+  },
+  {
+   "id": "6-40",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "第三组坐标，空气稀薄得没法呼吸。废弃的大厅里，一面石墙，刻着五十个世界的名字，和它们的位置。班德说过，除了索拉利，别处已经没有活着的太空族了。当年那五十个世界，如今，成了一面墙上的名字。",
+    "count": {
+     "humans": 2
+    },
+    "must": [
+     "两个穿太空衣的人",
+     "灯光照着一面刻满痕迹的巨大石墙"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "pelorat:main:head"
+   ],
+   "edit": "Keep image 1 exactly the same: same camera, same background, same people, same poses. Change two things: the man on the right in the space suit has exactly the face and hair of the man from image 2; and the wall is covered with many rows of worn, blurred, half-erased scratches and small pits, no letters, no triangles."
+  },
+  {
+   "id": "6-41",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "裴洛拉特看着这些位置，忽然明白了。太空族是从地球出发，一步一步往外走的。把五十个点放在一起，就是一个球。球心附近，应该就是地球。",
+    "must": [
+     "五十个光点围成一个球",
+     "球的中心有一个亮点"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "reuse": "studio/panel-candidates/foundation/ep6/6-41.pil.png",
+   "note": "程序绘制（draw_ep6.py）"
+  },
+  {
+   "id": "6-42a",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "球心附近，他们先到了阿尔法。那里的人，是最后一批地球人的后代。一个叫广子的姑娘，让崔维兹染上了潜伏的病毒，那里的人就是这样，不让外人活着离开。可是她听过菲龙吹笛子。她受不了那笛声从世上消失，趁着天黑跑来报信，叫他们快走。",
+    "count": {
+     "humans": 2
+    },
+    "must": [
+     "广子：黑色长直发的年轻女人，红花图案长裙，掀开门帘，含着泪",
+     "菲龙：棕色长发的孩子，米白色长袍，拿着笛子"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "有电线杆、烟囱、砖房、街灯或带轮子的老式汽车"
+    ]
+   },
+   "imgs": [
+    "hiroko",
+    "fallom"
+   ],
+   "edit": "Night, inside a small simple round hut. On the left the woman from image 1 pushes aside a woven curtain in the doorway, the dark starry sky behind her, tears in her eyes, one hand raised in urgent warning. On the right the child from image 2 stands holding a slim flute, looking at her. Each person keeps exactly the face, hair and costume of their image. Exactly two people."
+  },
+  {
+   "id": "6-42b",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "四个人连夜摸上飞船，离开了阿尔法。广子说，只要回到太空，病毒不被触发，过些日子，自己就会死掉。崔维兹不放心，宝绮思就答应他，把他身体里的病毒找出来，清除掉。从那以后，这病再也没有发作。他们继续上路，去找地球。",
+    "count": {
+     "humans": 2
+    },
+    "must": [
+     "崔维兹：黑发男人，米白色高领上衣，腰系很宽的锈红色腰带，坐在驾驶座上",
+     "宝绮思：及肩黑发的年轻女人，绿色长衣，手按在他肩上"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp:-a1",
+    "bliss"
+   ],
+   "edit": "Keep image 1 exactly the same: same camera, same background, same man, same pose. Add only one person: the woman from image 2 stands behind his chair, eyes closed in concentration, one hand resting on his shoulder."
+  },
+  {
+   "id": "6-43",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "终于，一颗行星出现在眼前，身边带着一个大得出奇的卫星。整个银河都忘了它在哪里。地球，找到了。",
+    "must": [
+     "太空中两弯细细的月牙，一大一小"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "reuse": "studio/panel-candidates/foundation/ep6/6-43.pil.png",
+   "note": "程序绘制（draw_ep6.py）"
+  },
+  {
+   "id": "6-44",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "可是，它死了。放射性强到连一只细菌都活不下来。还记得第二集吗？那个装置启动的时候，吉斯卡本来可以拦住，却放了手。他想让地球人离开摇篮，飞向整个银河。他们真的飞出去了。代价，就在眼前。",
+    "must": [
+     "一个巨大的黑色圆盘",
+     "边缘一圈橙色的光"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "reuse": "studio/panel-candidates/foundation/ep6/6-44.pil.png",
+   "note": "程序绘制（draw_ep6.py）"
+  },
+  {
+   "id": "6-45",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "崔维兹无路可走。这时候，菲龙想家，想健比，把手放上了感应板，想让飞船掉头。飞船抖了起来。崔维兹冲过来阻止，事后再看屏幕，画面已经变了。不是地球，是那个巨大的卫星：月球。他一下子想通了：谁会去留意一颗卫星？要藏一个秘密，没有比那里更好的地方。",
+    "count": {
+     "humans": 2
+    },
+    "must": [
+     "菲龙：棕色长发的孩子，米白色长袍，手放在台面上",
+     "崔维兹：黑发男人，米白色高领上衣，腰系很宽的锈红色腰带，愣住",
+     "窗里是布满环形山的灰色月球"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "trevize"
+   ],
+   "edit": "Keep image 1 exactly the same: same camera, same background, same people, same poses. Change only the clothes of the standing man: he wears exactly the costume of the man from image 2, with the wide sash around the waist, and has exactly his face and hair; still stunned, mouth open. The child holds both hands flat on the two glowing handprints of the console."
+  },
+  {
+   "id": "6-46",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "飞船靠近月球。宝绮思忽然说，那里面，有一个心灵。不是人类。可是，也不完全是机器人。",
+    "count": {
+     "humans": 2
+    },
+    "must": [
+     "宝绮思：及肩黑发的年轻女人，绿色长衣，侧耳倾听",
+     "崔维兹：黑发男人，米白色高领上衣，腰系很宽的锈红色腰带",
+     "窗外是月球表面"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp"
+   ],
+   "edit": "Keep image 1 exactly the same: same camera, same background, same people, same poses. Remove only the round grey ball in the sky outside the window: there is only the black starry sky above the grey cratered ground."
+  },
+  {
+   "id": "6-47",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "月面上，一道峭壁打开了入口。崔维兹什么都不用做，飞船自己，滑了进去。",
+    "count": {
+     "humans": 0
+    },
+    "must": [
+     "灰色月面上的峭壁，开着一道发光的门",
+     "米白色水滴形飞船"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）",
+     "飞船像海上的船（有平甲板、烟囱、桅杆），或像飞机（有机翼、尾翼）"
+    ]
+   },
+   "imgs": [
+    "farstar"
+   ],
+   "edit": "The surface of the Moon under a black starry sky: a tall sheer grey cliff has opened a huge round gate, warm white light pours out of it. The spacecraft of image 1, exactly that smooth hull, small, glides toward the gate just above the grey dust."
+  },
+  {
+   "id": "6-48",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "里面有光，有空气。一个人站在那里等他们。他身材高大，铜色的头发剪得很短，神情严肃，穿着古书里才有的衣服。看上去精力旺盛，却隐隐约约，带着一点疲倦。",
+    "count": {
+     "humans": 1
+    },
+    "must": [
+     "丹尼尔：红铜色短发的高大男人，米白色长袍，正面站立",
+     "身后是隧道和白色宅邸"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "moonhouse:gate",
+    "daneel:ancient",
+    "daneel:ancient:head"
+   ],
+   "edit": "The tunnel of image 1. In the centre the man from image 2 and image 3 stands upright, facing the viewer, seen from the knees up, arms at his sides, grave and calm, a faint weariness in his eyes. The white mansion is behind him. He keeps exactly the face, hair and costume. Exactly one person."
+  },
+  {
+   "id": "6-49",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "菲龙大叫一声，扑过去搂住他的脖子，又哭又喊：健比！健比！崔维兹连忙道歉，说这孩子认错了人。那个人却说：孩子的感觉，也许比您想的要准。因为，我正是机器人。",
+    "count": {
+     "humans": 2
+    },
+    "must": [
+     "丹尼尔：红铜色短发的高大男人，米白色长袍",
+     "菲龙：棕色长发的孩子，米白色长袍，搂住他的脖子"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "daneel:ancient:head"
+   ],
+   "edit": "Keep image 1 exactly the same: same camera, same background, same people, same poses. Change only the head of the man: exactly the face and the hair of the man from image 2, with his hair colour, calm and kind, looking down at the child, whose both arms are around his neck."
+  },
+  {
+   "id": "6-50",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "我的名字，叫丹尼尔·奥利瓦。",
+    "count": {
+     "humans": 1
+    },
+    "must": [
+     "红铜色短发的男人，脸部近景"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "daneel:ancient:head",
+    "moonhouse:gate"
+   ],
+   "edit": "Dramatic close-up of the man from image 1: his face fills the height of the picture, from the hair to the chin, slightly left of the centre, looking straight at the viewer, perfectly calm, a trace of weariness and kindness, white light from the right, soft shadow on the left half of the face. Behind him, blurred, the white light and the rock of the tunnel of image 2. Same hair colour, natural. Exactly one person."
+  },
+  {
+   "id": "6-51",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "第三集里，有个自称记者的人，叫夫铭，在公园里替谢顿赶走了两个流氓。他有一个秘密，我们说过，留到最后一集。那是他。",
+    "must": [
+     "公园里几个人对峙"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "reuse": "panels/foundation/ep3/3-19.png"
+  },
+  {
+   "id": "6-52",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "同一集里的首相，丹莫刺尔，当着全世界的面，被人问：您是机器人吗？他笑出了声。也是他。",
+    "must": [
+     "首相在讲台后"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "reuse": "panels/foundation/ep3/3-41.png"
+  },
+  {
+   "id": "6-53",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "谢顿的追悼会上，那个失踪多年的前首相，又出现了一次。还是他。",
+    "must": [
+     "追悼会人群中的背影"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "reuse": "panels/foundation/ep3/3-60.png"
+  },
+  {
+   "id": "6-54",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "当年，谢顿问他：万一心理史学失败了，怎么办？他说，我手里还有另一套计划，在另一个世界上，已经走了很久。那个世界，就是盖娅。",
+    "count": {
+     "humans": 2
+    },
+    "must": [
+     "两个男人对坐",
+     "中间上方浮着一颗绿色的星球"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "daneel:hummin",
+    "seldon:young",
+    "gaia"
+   ],
+   "edit": "The man from image 1 sits on the left and the man from image 2 on the right, facing each other across a small table in a dim room, seen from the chest up, talking quietly. In the darkness above and between them floats a large glowing green planet made of the forests, coast and sea of image 3, like a vision. Each person keeps exactly the face, hair and costume of their image. Exactly two people."
+  },
+  {
+   "id": "6-55",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "再往回。第二集的最后，吉斯卡停止了运作。丹尼尔落单了，却要守护整个银河。",
+    "must": [
+     "丹尼尔独自站在银河前"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "reuse": "panels/foundation/ep2/2-54.png"
+  },
+  {
+   "id": "6-56",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "再往回，第一集。一个叫贝莱的地球警探，见到了他这辈子见过，最不像机器人的机器。",
+    "must": [
+     "丹尼尔正面站立"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "reuse": "panels/foundation/ep1/1-55.png"
+  },
+  {
+   "id": "6-57a",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "丹尼尔说，他很早就来到这里，和吉斯卡一起，想保住地球。他们没有成功。崔维兹问，为什么偏偏是地球？他说，有一部分原因，是一个人，一个叫贝莱的地球人。没有他，人类也许根本不会走向银河。两万年了，在客人们听来，贝莱只是个传说，也许根本没有这个人。丹尼尔平静地说：真有这么一个人。",
+    "count": {
+     "humans": 5
+    },
+    "must": [
+     "丹尼尔：红铜色短发的高大男人，米白色长袍，在讲述",
+     "崔维兹：黑发男人，米白色高领上衣，腰系很宽的锈红色腰带",
+     "裴洛拉特：白发、长脸的男人，赭褐色开衫",
+     "宝绮思：及肩黑发的年轻女人，绿色长衣",
+     "菲龙：棕色长发的孩子，米白色长袍"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp:-s3b",
+    "baley"
+   ],
+   "edit": "Keep image 1 exactly the same: same hall, same five people, same faces, same costumes. Add only one thing: on the pale curved wall to the left of the oval window, a large soft faint grey shadow of the head and shoulders of the man from image 2 in profile, only a flat shadow on the wall, no face details."
+  },
+  {
+   "id": "6-57b",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "吉斯卡临终前，悟出了第零法则：机器人，不得伤害人类整体。可是，一个人受没受伤，看得出来；人类整体，是个抽象的概念，机器人要怎么判断？吉斯卡走了，这个难题，留给了丹尼尔。",
+    "count": {
+     "humans": 1
+    },
+    "must": [
+     "丹尼尔独自站在高窗前的侧影"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp"
+   ],
+   "edit": "Keep image 1 exactly the same: same camera, same background, same people, same poses. Remove only the black object on the floor at his feet: there is a long soft plain shadow on the floor instead."
+  },
+  {
+   "id": "6-58",
+   "refs": [],
+   "scene": "Dark space. Two long paths of light start from one bright point at the bottom centre and run side by side, parting, into the distance: the left path is soft living green like leaves and vines; the right path is made of thousands of tiny regular cold blue dots of light in neat rows.",
+   "checks": {
+    "narration": "所以，他走了两条路。一条，是造出盖娅，把人类连成一个具体的生命。另一条，是帮助谢顿，把心理史学做出来。",
+    "count": {
+     "humans": 0
+    },
+    "must": [
+     "两条光路",
+     "一条是绿色的",
+     "另一条由蓝色光点组成"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "6-59",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "可是最后走哪一条，他不能做主。法则不许他替人类冒这个险，他需要一个人来选。他等了很久，才等到崔维兹。",
+    "count": {
+     "humans": 2
+    },
+    "must": [
+     "崔维兹：黑发男人，米白色高领上衣，腰系很宽的锈红色腰带",
+     "丹尼尔：红铜色短发的高大男人，米白色长袍",
+     "两人相对而立"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "moonhouse",
+    "trevize",
+    "daneel:ancient"
+   ],
+   "edit": "In the hall of image 1. The man from image 2 stands on the left and the man from image 3 on the right, facing each other in profile, seen from the knees up, the oval window between them. One is tense, the other calm. Each person keeps exactly the face, hair and costume of their image. Exactly two people."
+  },
+  {
+   "id": "6-60",
+   "refs": [],
+   "scene": "A dark shelf in a dark room with exactly six fist-sized solid balls of dull silvery platinum metal in one row, covered with fine engraved circuit grooves, machine parts, no glass: the first five balls are completely dark, tarnished and dead; only the sixth, at the right end, has a weak, fading amber glow in its grooves.",
+   "checks": {
+    "narration": "等到的时候，已经太迟了。他说：我快要死了。他的正子脑，换过五次。第一个，用了一万年。现在这一个，才六百年，就已经装满了。再换一个，也没有用了。他把散在银河各处的机器人，一个一个叫了回来。它们最后的任务，就是取走各个世界的地球档案。原来，抹掉地球的，就是他。",
+    "count": {
+     "humans": 0
+    },
+    "must": [
+     "一排金属球体",
+     "只有最右边一个发着微弱的光"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）",
+     "像人脑的沟回，或装在玻璃罩里的脑子"
+    ]
+   }
+  },
+  {
+   "id": "6-61",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "可是盖娅星系，还要很久才能建成。他想把自己的脑子，和一个人脑合在一起，再撑一段时间，撑到那一天。崔维兹一口回绝：我绝不放弃我自己。",
+    "count": {
+     "humans": 2
+    },
+    "must": [
+     "丹尼尔：红铜色短发的高大男人，米白色长袍，手放在孩子头上",
+     "菲龙：棕色长发的孩子，米白色长袍"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "moonhouse",
+    "daneel:ancient",
+    "fallom"
+   ],
+   "edit": "In the hall of image 1. The man from image 2 stands with lowered eyes, tired, one hand resting gently on the top of the head of the child from image 3, who stands close at his side, looking up trustingly. Seen from the knees up. Each person keeps exactly the face, hair and costume of their image. Exactly two people."
+  },
+  {
+   "id": "6-62",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "裴洛拉特说：用我的吧。能分到两万年的记忆，他一辈子的梦想，就实现了。丹尼尔摇了摇头：您的脑子，太老了。崔维兹忽然明白，丹尼尔要的，是菲龙。",
+    "count": {
+     "humans": 2
+    },
+    "must": [
+     "裴洛拉特：白发、长脸的男人，赭褐色开衫，上前一步",
+     "丹尼尔：红铜色短发的高大男人，米白色长袍，拒绝"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "moonhouse",
+    "pelorat",
+    "daneel:ancient"
+   ],
+   "edit": "In the hall of image 1. The man from image 2 on the left takes a step forward, one hand on his own chest, eager, offering himself. The man from image 3 on the right gently shakes his head, one palm raised in refusal. Seen from the knees up. Each person keeps exactly the face, hair and costume of their image. Exactly two people."
+  },
+  {
+   "id": "6-63",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "宝绮思流着泪，舍不得。可是送菲龙回索拉利，是死路；别的地方，也没有健比。在菲龙心里，这里就是家，眼前这个人，就是健比。菲龙抱住她，说：谢谢你，带我回家。丹尼尔说，他的工作，很快就会完成，而且一定会成功。",
+    "count": {
+     "humans": 2
+    },
+    "must": [
+     "宝绮思：及肩黑发的年轻女人，绿色长衣，跪着抱住孩子，流泪",
+     "菲龙：棕色长发的孩子，米白色长袍"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "moonhouse",
+    "bliss",
+    "fallom"
+   ],
+   "edit": "In the hall of image 1. In front the woman from image 2 kneels on the floor, her face turned to us, tears running down her cheeks, and holds the child from image 3 in her arms; the child, seen from behind and in profile, hugs her, calm, not crying. Seen large. Each person keeps exactly the face, hair and costume of their image. Exactly two people."
+  },
+  {
+   "id": "6-64",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "临走之前，崔维兹终于说出了那个为什么。谢顿的数学，有两个前提。其实，还有第三个，因为太理所当然，从来没有人提过：银河里，只有人类一种智慧生物。",
+    "count": {
+     "humans": 1
+    },
+    "must": [
+     "崔维兹：黑发男人，米白色高领上衣，腰系很宽的锈红色腰带，神情豁然"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp"
+   ],
+   "edit": "Keep image 1 exactly the same: same camera, same background, same people, same poses. Change only the look on his face: the frown is gone, the forehead is smooth, the eyes are clear and open, looking up into the distance, a very slight smile: calm certainty, he has understood."
+  },
+  {
+   "id": "6-65",
+   "refs": [],
+   "scene": "Black space: in the lower left foreground the glowing edge of one golden spiral galaxy; beyond it, endless darkness filled with hundreds of other distant galaxies of many shapes and colours, cold and strange.",
+   "checks": {
+    "narration": "可是，银河外面呢？还有几十亿个星系。万一有一天，别的什么东西来了，只要挑拨人类自己斗自己，就能把我们一个一个收拾掉。只有连成一体的银河，才挡得住。所以，他选了盖娅。",
+    "count": {
+     "humans": 0
+    },
+    "must": [
+     "前景是一个星系的一部分",
+     "远处无数别的星系"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "6-68",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "崔维兹抬起头，像要看穿头顶的岩层。他说，人类有史以来，从没有外来的智慧生物侵犯过我们。只要再平安几百年，就不用怕了。毕竟，敌人好像还没有混到我们中间来。",
+    "count": {
+     "humans": 1
+    },
+    "must": [
+     "崔维兹：黑发男人，米白色高领上衣，腰系很宽的锈红色腰带，仰头往上看"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "moonhouse",
+    "trevize"
+   ],
+   "edit": "In the hall of image 1. The man from image 2 stands in front, seen from the waist up from slightly below, head tilted back, looking up at the high ceiling as if he could see through the rock to the stars, hopeful, speaking. Exactly one person."
+  },
+  {
+   "id": "6-69",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "说到这里，他心里忽然一紧，可他没有理会，也没有低头。所以他没有看见，那个会转换能量、生来就和我们不一样的孩子，正在望着他。",
+    "must": [
+     "崔维兹：黑发男人，米白色高领上衣，腰系很宽的锈红色腰带，侧面，在前景",
+     "丹尼尔：红铜色短发的高大男人，米白色长袍",
+     "菲龙：棕色长发的孩子，米白色长袍，望着他"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "reuse": "studio/panel-candidates/foundation/ep6/6-69.pil.png",
+   "note": "合成（comp_ep6.py，定型图出的分层）"
+  },
+  {
+   "id": "6-70",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "故事，就停在这一眼。再往后，阿西莫夫没有写。",
+    "must": [
+     "一双深色眼睛的特写"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "reuse": "studio/panel-candidates/foundation/ep6/6-70.pil.png",
+   "note": "合成（comp_ep6.py，定型图出的分层）"
+  },
+  {
+   "id": "6-66",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "这个系列，讲了四样东西。算得清的，是谢顿的数学。算错的那一次，是骡。负责修正的，是第二基地。第四样，是盖娅，和站在盖娅背后的，那个机器人。",
+    "count": {
+     "humans": 0
+    },
+    "must": [
+     "黑色背景上三条横向的光线",
+     "最下面第四道绿色的光"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   },
+   "imgs": [
+    "comp"
+   ],
+   "edit": "Keep the three horizontal lines of light of image 1 exactly the same: the white one, the broken orange one, the blue one with the violet arch. The background is plain black everywhere. Add only a fourth line at the very bottom: a long, wide, calm band of soft green light, broader and brighter than the others, that curves up slightly at both ends as if it carries the other three."
+  },
+  {
+   "id": "6-67",
+   "refs": [],
+   "scene": "A very long glowing horizontal timeline bar stretching across a starry deep-space background, with evenly spaced plain tick marks from the far left to the far right; a single small bright marker sits at the very far right end of the bar. The whole bar is lit in warm gold from one end to the other.",
+   "checks": {
+    "narration": "他当过警探的搭档，当过记者，当过首相。他看着帝国的兴起，也看着帝国的衰亡。他刚有意识的时候，银河里活着的那些人，那些机器人，如今，一个都不在了。",
+    "count": {
+     "humans": 0
+    },
+    "must": [
+     "一条横贯画面的刻度轴（等距的刻度线）",
+     "发光的游标在最右端"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）",
+     "刻度上有数字"
+    ]
+   }
+  },
+  {
+   "id": "6-71",
+   "refs": [],
+   "scene": "",
+   "checks": {
+    "narration": "这个人，已经活了两万年。",
+    "count": {
+     "humans": 1
+    },
+    "must": [
+     "丹尼尔：红铜色短发的高大男人，米白色长袍，近景，正面"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "moonhouse",
+    "daneel:ancient"
+   ],
+   "edit": "In the hall of image 1. The man from image 2 stands in front of the oval window, seen close from the chest up, facing us, looking calmly at the viewer; quiet, gentle, a little tired. The hall behind him is soft and dim. Exactly one person."
+  }
+ ]
+}

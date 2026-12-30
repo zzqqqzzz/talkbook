@@ -1,0 +1,38 @@
+# 图片、视频、音频：不进 git，备份在 NAS（目录结构与本项目相同）
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.safetensors
+out/
+studio/
+lora/
+
+# 受版权保护的原著：全文、大纲、整段引文，永不发布
+*.epub
+research/book-text/
+research/outlines/
+assets/*-cast-quotes.json
+scripts/reviews/*-factcheck-*
+
+# 私有内容：家里的网络和机器、工作记忆、从私有仓库拷来的文件
+docs/HARDWARE.md
+docs/memory/
+vendor/historedia/
+vendor/pve/*.md
+.claude/settings.local.json
+.env*
+
+# 临时文件
+__pycache__/
+*.pyc
+*.log
+.venv/
+.DS_Store
+._*

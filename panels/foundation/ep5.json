@@ -1,0 +1,2189 @@
+{
+ "size": [
+  1344,
+  768
+ ],
+ "panels": [
+  {
+   "id": "5-01",
+   "refs": [],
+   "scene": "A bright subtropical beach. One painfully thin young man with short dark hair, in a loose faded orange tailcoat with purple patches and brown trousers, does a handstand on the sand: both palms flat on the ground, head down, legs straight up in the air. Far behind him, three small holidaymakers in light robes watch.",
+   "checks": {
+    "narration": "卡尔根，银河里有名的度假胜地。海滩上，一个小丑倒立着，用两只手走路。他的鼻子又大又长，四肢细得像是随便拼起来的。",
+    "must": [
+     "海滩",
+     "一个穿橙色外套的瘦男人在倒立，双手撑在沙地上"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "他脸上涂成白色、有红色圆球鼻头或马戏小丑妆"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "mule:magnifico",
+    "mule:magnifico:head"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the person doing the handstand as the man from image 2 and image 3: exactly his hair and his long patched coat, which hangs down around his shoulders. He is still upside down, both palms on the sand, legs straight up."
+  },
+  {
+   "id": "5-02",
+   "refs": [
+    "mule:magnifico",
+    "bayta"
+   ],
+   "scene": "A bright beach. The painfully thin young man stands with drooping shoulders before the young woman, eyebrows raised in the middle, eyes wet, mouth turned down, a picture of sorrow; she looks at him kindly with a soft smile. Exactly two people.",
+   "checks": {
+    "narration": "他站起来，对着一个年轻女人笑。可是他越笑，那张脸就越显得愁苦。旁人只当看个热闹，这个女人，却好好地跟他说话。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "瘦骨伶仃的年轻男人，大鼻子，橙色外套上有紫色补丁",
+     "贝泰：年轻女人，深色齐下巴的直发，铁锈色夹克"
+    ],
+    "should": [
+     "男人神情愁苦",
+     "女人神情温和"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "穿橙色外套的瘦男人看上去威严、凶狠或像个统治者",
+     "鼻子尖细得像木棍、匹诺曹那样夸张（正常的大鼻子可以）",
+     "他脸上涂成白色、有红色圆球鼻头或马戏小丑妆"
+    ]
+   },
+   "imgs": [
+    "mule:magnifico",
+    "bayta",
+    "beach"
+   ],
+   "edit": "On the beach of image 3, seen from the waist up: on the left the man from image 1 stands with drooping shoulders, sorrowful, facing the woman from image 2 on the right, who looks at him kindly with a soft smile. Both keep exactly the face, hair and costume of their image. Exactly two people."
+  },
+  {
+   "id": "5-03",
+   "refs": [
+    "bayta"
+   ],
+   "scene": "Close-up portrait on a beach in warm low sunlight: the young woman alone, head tilted slightly, smiling gently and openly, sea behind her. Exactly one person.",
+   "checks": {
+    "narration": "她不嫌弃他，也不觉得他滑稽。她就是喜欢他。这点小小的善意，后来改变了银河的历史。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "贝泰：年轻女人，深色齐下巴的直发，铁锈色夹克，温和地微笑"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "beach",
+    "bayta",
+    "bayta:main:head"
+   ],
+   "edit": "Close-up portrait of the woman from image 2 and image 3 on the beach of image 1, sea behind her, head tilted slightly, smiling gently and openly, warm low sunlight. Exactly one person."
+  },
+  {
+   "id": "5-04",
+   "refs": [],
+   "scene": "A very long glowing horizontal timeline bar stretching across a starry deep-space background, with evenly spaced plain tick marks receding toward the right; a single small bright marker sits at the very far right end of the bar.",
+   "checks": {
+    "narration": "上一集的最后，谢顿的影像第一次讲错了。错在哪里？要从这个小丑讲起。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "一条横贯画面的刻度轴（等距的刻度线）",
+     "发光的游标在最右端"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "刻度上有数字",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "5-05",
+   "refs": [],
+   "scene": "A far-future city on another planet at dusk, seen in one tall view split by wealth. Above: soaring smooth slender towers and great teal domes of glass and pale metal, joined by curving sky bridges, glowing with golden light, small streamlined flying vehicles gliding between them. Below, in the deep shadow under the towers: a cramped poor district of worn, stained metal housing modules stacked on top of each other, patched panels, few dim lights, tiny people in the narrow passages.",
+   "checks": {
+    "narration": "这时的基地，快三百岁了，统治着银河的四分之一，也从里面烂了。市长的位子，父亲传给儿子；财富落进少数人的口袋。独立行商躲到边远的世界，暗中计划着一场内战。",
+    "must": [
+     "上方是一座富丽的未来城市，高塔和圆顶亮着金色的灯",
+     "下方是昏暗破旧的贫民区"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）",
+     "有电线杆、烟囱、木板房或带轮子的老式汽车"
+    ]
+   },
+   "imgs": [
+    "comp:d"
+   ],
+   "edit": "Keep image 1 exactly the same in every detail. Remove only the small thin pipes and stubs standing on top of the rust-red buildings: every roof is flat and empty."
+  },
+  {
+   "id": "5-06a",
+   "refs": [
+    "bayta",
+    "toran"
+   ],
+   "scene": "Inside the small cockpit of a private spacecraft, a young couple sit side by side, leaning together and looking out through a large round window at a bright blue and gold planet ahead. Exactly two people.",
+   "checks": {
+    "narration": "那个女人叫贝泰，二十四岁，基地人。丈夫杜伦，是行商的儿子。两人新婚，家里长辈托他们去卡尔根度蜜月，顺便打听一个人。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "贝泰：年轻女人，深色齐下巴的直发，铁锈色夹克",
+     "杜伦：年轻男人，棕色鬈发，棕色皮夹克",
+     "舷窗外一颗明亮的行星"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "bayta",
+    "toran"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the woman on the left as the woman from image 2 and the man on the right as the man from image 3, with exactly those faces, hair and costumes. They look out happily, a bright blue and gold planet behind the round window. Exactly two people."
+  },
+  {
+   "id": "5-06b",
+   "refs": [],
+   "scene": "Deep space above a bright blue and gold planet. Behind the planet looms one gigantic featureless black silhouette of the head and shoulders of a person, only an outline against the stars, no face, no details, mysterious and threatening.",
+   "checks": {
+    "narration": "这个人不费一枪一弹，刚刚拿下了卡尔根。几乎没人见过他的真面目，只知道大家叫他：骡。长辈们盘算着，要是能挑动这个人去打基地，逼出一次新的危机，基地的独裁者就只好向行商让步。",
+    "count": {
+     "robots": 0
+    },
+    "must": [
+     "一颗明亮的行星",
+     "行星后面一个巨大的黑色人形剪影，看不见面目"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   }
+  },
+  {
+   "id": "5-07",
+   "refs": [
+    "toran",
+    "mule:magnifico"
+   ],
+   "scene": "A beach. In front stands the young man in the brown leather jacket, holding a small pistol pointed at the sand, jaw set; close behind his shoulder the painfully thin man in the orange patched coat hides, terrified, peeking out. Exactly two people.",
+   "checks": {
+    "narration": "海滩上，警卫来抓小丑，说他是骡的弄臣，从宫里逃出来的。杜伦也不知哪来的胆子，一把夺下警卫的枪，把小丑护在身后。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "杜伦：年轻男人，棕色鬈发，棕色皮夹克，手里拿着一把小枪",
+     "瘦骨伶仃的年轻男人，大鼻子，橙色外套上有紫色补丁，躲在他身后，神情害怕"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "穿橙色外套的瘦男人看上去威严、凶狠或像个统治者",
+     "画面里有血或尸体",
+     "鼻子尖细得像木棍、匹诺曹那样夸张（正常的大鼻子可以）",
+     "他脸上涂成白色、有红色圆球鼻头或马戏小丑妆"
+    ]
+   },
+   "imgs": [
+    "comp:c",
+    "toran"
+   ],
+   "edit": "Keep image 1 exactly the same. Change only the coat of the man in front holding the pistol: he wears the jacket of the man from image 2. The man behind him stays exactly as he is. Exactly two people."
+  },
+  {
+   "id": "5-08",
+   "refs": [
+    "toran"
+   ],
+   "scene": "A beach with a crowd pulling back. A big dark-skinned, black-haired lieutenant in a purple uniform stands face to face with the young man in the brown leather jacket, who holds his chin up bravely; two soldiers in purple uniforms wait behind the officer.",
+   "checks": {
+    "narration": "军官带着士兵赶到。杜伦说：我是基地的公民，这个人是我的朋友，叫你的主子自己来要人！奇怪的是，军官竟然放他们走了。事后杜伦自己都想不通，他怎么会那么勇敢。",
+    "must": [
+     "一个深色皮肤、穿紫色军装的军官",
+     "杜伦：年轻男人，棕色鬈发，棕色皮夹克，和军官面对面"
+    ],
+    "should": [
+     "后面有两名士兵"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "toran",
+    "beach"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the young man on the left as the person from image 2, with exactly that face, nose, hair and costume. He faces the officer bravely, chin up, arms at his sides. The setting is the beach of image 3; the officer and two soldiers stay as they are."
+  },
+  {
+   "id": "5-09",
+   "refs": [],
+   "scene": "A nightmarish imagined vision in swirling red smoke: a gigantic muscular bearded tyrant with long wild ginger hair, wearing pitch-black opaque round sunglasses, in black armour, towers over tiny cowering people seen from behind, one huge fist raised.",
+   "checks": {
+    "narration": "小丑有个很气派的名字：马巨擘。问起骡的长相，他吓得直发抖：那人高大凶残，一头红发，永远戴着不透明的眼镜，能用眼睛杀人。",
+    "must": [
+     "一个巨大强壮、红头发的男人",
+     "他戴着黑色圆墨镜"
+    ],
+    "should": [
+     "脚下是很小的人"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面里有血或尸体"
+    ]
+   }
+  },
+  {
+   "id": "5-10",
+   "refs": [
+    "pritcher"
+   ],
+   "scene": "The open hatch of a small starship cabin at night: a tall, long-limbed, stern man in a plain dark civilian coat stands in the doorway, lit from behind, hands visible and empty. Exactly one person.",
+   "checks": {
+    "narration": "当晚，一个陌生人闯上他们的船：普利吉，基地情报局的上尉。他也在追查骡，还查到了骡的出生地。骡是一个突变种，只用两年，就从无名小卒变成了卡尔根的主人。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "一个高大冷峻的男人站在舱门口",
+     "深色短发，深色便装大衣"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "desc": {
+    "pritcher": "a tall, long-limbed, hard-faced man of forty-three with a stern unsmiling angular face, close-cropped dark hair greying at the temples, wearing a plain dark civilian coat"
+   },
+   "imgs": [
+    "comp",
+    "pritcher:civilian"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the man in the hatch as the person from image 2, with exactly that face, nose, hair and costume.  Exactly one person."
+  },
+  {
+   "id": "5-11",
+   "refs": [
+    "pritcher",
+    "bayta"
+   ],
+   "scene": "A cramped starship cabin with a dining table. The tall stern man in a plain dark civilian coat leans over the table, speaking urgently in a low voice; the young woman in the rust jacket listens, alarmed. Empty dark wall at the upper left. Exactly two people.",
+   "checks": {
+    "narration": "普利吉问：这样一个凭空冒出来的人，谢顿的计划里，算进去了吗？他要把小丑带回去当证据，叫醒基地。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "一个高大冷峻、穿深色大衣的男人俯身说话",
+     "贝泰：年轻女人，深色齐下巴的直发，铁锈色夹克，神情警觉"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "desc": {
+    "pritcher": "a tall, long-limbed, hard-faced man of forty-three with a stern unsmiling angular face, close-cropped dark hair greying at the temples, wearing a plain dark civilian coat"
+   },
+   "imgs": [
+    "comp",
+    "bayta",
+    "pritcher:civilian"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the woman as the woman from image 2 and the man as the man from image 3, with exactly those faces, hair and costumes. He leans over the table speaking urgently, she listens, alarmed. Exactly two people."
+  },
+  {
+   "id": "5-12",
+   "refs": [
+    "mis:main"
+   ],
+   "scene": "A cluttered bachelor's study heaped with book-reels and papers covered in blurry marks. The short stout old scientist waves a cigar triumphantly, excited by a discovery. Exactly one person.",
+   "checks": {
+    "narration": "他们带着小丑，回到基地。基地最好的心理学家，艾布林·米斯，刚刚推算出一个日子：再过四个月，谢顿的影像就会再次出现。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "米斯：矮胖、几乎秃顶的老人，灰色旧实验袍，兴奋地比划",
+     "凌乱的书房"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp:c",
+    "mis"
+   ],
+   "edit": "Keep image 1 exactly the same: same laughing man, same cigar in his raised hand. Remove the smoking bottle on the left; the desk with papers continues there. The wall is plain dull teal. Exactly one person."
+  },
+  {
+   "id": "5-13",
+   "refs": [
+    "mule:magnifico"
+   ],
+   "scene": "A dark concert hall seen from the stage side. The painfully thin young man in the orange patched coat plays a small boxy instrument covered in keys, held in both hands; above him the dark air blooms with ribbons of coloured light, floating crystal palaces and many tiny glowing dancing figures. Rows of dark silhouettes in the seats below.",
+   "checks": {
+    "narration": "米斯想从小丑嘴里问出骡的底细，借来一把声光琴，哄他开心。这种乐器，能让人直接在脑子里看见光影。小丑弹得出神入化，从此在基地一场接一场地演奏。",
+    "must": [
+     "瘦骨伶仃的年轻男人，大鼻子，橙色外套上有紫色补丁，双手拿着一个有很多按键的乐器演奏",
+     "空中满是彩色的光影"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "穿橙色外套的瘦男人看上去威严、凶狠或像个统治者",
+     "鼻子尖细得像木棍、匹诺曹那样夸张（正常的大鼻子可以）",
+     "他脸上涂成白色、有红色圆球鼻头或马戏小丑妆"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "mule:magnifico",
+    "visisonor"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the man on the stage as the person from image 2, with exactly that face, nose, hair and costume. He plays the small instrument from image 3, holding it in both hands. Ribbons of coloured light, floating crystal shapes and tiny glowing dancers fill the dark air. The seats are full: rows of dark silhouettes of listeners."
+  },
+  {
+   "id": "5-14",
+   "refs": [],
+   "scene": "Black starry space. A fleet of seven matte-black starships in formation fills the top half of the picture, red light glowing from their portholes; below them, one pale cream and teal starship drifts dark and motionless, tilted, surrounded. Every starship is a long smooth metal spindle, tapered at both ends, with panel lines and a row of many tiny portholes along its side. Pitch-black background with small white stars.",
+   "checks": {
+    "narration": "前线，怪事不断。骡的武器能让核能失灵。一场要紧的会战里，基地有二十艘星舰，一炮都没挨，指挥官就下令投降了。市长却不慌：基地每一次都是先吃亏，后取胜。谢顿早就算好了，我们不可能输。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "太空里许多艘黑色星舰",
+     "一艘浅色星舰停在它们面前"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）",
+     "飞船像海上的船（有平甲板、烟囱、桅杆、水线），或像飞机（有机翼、尾翼）"
+    ]
+   }
+  },
+  {
+   "id": "5-15",
+   "refs": [
+    "seldon:old"
+   ],
+   "scene": "A bare stone vault chamber: rows of chairs filled with finely dressed people seen from behind face a large empty glass cubicle that fills half of the room, lit by a soft dim amber light; inside the glass cubicle an old white-haired man in a wheelchair speaks, a book on his knees.",
+   "checks": {
+    "narration": "那一天到了。穹窿里，该来的人都来了：市长、行商代表、米斯，还有贝泰夫妇和小丑。正午，谢顿坐着轮椅出现，照常开口。",
+    "must": [
+     "石室里坐着很多人（背影）",
+     "坐在轮椅上的白发老人，在玻璃室里"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "vault:seldon"
+   ],
+   "edit": "Keep image 1 exactly the same: same camera, same stone room, same glass room, same dark grey chairs. Keep the old man inside the glass room. Only add people: finely dressed men and women sit in the chairs, seen from behind."
+  },
+  {
+   "id": "5-16",
+   "refs": [],
+   "scene": "Rows of finely dressed officials and traders sitting in a dim stone vault, seen from the front, looking at one another in confusion, frowning, whispering.",
+   "checks": {
+    "narration": "他说，你们正面对一场内战。行商会战败，但是，太过自信的政府会因此清醒过来，基地会更强大。全场的人，你看我，我看你。没有内战。骡一来，两边早就讲和，一起打骡去了。",
+    "must": [
+     "一排排坐着的人",
+     "神情困惑，互相看着或交头接耳"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面里有对话气泡"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "vault"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Same people, confused, frowning, whispering to each other. Replace the walls behind them with the rough red-brown sandstone blocks and round arches of image 2, in its warm amber light; they sit on the dark grey chairs of image 2."
+  },
+  {
+   "id": "5-17",
+   "refs": [
+    "mis:main"
+   ],
+   "scene": "In a dim stone vault full of seated people, the short stout old scientist has jumped to his feet, mouth wide open, shouting angrily and pointing toward a glowing glass cubicle at the side.",
+   "checks": {
+    "narration": "米斯涨红了脸大喊：谢顿搞错了！心理史学算的是亿万人，算不出一个人。谢顿没有算到骡。",
+    "must": [
+     "米斯：矮胖、几乎秃顶的老人，灰色旧实验袍，站着大喊"
+    ],
+    "should": [
+     "周围坐着的人吃惊地看他"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面里有对话气泡",
+     "他有红色圆球一样的鼻头"
+    ]
+   },
+   "imgs": [
+    "vault:seldon",
+    "mis"
+   ],
+   "edit": "Keep image 1 exactly the same: same camera, same stone room, same glass room, same dark grey chairs. Keep the old man in the wheelchair inside the glass room. Add only one more person: in the right foreground, large, seen from the knees up, the man from image 2 has jumped up from his chair, mouth wide open, shouting and pointing left at the glass room."
+  },
+  {
+   "id": "5-18",
+   "refs": [
+    "mis:main"
+   ],
+   "scene": "A stone vault plunged into near darkness, only a faint grey light from a doorway. The short stout old scientist holds his wristwatch close to his eyes, horrified; around him dim figures check their own wrists.",
+   "checks": {
+    "narration": "玻璃室忽然空了，灯灭了，空袭警报响了起来。米斯把手表贴到眼前：停了。旁边的人赶紧看自己的表，也都停了。骡已经打到了头顶上。",
+    "must": [
+     "米斯：矮胖、几乎秃顶的老人，灰色旧实验袍，把手表凑到眼前",
+     "四周很暗"
+    ],
+    "should": [
+     "旁边的人也在看手腕"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "vault",
+    "mis"
+   ],
+   "edit": "The same room as image 1 with the same empty glass room in the background, but all lamps are out: near darkness, deep blue-black shadows. In the foreground, large, seen from the waist up in a faint light, the man from image 2 holds up his left wrist and stares at the wristwatch on it, horrified. Exactly one person."
+  },
+  {
+   "id": "5-19",
+   "refs": [],
+   "scene": "A dim stone vault. A very small thin middle-aged man in a teal formal suit with a cream sash lies unconscious on the stone floor, eyes closed; two officials in plain black suits kneel beside him and lift his shoulders; people behind them stand frozen in fear.",
+   "checks": {
+    "narration": "恐惧笼罩了全场。贝泰心里涌上一阵说不出的绝望，难受得几乎喘不过气。市长当场昏倒，被人扶起来，眼睛还没睁开，先吐出两个字：投降。",
+    "must": [
+     "一个穿青绿色礼服、斜挎奶油色绶带的男人昏倒在地",
+     "两个穿黑西装的人扶着他"
+    ],
+    "should": [
+     "后面的人神情恐惧"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面里有血或尸体",
+     "有两个穿青绿色礼服的人"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "vault",
+    "indbur"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the man lying on the floor as the man from image 3, unconscious, eyes closed, still lying down. The two men in black stay kneeling beside him. Replace the walls and floor with the sandstone walls, arches and floor of image 2, in dim light."
+  },
+  {
+   "id": "5-20",
+   "refs": [
+    "toran"
+   ],
+   "scene": "A city street at dusk, the sky filled with huge matte-black disc-shaped starships descending. In the foreground the young man in the brown leather jacket runs toward the viewer, carrying in his arms an unconscious painfully thin man in a loose faded orange coat with purple patches, whose head and arms hang limp.",
+   "checks": {
+    "narration": "小丑吓得瘫成一团，杜伦把他扛在肩上，一行人逃了出去。第二天，骡的舰队降落在端点星。将近三百年的基地，一天，就没了。",
+    "must": [
+     "杜伦：年轻男人，棕色鬈发，棕色皮夹克，抱着或扛着一个昏迷的人奔跑",
+     "被抱着的人穿橙色外套",
+     "天上有许多黑色星舰"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "飞船像海上的船（有平甲板、烟囱、桅杆、水线），或像飞机（有机翼、尾翼）",
+     "他脸上涂成白色、有红色圆球鼻头或马戏小丑妆"
+    ]
+   },
+   "imgs": [
+    "comp:f"
+   ],
+   "edit": "Keep image 1 exactly the same: same two men, same city, same street. Add only more black starships in the sky: a whole fleet of seven matte-black disc-shaped ships exactly like the one already there, at different heights and sizes, two of them large and near. Exactly two people."
+  },
+  {
+   "id": "5-21",
+   "refs": [],
+   "scene": "A bleak underground factory canteen: long rows of tables, tired workers in grey overalls slump over untouched food, heads in their hands, a woman weeping.",
+   "checks": {
+    "narration": "他们逃到杜伦的老家，行商的世界，赫汶。几个月后，同样的绝望又来了。工厂里人心涣散，谁都觉得没有希望。赫汶几乎没有抵抗，就投降了。别的行商世界还在死战。而贝泰他们，又一次刚好提前离开。",
+    "must": [
+     "地下食堂，一排排长桌",
+     "工人们垂头丧气"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "5-22",
+   "refs": [],
+   "scene": "The whole spiral galaxy seen against black space, with exactly two marked points: a bright steady teal star at one end of a spiral arm, and far across from it a dim, veiled violet glow half hidden in mist. Empty dark space at the upper left.",
+   "checks": {
+    "narration": "他们有一个任务。三百年前，谢顿在银河的两端，建了两个基地。一个是端点星；另一个，只留下一个名字，基地里没人知道它在哪里。要打败骡，只能指望它。线索，也许就在川陀的帝国图书馆。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "一整个旋涡星系",
+     "一个明亮的光点和一个朦胧的光点"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "5-23",
+   "refs": [
+    "pritcher"
+   ],
+   "scene": "A small bright room in a palace at night. The tall stern man in plain dark clothes stands stiffly near the door, tense; facing him, a composed official in a plain black uniform lightly taps a hanging glass fishbowl with bright goldfish. Exactly two people.",
+   "checks": {
+    "narration": "普利吉留在端点星，舌头底下含着一颗微型核弹，去刺杀骡。炸弹没有响。等在房间里的，是骡派来的总督，也就是卡尔根原来的主人。他说：骡最会化敌为友，我自己就抵抗不了。等他回来，你也一样。普利吉说：他办不到。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "一个高大冷峻、穿深色便衣的男人",
+     "一个穿黑色制服、镇定的男人",
+     "一个吊着的金鱼缸"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "desc": {
+    "pritcher": "a tall, long-limbed, hard-faced man of forty-three with a stern unsmiling angular face, close-cropped dark hair greying at the temples, wearing plain dark workman's clothes"
+   },
+   "imgs": [
+    "comp",
+    "pritcher:civilian"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the tall man on the left as the person from image 2, with exactly that face, nose, hair and costume. The official on the right taps the hanging fishbowl with goldfish. Exactly two people."
+  },
+  {
+   "id": "5-24",
+   "refs": [
+    "prince",
+    "bayta"
+   ],
+   "scene": "A dim decayed palace hall with a marble table. The pot-bellied prince with the feathered cap leans on the table with a smug smile, looking at the young woman in the rust jacket, who stands stiffly against the wall at some distance, glaring back with contempt. Exactly two people.",
+   "checks": {
+    "narration": "贝泰一行路过新川陀。曾经统治银河的帝国，只剩下二十个种地的世界，和一个糊涂的老皇帝。皇储看上了贝泰，把他们全都扣下，命令小丑弹琴助兴。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "皇储：大肚子的中年男人，戴插着长羽毛的帽子，得意地笑",
+     "贝泰：年轻女人，深色齐下巴的直发，铁锈色夹克，站在墙边，怒视着他"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "男人碰到了女人的身体"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "prince",
+    "bayta"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the man at the table as the man from image 2, smirking, and the woman as the woman from image 3, standing against the wall, glaring at him with contempt. Exactly two people."
+  },
+  {
+   "id": "5-25",
+   "refs": [
+    "mule:magnifico"
+   ],
+   "scene": "A pitch-dark hall. The painfully thin young man in the orange patched coat plays a small boxy instrument covered in keys, held in both hands, his face lit from below; out of the darkness behind him rises a huge writhing serpent made of light, with metallic scales and a gaping mouth. Exactly one person.",
+   "checks": {
+    "narration": "灯暗了，琴声响起。贝泰只瞥见一点边缘，就出了一身冷汗。一曲弹完，皇储已经死了。后来小丑嘴里塞着馅饼，含含糊糊地说：我把他杀了，因为他看您的眼神。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "瘦骨伶仃的年轻男人，大鼻子，橙色外套上有紫色补丁，在黑暗里弹奏乐器",
+     "他身后浮起一个发光的怪物"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面里有血或尸体",
+     "鼻子尖细得像木棍、匹诺曹那样夸张（正常的大鼻子可以）",
+     "他脸上涂成白色、有红色圆球鼻头或马戏小丑妆"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "mule:magnifico",
+    "visisonor"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the man as the person from image 2, with exactly that face, nose, hair and costume. He plays the small instrument from image 3 held in both hands, his face lit from below. The huge serpent made of light rears up behind him in the dark. Exactly one person."
+  },
+  {
+   "id": "5-26",
+   "refs": [],
+   "scene": "The ruins of a planet-wide metal city: broken steel towers and torn metal plating under a pale sky; in gaps where the metal has been peeled away, farmers plough brown soil among green wheat and grazing sheep; in the distance a cluster of intact, graceful old university buildings.",
+   "checks": {
+    "narration": "川陀，到了。四十年前的一场大劫，把这座四百亿人的都城变成了废墟。活下来的人掀开金属地面，在底下种麦子、放羊。帝国图书馆躲过了那场劫难，还完好地藏在大学校园里。",
+    "must": [
+     "金属城市的废墟",
+     "废墟之间的麦田或羊群"
+    ],
+    "should": [
+     "几个农民",
+     "远处有完好的建筑"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "5-27",
+   "refs": [
+    "pritcher:mule",
+    "bayta"
+   ],
+   "scene": "A plain room in an old library building. The tall stern officer in a black uniform sits upright with a teacup in his hand, speaking calmly; the young woman in the rust jacket sits opposite, pale and shocked. Exactly two people.",
+   "checks": {
+    "narration": "普利吉也来了，但他已经是骡的上校。他平静地解释：骡能调整人的感情。最顽固的敌人，会变成最忠心的部下；一整个世界，会在要紧关头忽然绝望。你们在穹窿里的感觉，就是他。他劝老朋友别再白费力气，然后敬了个礼，走了。这不是力量，这是把忠诚变成武器。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "普利吉：高大冷峻的军人，深色短发，黑色军装，拿着茶杯",
+     "贝泰：年轻女人，深色齐下巴的直发，铁锈色夹克，脸色苍白"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "pritcher:mule",
+    "bayta"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the man as the man from image 2, holding a teacup, calm, and the woman as the woman from image 3, pale and shocked. Exactly two people."
+  },
+  {
+   "id": "5-28",
+   "refs": [
+    "mis:gaunt"
+   ],
+   "scene": "A deep dark library hall with endless shelves of book-reels. In the foreground, in a pool of light, the emaciated old scientist hunches over a glowing projector on a desk; far behind him in the shadows a small seated figure of a thin young man in an orange coat sits on the floor against the shelves, facing the viewer, watching. Exactly two people.",
+   "checks": {
+    "narration": "图书馆深处，米斯没日没夜地查资料。这个胖胖的老头，一天天瘦成了皮包骨，像被什么东西推着往前走。小丑每天给他送饭，常常一坐就是几个小时，静静地看他工作。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "米斯：干瘦、几乎秃顶的老人，灰色旧实验袍，伏在发光的机器前",
+     "后面阴影里坐着一个穿橙色外套的瘦男人"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "穿橙色外套的瘦男人看上去威严、凶狠或像个统治者",
+     "他脸上涂成白色、有红色圆球鼻头或马戏小丑妆",
+     "鼻子尖细得像木棍、匹诺曹那样夸张（正常的大鼻子可以）"
+    ]
+   },
+   "imgs": [
+    "library",
+    "mis:gaunt",
+    "mule:magnifico"
+   ],
+   "edit": "In the library of image 1. In the right foreground the man from image 2 bends over the glowing film projector on the desk, working feverishly. Far back on the left, small, in the blue shadows, the man from image 3 sits on the floor against the shelves with his knees drawn up, watching him. Exactly two people."
+  },
+  {
+   "id": "5-29",
+   "refs": [
+    "mis:gaunt",
+    "bayta"
+   ],
+   "scene": "A dark library lit by one lamp. The emaciated old scientist grips the edge of the desk, eyes blazing with excitement, explaining; the young woman in the rust jacket leans in, listening closely. Exactly two people.",
+   "checks": {
+    "narration": "米斯查出来了：第一基地，是研究物质的人；第二基地，是研究心灵的人。谢顿知道，自己的数学只能算概率，总会有意外，所以他留了这一手。骡用心灵打仗，只有第二基地挡得住。至于它在哪里，他就快算出来了。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "米斯：干瘦、几乎秃顶的老人，灰色旧实验袍，眼睛发亮地讲着",
+     "贝泰：年轻女人，深色齐下巴的直发，铁锈色夹克，专注地听"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp:c",
+    "bayta"
+   ],
+   "edit": "Keep image 1 exactly the same: same library, same old man. Remove the boot and the smoke on the desk; the desk top is empty there. The woman's expression has changed: she listens closely, serious, mouth closed. Exactly two people."
+  },
+  {
+   "id": "5-30",
+   "refs": [
+    "bayta"
+   ],
+   "scene": "A quiet empty corridor of an old library. The young woman in the rust jacket sits alone on a bench, lost in thought, a small ray pistol resting on her lap under her hand, pointed at the floor. Exactly one person.",
+   "checks": {
+    "narration": "从这时候起，贝泰随身带着一把枪。她只说：以防万一。丈夫追问，她就大笑着岔开。她变得孤僻，常常一个人发呆。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "贝泰：年轻女人，深色齐下巴的直发，铁锈色夹克，独自坐着，神情沉重",
+     "她手边有一把枪"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "bayta"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the woman as the person from image 2, with exactly that face, nose, hair and costume. She sits alone, lost in thought, a small pistol lying in her lap under her hand. Exactly one person."
+  },
+  {
+   "id": "5-31",
+   "refs": [
+    "mis:gaunt",
+    "toran"
+   ],
+   "scene": "A simple camp bed in a dark library. The emaciated old scientist lies in the bed under a blanket, his head raised from the pillow, mouth open to speak, eyes huge and bright; the young man in the brown leather jacket kneels beside the bed, desperate to hear. Exactly two people.",
+   "checks": {
+    "narration": "最后一天，米斯快不行了。他撑起身子，说第二基地能赢，你们必须去报信。杜伦大喊：它到底在哪里？米斯说：我现在就告诉你们。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "米斯：干瘦、几乎秃顶的老人，灰色旧实验袍，躺在床上，睁大眼睛",
+     "杜伦：年轻男人，棕色鬈发，棕色皮夹克，靠在床边"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面里有血或尸体"
+    ]
+   },
+   "imgs": [
+    "comp:c"
+   ],
+   "edit": "Keep image 1 exactly the same: same two men, same bed, same library. Remove the film projector and the small tray under it in front of the young man; his jacket and the blanket continue there. Exactly two people."
+  },
+  {
+   "id": "5-32",
+   "refs": [
+    "bayta"
+   ],
+   "scene": "Dramatic close-up of the young woman's face, deathly pale, tears in her eyes, half of her face bleached by a harsh white glare from one side, the other half in deep shadow; plain black background. Exactly one person.",
+   "checks": {
+    "narration": "贝泰举起枪，打死了米斯。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "贝泰：年轻女人，深色齐下巴的直发，铁锈色夹克，脸色苍白",
+     "强烈的白光照亮她半边脸"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面里有血或尸体",
+     "有光束或激光打在她头上"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "bayta:main:head"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the woman as the person from image 2, with exactly that face, nose, hair and costume. Close-up, deathly pale, tears in her eyes, half her face in harsh white light, half in deep shadow, plain black background. Exactly one person."
+  },
+  {
+   "id": "5-33a",
+   "refs": [
+    "bayta",
+    "toran"
+   ],
+   "scene": "Outdoors on an overcast day among old stone buildings. The young woman in the rust jacket stands with a tear on her cheek, speaking; the young man in the brown leather jacket stares at her in horror, mouth open. Exactly two people.",
+   "checks": {
+    "narration": "她哭了，她长大以后从来没有哭过。她对丈夫说：为什么我们走到哪里，哪里就沦陷？我们只是两个小人物，怎么会一次又一次卷进这种大事？除非，祸根就在我们身边。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "贝泰：年轻女人，深色齐下巴的直发，铁锈色夹克，流着泪",
+     "杜伦：年轻男人，棕色鬈发，棕色皮夹克，神情惊恐"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp:d"
+   ],
+   "edit": "Keep the two people of image 1 exactly the same: same faces, hair, tears, clothes, poses. Change only the buildings behind them: instead of the old cottages there are low futuristic university buildings of smooth pale grey metal with rounded corners, flat roofs and tall narrow glass windows, old and weathered, with some green ivy; far behind them broken steel towers in the haze. Exactly two people."
+  },
+  {
+   "id": "5-33b",
+   "refs": [
+    "bayta",
+    "mule:magnifico"
+   ],
+   "scene": "Close-up of the woman, worried; far behind her the clown crouches against a wall.",
+   "checks": {
+    "narration": "穹窿里的绝望，和小丑杀死皇储的琴声，是同一种感觉。我早就想到了，却不敢说，连想都不敢多想，因为他看得见人的感情。我只能杀米斯。再晚两秒，米斯就会把秘密，告诉骡。杜伦惊叫一声，转过头去，看着小丑。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "贝泰：年轻女人，深色齐下巴的直发，铁锈色夹克，近景，神情沉重",
+     "远处墙边蹲着一个穿橙色外套的瘦男人"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "穿橙色外套的瘦男人看上去威严、凶狠或像个统治者",
+     "鼻子尖细得像木棍、匹诺曹那样夸张（正常的大鼻子可以）",
+     "他脸上涂成白色、有红色圆球鼻头或马戏小丑妆"
+    ]
+   },
+   "imgs": [
+    "comp:d"
+   ],
+   "edit": "Keep the two people of image 1 exactly the same: same faces, hair, clothes, poses and positions, the woman in front, the man in the orange coat sitting far behind. Change only the buildings behind them: instead of the old cottages and the stone wall there are low futuristic university buildings of smooth pale grey metal with rounded walls, flat roofs and tall narrow glass windows, old and weathered, with some green ivy; far behind them broken steel towers in the haze. Exactly two people."
+  },
+  {
+   "id": "5-34",
+   "refs": [],
+   "scene": "Low-angle waist-up portrait against a stormy sky: a scrawny, frail, bony man of thirty with narrow sloping shoulders, a long thin neck, sunken cheeks, a very large hooked nose seen in three-quarter view and short dark hair, in a faded orange tailcoat with purple patches, far too loose for him; brows lowered, narrowed piercing dark eyes fixed on the viewer, lips pressed together, cold and commanding like a king. Exactly one person.",
+   "checks": {
+    "narration": "小丑站了起来。古怪的口音没有了，恐惧也没有了。他说：我就是骡。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "一个瘦男人，橙色外套上有紫色补丁",
+     "他神情镇定锐利、有威严"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "他在笑或显得害怕",
+     "他脸上涂成白色、有红色圆球鼻头或马戏小丑妆",
+     "鼻子尖细得像木棍、匹诺曹那样夸张（正常的大鼻子可以）"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "mule:magnifico:head",
+    "mule:magnifico"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the man as the person from image 2, with exactly that face, nose, hair and costume. Keep his cold expression from image 1: brows lowered, piercing eyes fixed on the viewer, lips pressed together, commanding. His coat is the coat of image 3 with its purple patches. Exactly one person."
+  },
+  {
+   "id": "5-35",
+   "refs": [],
+   "scene": "A grey spaceport alley: a small, very thin little boy with a hooked nose and short dark hair, in ragged clothes, stands alone in the foreground looking at the ground; a group of other children far behind him point and laugh.",
+   "checks": {
+    "narration": "他说，他的母亲生下他就死了，他从来不知道父亲是谁。因为长得丑怪，从小被人嘲笑。后来他发现，人心在他眼里就像刻度盘，他可以把指针，拨到任何位置。他足足忍了二十二年，才等到轮到他的这一天。杜伦的勇气、一场场演奏会、两个世界的绝望、米斯的拼命，全是他拨的。",
+    "must": [
+     "一个瘦小的男孩独自站着，低着头",
+     "后面一群孩子在嘲笑他"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面里有血或尸体",
+     "鼻子尖细得像木棍、匹诺曹那样夸张（正常的大鼻子可以）"
+    ]
+   },
+   "imgs": [
+    "comp:c",
+    "mule:child"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the boy standing alone in front as the person from image 2, with exactly that face, nose, hair and costume. He looks down at the ground, sad; the group of children behind him point and laugh."
+  },
+  {
+   "id": "5-36a",
+   "refs": [
+    "mule:magnifico",
+    "bayta"
+   ],
+   "scene": "In a small spacecraft cabin the woman and the clown sit side by side; she smiles at him.",
+   "checks": {
+    "narration": "同行的人里，只有一个，他没有碰：贝泰。骡还没动手，贝泰就真心喜欢上了他，不嫌他丑，也不笑他。从来没有人这样对过他，他把这份感情看得太重，舍不得碰。正因为没有碰，她还能怀疑，还能开枪。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "瘦骨伶仃的年轻男人，大鼻子，橙色外套上有紫色补丁",
+     "贝泰：年轻女人，深色齐下巴的直发，铁锈色夹克，微笑着"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "穿橙色外套的瘦男人看上去威严、凶狠或像个统治者",
+     "鼻子尖细得像木棍、匹诺曹那样夸张（正常的大鼻子可以）",
+     "他脸上涂成白色、有红色圆球鼻头或马戏小丑妆"
+    ]
+   },
+   "imgs": [
+    "comp:b",
+    "bayta",
+    "bayta:main:head"
+   ],
+   "edit": "Keep image 1 exactly the same: same cabin, same man on the left. Replace the person on the right with the woman from image 2 and image 3, with exactly her face, hair and costume: she sits beside him, turned to him, smiling warmly. Exactly two people."
+  },
+  {
+   "id": "5-36b",
+   "refs": [
+    "mule:magnifico",
+    "bayta"
+   ],
+   "scene": "Among ruins the Mule stands upright and faces the woman, who looks him in the eye.",
+   "checks": {
+    "narration": "骡说，你们确实打败了我。但我还是银河里最有权势的人，我照样会找到第二基地。贝泰回答：你是你这个皇朝的第一个皇帝，也是最后一个。这句话，像是打中了他的要害。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "瘦骨伶仃的年轻男人，大鼻子，橙色外套上有紫色补丁",
+     "贝泰：年轻女人，深色齐下巴的直发，铁锈色夹克，直视着他"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "鼻子尖细得像木棍、匹诺曹那样夸张（正常的大鼻子可以）",
+     "他脸上涂成白色、有红色圆球鼻头或马戏小丑妆"
+    ]
+   },
+   "imgs": [
+    "mule:magnifico",
+    "bayta",
+    "comp"
+   ],
+   "edit": "The landscape of ruined steel towers of image 3. On the left the man from image 1 stands upright, shoulders straight, chin raised; his expression has changed: cold, commanding. On the right the woman from image 2 faces him, looking him straight in the eye, calm and defiant. Seen from the waist up. Both keep exactly the face, hair and costume of their image. Exactly two people."
+  },
+  {
+   "id": "5-36c",
+   "refs": [
+    "bayta"
+   ],
+   "scene": "An overcast wide landscape of ruined steel towers. In the foreground stands the young woman in the rust jacket, seen from behind; in the distance a very thin man in a loose orange coat with purple patches walks away, his back to her. Exactly two people.",
+   "checks": {
+    "narration": "他放两人走了。临走前他说，他叫骡，并不是因为力气大。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "一个穿橙色外套的瘦削男人，背影，正在走远",
+     "一个穿铁锈色夹克的深色头发女人看着他"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "他脸上涂成白色、有红色圆球鼻头或马戏小丑妆"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "mule:magnifico",
+    "bayta"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the distant man walking away as the man from image 2, seen from behind, and the woman in front as the woman from image 3, watching him go, seen from the side. Exactly two people."
+  },
+  {
+   "id": "5-36d",
+   "refs": [],
+   "scene": "A green pasture under a pale sky, three animals standing side by side, seen from the side, full bodies: on the left a tall brown horse, on the right a small grey donkey with long ears, and in the middle, a dark brown mule, with longer ears than the horse, larger than the donkey.",
+   "checks": {
+    "narration": "骡子，是马和驴生的，天生不能生育。他也一样，不会有自己的孩子。他给自己取名叫骡，就是这个意思。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "一匹马",
+     "一头灰色的驴",
+     "中间一头长耳朵的骡子"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "动物有多余的腿或头"
+    ]
+   }
+  },
+  {
+   "id": "5-37",
+   "refs": [
+    "mule:conqueror"
+   ],
+   "scene": "The top room of a glittering palace at night, one whole wall transparent: the lanky thin ruler in black and deep crimson stands alone, small in the empty room, gazing at a sky full of stars. Exactly one person.",
+   "checks": {
+    "narration": "五年后，骡统治着一个庞大的联盟，却独自住在卡尔根的宫殿里，连一个卫兵也没有。他停下了征服的脚步，因为他忌惮一样东西：第二基地。不先找到它，他不敢再往前走。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "骡：瘦骨伶仃的男人，鼻子很大，黑色和深红色的高领衣服，独自一人",
+     "巨大的窗外满是星星"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "鼻子尖细得像木棍、匹诺曹那样夸张（正常的大鼻子可以）",
+     "他脸上涂成白色、有红色圆球鼻头或马戏小丑妆"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "mule:conqueror"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the man as the person from image 2, with exactly that face, nose, hair and costume. He stands alone in the big empty room, gazing at a night sky full of stars behind a huge window. Exactly one person."
+  },
+  {
+   "id": "5-38",
+   "refs": [],
+   "scene": "An office with a long table where six officers in identical black uniforms sit upright before untouched papers, staring ahead with blank, empty, dull faces.",
+   "checks": {
+    "narration": "因为他发现，手下最能干的人，一个接一个变钝了。忠心还在，脑子和干劲却没了。有人，在暗中动他的人。",
+    "must": [
+     "几名穿黑军装的军官坐在桌前",
+     "神情呆滞，两眼放空"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   }
+  },
+  {
+   "id": "5-39",
+   "refs": [
+    "channis",
+    "pritcher:mule"
+   ],
+   "scene": "The bridge of a starship. The dashing young man with curly black hair in a plum jacket points cheerfully through the window at a small white icy planet; the tall stern officer in a black uniform looks at him with suspicion. Exactly two people.",
+   "checks": {
+    "narration": "他派普利吉再去找一次，还给他配了一个年轻人，程尼斯，一个从来没被他控制过的人。程尼斯一路顺得出奇，直奔一个叫达辛德的国家，落脚在它统治下的一颗冰雪行星：罗珊。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "程尼斯：英俊的年轻人，黑色鬈发，紫红色外套，笑着指向窗外",
+     "普利吉：高大冷峻的军人，深色短发，黑色军装，神情怀疑",
+     "窗外一颗白色的冰雪行星"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "channis",
+    "pritcher:mule"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the young man as the man from image 2, smiling and pointing at the white icy planet in the window, and the officer as the man from image 3, looking at him with suspicion. Exactly two people."
+  },
+  {
+   "id": "5-40",
+   "refs": [
+    "mule:conqueror"
+   ],
+   "scene": "The doorway of a simple wooden farmhouse on a snowy night. A painfully thin man in a thick heavy grey coat and scarf steps in from the snow, snow on his shoulders, his eyes calm and piercing. Exactly one person.",
+   "checks": {
+    "narration": "罗珊的一间农舍里，门开了，骡走了进来。他一直跟在后面。他对程尼斯说：那天我突然攻击你的心，有一刹那，你抵抗了。普通人是抵抗不了的。你，就是第二基地的人。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "一个裹着厚大衣的大鼻子瘦男人站在门口",
+     "门外下着雪或积着雪"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "鼻子尖细得像木棍、匹诺曹那样夸张（正常的大鼻子可以）",
+     "他脸上涂成白色、有红色圆球鼻头或马戏小丑妆"
+    ]
+   },
+   "desc": {
+    "mule:conqueror": "a painfully thin man with a narrow hollow-cheeked face, a large hooked aquiline nose, large brown eyes, short dark hair, wrapped in a thick heavy dark grey winter coat and scarf"
+   },
+   "imgs": [
+    "farmhouse",
+    "mule:winter"
+   ],
+   "edit": "The farmhouse room of image 1. The plank door in the back wall stands open to a snowy night, and in the doorway the man from image 2 steps in, snow on his shoulders, calm, piercing eyes on the viewer, seen large from the knees up. Exactly one person."
+  },
+  {
+   "id": "5-41",
+   "refs": [
+    "mule:conqueror"
+   ],
+   "scene": "Inside a bare wooden farmhouse under a single hanging bulb. The painfully thin ruler in the black tunic stands upright on the left, brows lowered, staring down with cold intensity; in front of him a young man with curly black hair in a plum jacket with a grey fur collar kneels on the floor, eyes squeezed shut, both hands pressed to his temples in agony. Exactly two people.",
+   "checks": {
+    "narration": "程尼斯解开了普利吉心里的枷锁，普利吉恨得浑身发抖。骡只好扔下枪。可是比心灵的力量，程尼斯远不是对手。骡硬是撬开他的嘴，逼出了答案：第二基地，就是罗珊。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "骡：瘦骨伶仃的男人，鼻子很大，黑色和深红色的高领衣服，站着逼视对方",
+     "程尼斯：英俊的年轻人，黑色鬈发，紫红色外套，跪着，神情痛苦，双手抱头"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面里有血或尸体",
+     "年轻人在微笑",
+     "鼻子尖细得像木棍、匹诺曹那样夸张（正常的大鼻子可以）",
+     "他脸上涂成白色、有红色圆球鼻头或马戏小丑妆"
+    ]
+   },
+   "imgs": [
+    "farmhouse",
+    "mule:conqueror",
+    "channis"
+   ],
+   "edit": "In the farmhouse room of image 1. On the left the man from image 2 stands upright, staring down with cold intensity. In front of him on the right the man from image 3 kneels on the floor, eyes squeezed shut, mouth twisted in agony, both hands pressed to his temples. Exactly two people."
+  },
+  {
+   "id": "5-42",
+   "refs": [],
+   "scene": "A planet seen from space, its whole night side burning with wide red and orange fires; above it, small dark silhouettes of ugly matte-black wedge-shaped starships with smooth closed hulls.",
+   "checks": {
+    "narration": "这时，骡的舰队已经把达辛德炸成焦土，几百万人死了。六个小时后，就轮到罗珊。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "太空里一颗行星，表面大片燃烧的红光"
+    ],
+    "should": [
+     "上空有黑色星舰"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）",
+     "飞船像海上的船（有平甲板、烟囱、桅杆、水线），或像飞机（有机翼、尾翼）"
+    ]
+   }
+  },
+  {
+   "id": "5-43",
+   "refs": [],
+   "scene": "The open door of a wooden farmhouse at night, blinding white snow-light outside: in the doorway stands one tall slim robed figure, a pure black silhouette with no visible face. Exactly one person.",
+   "checks": {
+    "narration": "又一个人走了进来，孤身一人：第二基地的首领，第一发言者。他说：罗珊，也不是。程尼斯自愿让我们改造过心灵，他真心相信那个假答案，所以，你只能挖出假答案。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "门口一个高瘦的人的黑色剪影",
+     "门外是雪地的亮光"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "看得清这个人的脸"
+    ]
+   },
+   "imgs": [
+    "farmhouse"
+   ],
+   "edit": "Same room as image 1, same camera. The plank door in the back wall now stands wide open to blinding white snow-light, and in the doorway stands one tall slim figure in a long robe, a pure black silhouette, no face visible. Exactly one person."
+  },
+  {
+   "id": "5-44",
+   "refs": [
+    "mule:conqueror"
+   ],
+   "scene": "Inside a wooden farmhouse. In the foreground, seen from behind as a dark silhouette, a tall slim robed figure; facing him the lanky thin ruler in black and deep crimson, his confident expression breaking into fear. Exactly two people.",
+   "checks": {
+    "narration": "他接着说：我们等的，就是你离开卡尔根。我们的人已经在路上，会比你先到。等你回去，到处都是叛乱，你的帝国已经完了。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "前景一个高瘦的人的背影",
+     "骡：瘦骨伶仃的男人，鼻子很大，黑色和深红色的高领衣服，神情惊慌"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "鼻子尖细得像木棍、匹诺曹那样夸张（正常的大鼻子可以）",
+     "他脸上涂成白色、有红色圆球鼻头或马戏小丑妆"
+    ]
+   },
+   "imgs": [
+    "comp:b",
+    "mule:conqueror",
+    "mule:conqueror:head"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the man on the left as the man from image 2 and image 3, with exactly that face, nose, hair and costume; he shrinks back, eyes wide with fear, mouth open. The hooded figure on the right is seen fully from behind, a plain black silhouette, no face visible. Exactly two people."
+  },
+  {
+   "id": "5-45",
+   "refs": [],
+   "scene": "Close-up portrait inside a wooden farmhouse, warm soft lamplight: a very thin man of thirty-four with a full head of short dark hair, a gaunt hollow-cheeked face, a large hooked aquiline nose and gentle brown eyes, in a black high-collared tunic with crimson trim, looks up with a mild, peaceful, slightly puzzled expression. Exactly one person.",
+   "checks": {
+    "narration": "骡垂下了头。就在他绝望的那一瞬间，他的心门大开。第一发言者走了进去，只用了万分之一秒。骡抬起头，问：你是谁？",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "骡：瘦骨伶仃的男人，鼻子很大，黑色和深红色的高领衣服，神情茫然平静"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "他秃顶",
+     "鼻子尖细得像木棍、匹诺曹那样夸张（正常的大鼻子可以）"
+    ]
+   },
+   "imgs": [
+    "farmhouse",
+    "mule:conqueror:head",
+    "mule:conqueror"
+   ],
+   "edit": "Close-up portrait of the man from image 2 in the farmhouse room of image 1, warm lamplight. His expression has changed: relaxed, mild, peaceful, slightly puzzled, looking up. Exactly one person."
+  },
+  {
+   "id": "5-46",
+   "refs": [
+    "mule:conqueror"
+   ],
+   "scene": "A sunny palace garden. The painfully thin ruler in the black tunic sits peacefully on a bench among flowers, a faint contented smile, a small bird on the bench beside him. Exactly one person.",
+   "checks": {
+    "narration": "他忘掉了第二基地，回去做了一个和平的统治者，比从前快乐得多。他身体本来就弱，没过几年就死了。他没有继承人，接手的是普利吉，他还带着舰队包围过端点星。可是帝国很快就散了，基地第一个恢复了独立。至于程尼斯，第二基地治好了他，把他原来的心，还给了他。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "骡：瘦骨伶仃的男人，鼻子很大，黑色和深红色的高领衣服，安静地坐在花园长椅上",
+     "阳光、花"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "鼻子尖细得像木棍、匹诺曹那样夸张（正常的大鼻子可以）",
+     "他脸上涂成白色、有红色圆球鼻头或马戏小丑妆"
+    ]
+   },
+   "imgs": [
+    "comp:d"
+   ],
+   "edit": "Keep the man, the bench, the bird and the flowers of image 1 exactly the same. Change only the building behind the garden: instead of the old palace there is a sleek far-future residence, long and low, made of stacked curving white terraces with rounded edges, continuous bands of blue glass and hanging green plants, flat on top, with one small streamlined flying vehicle in the sky. Exactly one person."
+  },
+  {
+   "id": "5-47",
+   "refs": [],
+   "scene": "A city street at night under teal domes. In the foreground a man and a woman in plain coats hurry along and look back over their shoulders with frightened eyes; on the wall behind them loom tall dark human-shaped shadows.",
+   "checks": {
+    "narration": "半个多世纪过去，基地又强大起来，却落下一块心病：原来有一群人，在暗处看着我们，能改我们的心。有人指望他们保护，有人恨透了他们。谁愿意当傀儡呢？",
+    "must": [
+     "夜里的城市街道",
+     "行人神情害怕地回头看",
+     "墙上有像人形的长影子"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp:e"
+   ],
+   "edit": "Keep image 1 exactly the same: same woman, same man in the coat, same wall, same domes, same two tall shadows on the right. Remove only the small black child-sized silhouette right behind the man; the wall and pavement continue there."
+  },
+  {
+   "id": "5-48",
+   "refs": [
+    "arkady"
+   ],
+   "scene": "A girl's bedroom at night. The blonde fourteen-year-old girl in a cream tunic and long trousers sits at her desk and presses a small metal cone on a wire to her ear, connected to a little home-made box of coils and dials, grinning with excitement. Exactly one person.",
+   "checks": {
+    "narration": "贝泰有个孙女，叫艾卡蒂，十四岁，一心要当大作家。这天晚上，她趴在楼上，用一台窃听器，偷听父亲达瑞尔博士和四个客人的密谋：把第二基地找出来。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "艾卡蒂：十几岁的金发女孩，奶油色上衣，凑近桌上的一台小机器偷听"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "桌上有笔记本电脑"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "arkady"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the girl as the person from image 2, with exactly that face, nose, hair and costume. She presses a small earpiece on a wire to her ear, connected to the little home-made machine on the desk, grinning with excitement. Exactly one person."
+  },
+  {
+   "id": "5-49",
+   "refs": [
+    "munn",
+    "arkady"
+   ],
+   "scene": "The cabin of a small private spacecraft. The lanky nervous man in the tan cardigan jumps back in fright with both hands up; the blonde girl in a cream tunic peeks out of the open door of a luggage closet with an innocent smile. Exactly two people.",
+   "checks": {
+    "narration": "客人里最年轻、最热心的，叫安索。他提议，派图书馆员孟恩去卡尔根，查骡留下的宫殿。孟恩胆小，说话都结巴。船开出去第二天，他才发现，艾卡蒂躲在他的行李舱里。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "孟恩：瘦高的中年男人，浅棕色开衫，吓了一跳",
+     "艾卡蒂：十几岁的金发女孩，奶油色上衣，从行李舱探出头来"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "munn",
+    "arkady"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the man as the man from image 2, jumping back in fright with both hands up, and the girl in the closet door as the girl from image 3, with an innocent smile. Exactly two people."
+  },
+  {
+   "id": "5-50",
+   "refs": [
+    "callia",
+    "arkady"
+   ],
+   "scene": "A pink ornate dressing room. The slightly plump anxious woman in a long pink gown presses a handful of jewellery into the hands of the blonde teenage girl in a cream tunic and coat, urging her to leave. Exactly two people.",
+   "checks": {
+    "narration": "卡尔根的新统领，一心要学骡，正准备攻打基地。他扣下了孟恩，又打起艾卡蒂的主意：贝泰的后人，娶来正好当皇后。他的情妇嘉莉，把首饰塞给艾卡蒂，偷偷送她逃出官邸。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "嘉莉：穿粉色长裙的中年女人，盘着头发，把首饰塞给女孩",
+     "艾卡蒂：十几岁的金发女孩，奶油色上衣"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "callia",
+    "arkady"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the woman as the woman from image 2, anxious, pressing jewellery into the girl's hands, and the girl as the girl from image 3. Exactly two people."
+  },
+  {
+   "id": "5-51",
+   "refs": [],
+   "scene": "Extreme close-up filling the whole frame: only a woman's two bright blue eyes, her eyebrows and the bridge of her nose, light brown hair at the edges; the eyes are narrowed with cold, cruel triumph.",
+   "checks": {
+    "narration": "分手的一刹那，艾卡蒂在她惊慌的眼睛里，看到一丝冷酷的狂喜。她立刻明白了：这个看上去又笨又可怜的女人，是第二基地的人。",
+    "must": [
+     "特写：一双蓝色的眼睛",
+     "眼神冷酷"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面里另有一个完整的人"
+    ]
+   }
+  },
+  {
+   "id": "5-52",
+   "refs": [
+    "palver",
+    "arkady"
+   ],
+   "scene": "A crowded spaceport hall. The blonde teenage girl in a coat, frightened, has just bumped into the short stout old farmer, who steadies her by the shoulder with a kindly, surprised look. Uniformed police stand in the far background.",
+   "checks": {
+    "narration": "太空航站被警察包围。艾卡蒂一头撞进一个胖农夫怀里。农夫叫帕佛，和太太来卡尔根谈生意，两人一口咬定她是自家侄女，把她带回了家。他们的家，在川陀。",
+    "must": [
+     "矮小敦实的老农夫，浓密的白发往后梳，和气地扶着女孩",
+     "艾卡蒂：十几岁的金发女孩，奶油色上衣，神情害怕"
+    ],
+    "should": [
+     "远处有警察"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "老人有红色圆球一样的鼻头"
+    ]
+   },
+   "desc": {
+    "palver": "a short, stout elderly farmer with realistic adult anatomy, a round clean-shaven tanned face with even skin tone, thick white hair combed neatly straight back, wearing a simple brown farmer's coat, a plain shirt and boots"
+   },
+   "imgs": [
+    "comp",
+    "palver",
+    "arkady"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the old man as the man from image 2, kindly, steadying the girl by the shoulder, and the girl as the girl from image 3, frightened. Police stand in the far background."
+  },
+  {
+   "id": "5-53",
+   "refs": [],
+   "scene": "A space battle in black starry space: pale cream and teal starships rush in from the left, firing bright beams at a disordered mass of matte-black starships on the right; glowing round explosions. All the starships are long spindle-shaped hulls, tapered at both ends, completely smooth, with nothing sticking out.",
+   "checks": {
+    "narration": "战争爆发了。基地先吃了几场败仗，最后一战，却把卡尔根的三百艘星舰，打得最多只逃回六十艘。卡尔根的人，心里一直在怕：基地有谢顿保佑，第二基地迟早会来帮忙。仗还没打完，心里先输了。统领只好求和，放孟恩回家，替他去谈停战。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "太空里两支舰队交战",
+     "浅色星舰攻击黑色星舰"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）",
+     "飞船像海上的船（有平甲板、烟囱、桅杆、水线），或像飞机（有机翼、尾翼）"
+    ]
+   }
+  },
+  {
+   "id": "5-54",
+   "refs": [
+    "arkady",
+    "palver"
+   ],
+   "scene": "A farmyard on a ruined metal world. The blonde teenage girl stands on tiptoe and whispers into the ear of the short stout old farmer, who listens with raised eyebrows. Exactly two people.",
+   "checks": {
+    "narration": "帕佛要运粮食去端点星。艾卡蒂在他耳边，托他带一句话给父亲，只有五个字：圆没有端点。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "艾卡蒂：十几岁的金发女孩，奶油色上衣，在老人耳边说悄悄话",
+     "矮小敦实的老农夫，浓密的白发往后梳"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "老人有红色圆球一样的鼻头"
+    ]
+   },
+   "desc": {
+    "palver": "a short, stout elderly farmer with realistic adult anatomy, a round clean-shaven tanned face with even skin tone, thick white hair combed neatly straight back, wearing a simple brown farmer's coat, a plain shirt and boots"
+   },
+   "imgs": [
+    "comp:d"
+   ],
+   "edit": "Keep the girl and the old man of image 1 exactly the same: same faces, hair, clothes and poses, on the same field. Change only the things behind them: on the right, instead of the wooden house, a low rounded farm dwelling of smooth patched grey metal with a flat roof and a round window; on the left, instead of the round tank and wooden sheds, a small smooth closed cargo spacecraft standing on the grass; far behind, broken steel towers of a ruined metal city in the haze. Exactly two people."
+  },
+  {
+   "id": "5-55",
+   "refs": [],
+   "scene": "Black space with the round disc of the galaxy seen from directly above; along its outer edge runs one perfect thin glowing circle, and a single bright point travels along the circle leaving a light trail that comes back to where it began.",
+   "checks": {
+    "narration": "达瑞尔听懂了。谢顿说，第二基地在银河的另一端。可银河是圆的，端点星在圆的边上。沿着圆周一直走，去找另一端，最后只会走回原地。第二基地，就在端点星！",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "一个从正上方看的圆形星系",
+     "外缘一圈发光的圆",
+     "圆上有一个亮点"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "5-56",
+   "refs": [
+    "darell"
+   ],
+   "scene": "A comfortable living room at night. The grey-haired man in a dark green jacket stands on the left, grim, holding a small black cylinder; on the carpet in front of him lies a young man with curly brown hair in a slate-blue jacket, clutching his head with both hands and screaming in pain. Exactly two people.",
+   "checks": {
+    "narration": "他造了一台机器，对普通人毫无作用，对第二基地的人，却像强光刺进眼睛。他当着众人的面，把旋钮转到底。安索惨叫一声，倒在地上。最热心的那一个，就是卧底。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "达瑞尔：头发花白的中年男人，深绿色外套，手里拿着一个黑色小圆柱体",
+     "安索：棕色鬈发的年轻人，灰蓝色外套，倒在地上，双手抱头"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面里有血或尸体"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "darell",
+    "anthor"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the man on the left as the man from image 2, grim, holding a small black cylinder, and the man lying on the carpet as the man from image 3, clutching his head with both hands and screaming in pain. Exactly two people."
+  },
+  {
+   "id": "5-57",
+   "refs": [],
+   "scene": "Night in a city street: a long line of ordinary-looking men and women in plain clothes walk away between guards in teal uniforms, seen from behind, heads held high.",
+   "checks": {
+    "narration": "安索全招了：第二基地就在这里，一共五十来个人。嘉莉也是其中一个。卡尔根的战争，是他们挑起来的，为的是引开基地的注意。基地把这些人，一网打尽。",
+    "must": [
+     "一长队穿便服的人，背影",
+     "两边有押送的警卫"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面里有血或尸体"
+    ]
+   },
+   "imgs": [
+    "comp:d",
+    "terminus"
+   ],
+   "edit": "Keep all the people of image 1 exactly the same: same walking line, same guards, same clothes, seen from behind. It is still night. Change only the city behind them: it is the far-future city of image 2 seen from street level -- smooth pale metal walls with rounded corners, long glowing window bands, slender white towers, teal glass domes and sky bridges above. The street is a smooth clean pavement lit by strips of light in the ground, empty of vehicles."
+  },
+  {
+   "id": "5-58",
+   "refs": [
+    "darell",
+    "arkady"
+   ],
+   "scene": "A laboratory with a quiet brain-scan machine. The grey-haired father in a dark green jacket hugs his blonde teenage daughter in a cream tunic tightly, eyes closed in relief; she smiles against his shoulder. Exactly two people.",
+   "checks": {
+    "narration": "达瑞尔心里却发冷：太容易了。女儿那句话，她自己也说不清是怎么想到的。会不会，是别人放进她脑子里的？他亲手给女儿做了检查。正常。父女俩紧紧抱在一起。基地赢了，再也没有什么人，躲在暗处拨弄他们了。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "达瑞尔：头发花白的中年男人，深绿色外套，紧紧抱着女儿",
+     "艾卡蒂：十几岁的金发女孩，奶油色上衣"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "darell",
+    "arkady"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the man as the man from image 2, eyes closed in relief, hugging the girl, and the girl as the girl from image 3, smiling against his shoulder. Exactly two people."
+  },
+  {
+   "id": "5-59",
+   "refs": [],
+   "scene": "A plain dim study with one tall window full of stars. In the foreground the tall back of a high-backed chair, and above it only the back of a dark hood; the person sitting in it faces away from the viewer. Beyond the chair, a young student in a grey robe stands facing it, listening. Exactly two people.",
+   "checks": {
+    "narration": "一个不知名的世界，一个不知名的房间。第一发言者对弟子说：我们的计划成功了。五十个人，五十位烈士。他们明知道下场不是处死就是关一辈子，还是自愿去了。只有让基地相信，第二基地已经不存在，它才会重新靠自己往前走，谢顿的计划，才能回到原来的路上。就连卡尔根那场仗，也是为了让基地重新相信自己。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "高背椅上坐着一个戴深色兜帽的人，背对画面",
+     "一个年轻的弟子站着听"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "看得见戴兜帽的人的脸或胡子"
+    ]
+   }
+  },
+  {
+   "id": "5-60",
+   "refs": [],
+   "scene": "A simple nursery at dawn: a sleeping baby wrapped in a white blanket in a cradle, a faint soft violet glow around it; through the window, broken steel towers of a ruined metal city. Nobody else is there.",
+   "checks": {
+    "narration": "那艾卡蒂呢？她出生在川陀。还是婴儿的时候，她就被调整过了。改动一个大人的心，会留下痕迹；而婴儿的心，是一张白纸。那句话，确实是别人放进去的。",
+    "must": [
+     "摇篮里一个熟睡的婴儿",
+     "窗外是金属废墟"
+    ],
+    "should": [
+     "婴儿周围有淡淡的光"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   }
+  },
+  {
+   "id": "5-61",
+   "refs": [],
+   "scene": "One wide view of a far-future planet-wide metal city, split by time. The left half in its glory: an endless landscape of huge overlapping golden metal domes and smooth rounded towers joined by sky bridges, covering everything to the horizon, small streamlined flying vehicles gliding above. The right half is the same landscape long after its fall: broken cracked domes, torn steel ribs and stumps of towers, overgrown with green fields. In the centre, between the two halves, one intact low round building of pale metal with tall glass windows glows warmly.",
+   "checks": {
+    "narration": "那么，另一端到底在哪里？谢顿研究的，是社会，不是几何。端点星，是帝国最偏远、最贫穷的地方；它的另一端，就是最繁华、最强盛的地方。川陀。当年米斯翻遍图书馆，要找的人，就在他脚下的这颗星球上。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "左边是辉煌的金色未来城市，右边是它的废墟和绿地",
+     "中间一座完好的、亮着灯的建筑"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）",
+     "像现代地球的摩天大楼城市（方形高楼）"
+    ]
+   }
+  },
+  {
+   "id": "5-62",
+   "refs": [
+    "palver"
+   ],
+   "scene": "A dim study. The short, stout, round-bellied old man with a round face and thick white hair combed back stands at a tall window full of brilliant stars, facing the viewer, a wise, calm, knowing smile. Exactly one person.",
+   "checks": {
+    "narration": "第一发言者走到窗前，抬头看着满天的星。一张圆圆的、红润的脸。卖粮食的农夫，帕佛。",
+    "count": {
+     "humans": 1,
+     "robots": 0
+    },
+    "must": [
+     "矮小敦实的老人，圆脸，浓密的白发往后梳",
+     "他站在窗前，窗外满是星星"
+    ],
+    "should": [
+     "他带着淡淡的微笑"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "desc": {
+    "palver": "a short, stout elderly man with a round belly, a round face with pink cheeks and a small ordinary nose, clean-shaven, thick white hair combed neatly straight back, shrewd calm eyes, wearing a long plain dark robe with the hood down"
+   },
+   "imgs": [
+    "comp",
+    "palver:robe",
+    "palver:main:head"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the man as the person from image 2, with exactly that face, nose, hair and costume. His expression has changed: a wise, calm, knowing smile. The window behind him is full of brilliant stars. Exactly one person."
+  },
+  {
+   "id": "5-63",
+   "refs": [
+    "seldon:old",
+    "wanda:adult"
+   ],
+   "scene": "A quiet empty university office. The old white-haired man in a wheelchair holds the hand of a composed young woman with light brown hair in a grey travelling cloak, saying goodbye. A small black cube glows on the desk. Exactly two people.",
+   "checks": {
+    "narration": "还记得谢顿的孙女婉达吗？很多年前，谢顿让她去了一个叫\"群星的尽头\"的地方。直到帕佛这一代，我们才听明白，那说的，就是川陀。和她一起去的年轻人，也姓帕佛。这个第二基地，从谢顿活着的时候，就在那里了。",
+    "count": {
+     "humans": 2,
+     "robots": 0
+    },
+    "must": [
+     "坐在轮椅上的白发老人",
+     "一个浅棕色头发的年轻女人，握着他的手"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "imgs": [
+    "comp",
+    "seldon:old",
+    "wanda:adult"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the man in the wheelchair as the man from image 2 and the woman as the woman from image 3. She holds his hand, saying goodbye. A small black cube glows on the desk. Exactly two people."
+  },
+  {
+   "id": "5-64",
+   "refs": [
+    "arkady"
+   ],
+   "scene": "A writer's sunny study. A grown woman of about thirty with wavy blonde hair in an elegant cream blouse writes at a desk; on the desk stands a small framed portrait of a young woman with chin-length straight dark hair. Exactly one living person.",
+   "checks": {
+    "narration": "艾卡蒂后来真的成了作家。她最有名的一本书，写的是她的祖母，贝泰。只是她一辈子也不知道，自己的心，被人动过。",
+    "must": [
+     "一个金发的成年女人在桌前写作",
+     "桌上一个相框，里面是深色直发的年轻女人"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字或字母（徽章图案本身可以有）",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）"
+    ]
+   },
+   "desc": {
+    "arkady": "a confident woman of about thirty with wavy blonde hair, lively eyes, wearing an elegant cream blouse and rust-coloured skirt"
+   },
+   "imgs": [
+    "comp",
+    "arkady:adult",
+    "bayta:main:head"
+   ],
+   "edit": "Keep the camera, background, poses and composition of image 1. Redraw the writing woman as the woman from image 2, and the portrait in the picture frame on the desk as the woman from image 3."
+  },
+  {
+   "id": "5-65",
+   "refs": [],
+   "scene": "Plain black background with three thin horizontal glowing lines, one above another: the top line is white and unbroken; the middle line is orange and broken, with a wide empty gap in its centre; the bottom line is blue, with a gap in its centre joined by a small glowing violet arch.",
+   "checks": {
+    "narration": "至此，这个系列里出现了三样东西：算得清的、算错一次的、和负责修正算错的那一个。但还有第四样东西，一直没露面。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "黑色背景上三条横向的光线"
+    ],
+    "should": [
+     "中间一条断开",
+     "下面一条的断口被紫光接上"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  },
+  {
+   "id": "5-66",
+   "refs": [],
+   "scene": "View from low orbit: the curved horizon of a lush world fills the lower half of the picture, an endless carpet of emerald forest with winding rivers and small round turquoise lakes, a soft pale green glow along the edge of its air; above it, black space full of stars.",
+   "checks": {
+    "narration": "下一集，最后一集：银河情结。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "从太空俯瞰一颗绿色星球的弧形地平线"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）",
+     "星球上能认出地球的大陆（非洲、美洲等）"
+    ]
+   }
+  },
+  {
+   "id": "5-67",
+   "refs": [],
+   "scene": "A very long glowing horizontal timeline bar stretching across a starry deep-space background, with evenly spaced plain tick marks receding toward the right; a single small bright marker sits at the very far right end of the bar.",
+   "checks": {
+    "narration": "这个人，已经活了约一万九千九百年。",
+    "count": {
+     "humans": 0,
+     "robots": 0
+    },
+    "must": [
+     "一条横贯画面的刻度轴（等距的刻度线）",
+     "发光的游标在最右端"
+    ],
+    "must_not": [
+     "画面里看得见的肢体有多余、重复或畸形（多出的头/手臂/腿/手指，两个身体共用肢体）。被画框裁掉、被遮挡、或人物太小看不清的，不算问题",
+     "同一个人物在画面里出现两次",
+     "画面里有可读的文字、字母、徽章、旗帜或标志",
+     "对话气泡或字幕",
+     "画面里出现机器人或金属人",
+     "同一个具名人物在画面里出现两次（例如一个在前景、一个在远处）",
+     "刻度上有数字",
+     "画面前景有大的人物、人脸或半身像（这一格不该有具体人物）"
+    ]
+   }
+  }
+ ]
+}

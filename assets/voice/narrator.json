@@ -1,0 +1,8 @@
+{
+ "model": "Qwen3-TTS-12Hz-1.7B-Base (voice clone) — voice designed with Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+ "ref_audio": "assets/voice/narrator_female.wav",
+ "ref_text": "大家好，欢迎收看一口气看完。今天我们从一个看似简单的问题讲起：什么样的规则，才算真正滴水不漏？",
+ "design_instruct": "沉静、知性的青年女声，普通话标准，语速适中，吐字清晰，像人文纪录片的旁白，语气克制而有温度。",
+ "chosen": "2026-12-21, by the user from a 4-way bake-off (set C)",
+ "note": "Synthetic designed voice, not a clone of a real person. Synthesize one sentence per call on the 4090 VM only."
+}
